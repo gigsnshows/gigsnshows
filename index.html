@@ -771,6 +771,58 @@
     @keyframes reveal { from { opacity: 0; transform: translateY(4px); } }
   }
 
+  /* ---------- streaming-app sizing for the rows of shows ----------
+     Sized the way people know from Netflix: on a phone, tall posters about three to a row; on a computer, smaller
+     widescreen cards six or seven to a row. Each card keeps the title and one line (venue and price); the heart and
+     share stay, quieter. Rows sit closer together with smaller headings. Only the rows and result grids change. */
+  .tray { padding: 20px 0 0; }
+  .tray-head { margin: 0 0 10px; }
+  .tray h2 { font-size: 1.25rem; }
+  .shelf { grid-auto-columns: clamp(168px, 14.2vw, 214px); gap: 10px; padding: 4px 20px 10px; }
+  .shelf .art, .results .art { border-radius: 6px; margin-bottom: 8px; box-shadow: 0 6px 16px var(--shadow); }
+  .shelf .tile:hover .art, .shelf .tile:focus-within .art { transform: scale(1.05); }
+  .shelf .art .when, .results .art .when { top: 7px; left: 7px; font-size: 0.7rem; padding: 3px 7px; }
+  .shelf .art .runs, .results .art .runs { left: 7px; bottom: 7px; font-size: 0.66rem; padding: 2px 7px; }
+  .shelf .art .poster, .results .art .poster { font-size: 0.95rem; padding: 30px 10px 8px; }
+  .shelf .tile .name, .results .tile .name { font-size: 0.86rem; line-height: 1.25; min-height: 2.5em; }
+  .shelf .tile .name .pill-new, .results .tile .name .pill-new { font-size: 0.55rem; padding: 1px 5px; margin-left: 5px; }
+  .shelf .tile .venue, .results .tile .venue { font-size: 0.78rem; margin-top: 2px; }
+  .shelf .tile .foot, .results .tile .foot { font-size: 0.78rem; margin-top: 0; }
+  .shelf .tile .foot .multi, .results .tile .foot .multi, .shelf .tile .foot .sep:has(+ .multi), .results .tile .foot .sep:has(+ .multi) { display: none; }
+  .shelf .icon-act, .results .icon-act { width: 28px; height: 28px; }
+  .shelf .icon-act svg, .results .icon-act svg { width: 15px; height: 15px; }
+  .shelf .save svg, .results .save svg { width: 18px; height: 18px; }
+  .results { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px 10px; }
+  @media (hover: hover) {
+    .shelf .tile .share, .results .tile .share { opacity: 0; transition: opacity 140ms ease; }
+    .shelf .tile:hover .share, .shelf .tile:focus-within .share,
+    .results .tile:hover .share, .results .tile:focus-within .share { opacity: 1; }
+  }
+  @media (max-width: 640px) {
+    .tray { padding: 16px 0 0; }
+    .tray-head { margin: 0 0 8px; }
+    .tray h2 { font-size: 1.08rem; }
+    .tray h2 small { font-size: 0.72em; margin-left: 6px; }
+    .see-all { font-size: 0.78rem; }
+    /* about 3.2 posters across, so the next one peeks in and says "swipe" */
+    .shelf { grid-auto-columns: calc((100vw - 40px - 16px) / 3.2); gap: 8px; padding: 2px 16px 8px; margin: 0 -16px; scroll-padding-inline: 16px; }
+    .shelf .art, .results .art { aspect-ratio: 2/3; border-radius: 5px; margin-bottom: 6px; }
+    .shelf .art .when, .results .art .when { top: auto; bottom: 0; left: 0; right: 0; border-radius: 0; padding: 14px 6px 5px; font-size: 0.62rem; text-align: center;
+      background: linear-gradient(to top, rgba(0,0,0,.78), rgba(0,0,0,0)); backdrop-filter: none; }
+    .shelf .art .when.today, .results .art .when.today { background: linear-gradient(to top, var(--glow) 55%, transparent); }
+    .shelf .art .runs, .results .art .runs { top: 5px; bottom: auto; left: 5px; font-size: 0.58rem; padding: 1px 5px; }
+    .shelf .art .poster, .results .art .poster { font-size: 0.8rem; padding: 10px 8px; }
+    .shelf .tile .name, .results .tile .name { font-size: 0.74rem; font-weight: 600; min-height: 2.5em; }
+    .shelf .tile .name .pill-new, .results .tile .name .pill-new { display: none; }
+    .shelf .tile .venue, .results .tile .venue { display: none; }
+    .shelf .tile .foot, .results .tile .foot { font-size: 0.7rem; margin: 0 -4px 0 0; }
+    .shelf .tile .share, .results .tile .share { display: none; }
+    .shelf .tile .foot .via, .results .tile .foot .via, .shelf .tile .foot .sep, .results .tile .foot .sep { display: none; }
+    .shelf .icon-act, .results .icon-act { width: 24px; height: 24px; }
+    .shelf .save svg, .results .save svg { width: 15px; height: 15px; }
+    .results { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 8px; }
+  }
+
   /* ---------- light / dark toggle ---------- */
   @media (max-width: 720px) { .bar-right .theme-btn { display: none; } }
   .theme-btn .moon { display: none; }
@@ -1930,8 +1982,8 @@
     const links = e.links || { [e.source]: e.url };
     const href = links[sources[0]] || "#";
     const art = poster(e) + (e.image ? imgTag(e.image, 400) : "");
-    const price = e.price_from ? `from <b>₹${Number(e.price_from).toLocaleString("en-IN")}</b> · ` : "";
-    const via = sources.length > 1 ? `<span class="multi">${sources.length} platforms</span>` : esc(sources[0].replace(/ (Plays|Sports)$/, ""));
+    const price = e.price_from ? `from <b>₹${Number(e.price_from).toLocaleString("en-IN")}</b>` : "";
+    const via = sources.length > 1 ? `<span class="multi">${sources.length} platforms</span>` : `<span class="via">${esc(sources[0].replace(/ (Plays|Sports)$/, ""))}</span>`;
     const saved = getWannaGo().includes(e.id);
     const newPill = isNew(e) ? `<span class="pill-new">New</span>` : "";
     const g = groupSizes.get(groupKey(e));
@@ -1949,7 +2001,7 @@
         <p class="venue">${esc(venue)}</p>
       </a>
       <div class="foot">
-        <span class="meta">${price}${via}</span>
+        <span class="meta">${price}${price ? `<span class="sep"> · </span>` : ""}${via}</span>
         ${saveButton(e.id, saved)}${saved ? calButton(e.id) : ""}
         <button class="icon-act share" data-share="${e.id}" aria-label="Share ${esc(e.title)}" title="Share">${ICON_SHARE}</button>
       </div>
