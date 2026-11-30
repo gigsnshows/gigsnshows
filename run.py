@@ -170,7 +170,7 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
             for url in entry["urls"]:
                 print(f"  {city or '-':10} {cat or 'all':8} {url}")
                 html = get_html(url, src.get("render", False), src.get("wait_ms", 2500),
-                                delay=src.get("crawl_delay", 0))
+                                delay=src.get("crawl_delay", 0), lean=src.get("parser", "jsonld") == "jsonld")
                 if not html:
                     continue
                 try:

@@ -70,7 +70,7 @@ def parse_detail_pages(html, page_url, src, entry):
     for link in links[:limit]:
         _visited.add(link)
         page = get_html(link, src.get("render_details", False), src.get("wait_ms", 2500), scroll=False,
-                        delay=src.get("crawl_delay", 0))
+                        delay=src.get("crawl_delay", 0), lean=True)
         if not page:
             continue
         evs = parse_jsonld(page, link, src, entry)
@@ -314,7 +314,7 @@ def parse_bms_sitemap(html, page_url, src, entry):
                               "watched_unread": sum(1 for k, _, _ in todo[limit:] if k == 0)}
     read = failed = 0
     for _, _, url in todo[:limit]:
-        page = get_html(url, src.get("render_details", True), src.get("wait_ms", 3000), scroll=False, delay=src.get("crawl_delay", 10))
+        page = get_html(url, src.get("render_details", True), src.get("wait_ms", 3000), scroll=False, delay=src.get("crawl_delay", 10), lean=True)
         if not page:
             failed += 1
             continue  # not remembered, so the next run tries again

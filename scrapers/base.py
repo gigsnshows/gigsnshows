@@ -168,9 +168,11 @@ def reset_browser():
         pass
 
 
-def render(url, wait_ms=2500, scroll=True):
-    """Load a page in headless Chromium and return the rendered HTML."""
-    if PROXY:  # through the proxy: the page's own HTML first, the full page only if that lacks the event data
+def render(url, wait_ms=2500, scroll=True, lean=False):
+    """Load a page in headless Chromium and return the rendered HTML.
+    lean: the caller only needs the page's event data, not links its scripts add. Through the proxy, such a page is
+    loaded without its scripts first (a fraction of the data), and in full only if that lacks the event data."""
+    if PROXY and lean:
         html = _render(url, wait_ms, scroll, lean=True)
         if _has_event_data(html):
             return html
@@ -220,14 +222,15 @@ def _count_proxy_bytes(request):
 _last_request = {}  # host -> time of our previous request to it
 
 
-def get_html(url, use_render=False, wait_ms=2500, scroll=True, delay=0):
-    """`delay`: minimum seconds between requests to the same site (a source's robots.txt crawl-delay)."""
+def get_html(url, use_render=False, wait_ms=2500, scroll=True, delay=0, lean=False):
+    """`delay`: minimum seconds between requests to the same site (a source's robots.txt crawl-delay).
+    `lean`: see render()."""
     host = urlparse(url).netloc
     wait = delay - (time.monotonic() - _last_request.get(host, -1e9))
     if wait > 0:
         time.sleep(wait)
     try:
-        return render(url, wait_ms, scroll) if use_render else fetch(url)
+        return render(url, wait_ms, scroll, lean) if use_render else fetch(url)
     finally:
         _last_request[host] = time.monotonic()
 

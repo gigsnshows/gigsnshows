@@ -228,7 +228,7 @@ def test_detail_pages_looks_again_when_the_listing_comes_back_empty(monkeypatch)
     from scrapers import parsers
     page = '<a href="https://in.bookmyshow.com/plays/a-play/ET001">A play</a><a href="https://in.bookmyshow.com/plays/b-play/ET002">B</a>'
     calls = []
-    def fake_get_html(url, use_render=False, wait_ms=2500, scroll=True, delay=0):
+    def fake_get_html(url, use_render=False, wait_ms=2500, scroll=True, delay=0, lean=False):
         calls.append((url, wait_ms))
         if url.endswith("plays-hyderabad"):   # the listing: still empty on the first extra look, full on the second
             return page if len([c for c in calls if c[0].endswith("plays-hyderabad")]) >= 2 else "<html></html>"
