@@ -15,11 +15,11 @@
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#000000">
 <script>
-  /* choose the colours before anything paints: the person's saved choice, otherwise the device's light or dark setting */
+  /* choose the colours before anything paints: the person's saved choice, otherwise dark */
   (function () {
     var t = "";
     try { t = localStorage.getItem("gns-theme") || ""; } catch (e) {}
-    if (t !== "light" && t !== "dark") t = window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";   // no saved choice: follow the device
+    if (t !== "light" && t !== "dark") t = "dark";   // no saved choice: dark, the site's look (the toggle switches to light and remembers it)
     document.documentElement.setAttribute("data-theme", t);
     var m = document.querySelector('meta[name="theme-color"]');
     if (m) m.setAttribute("content", t === "light" ? "#f5f5f7" : "#000000");
@@ -4308,9 +4308,6 @@
   setTheme(document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark", false);
   function toggleTheme() { setTheme(document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light", true); }
   themeBtn.addEventListener("click", toggleTheme);
-  // with no saved choice, follow the device when it flips (for example at sunset)
-  const deviceLight = window.matchMedia ? matchMedia("(prefers-color-scheme: light)") : null;
-  deviceLight?.addEventListener?.("change", e => { let saved = ""; try { saved = localStorage.getItem("gns-theme") || ""; } catch {} if (saved !== "light" && saved !== "dark") setTheme(e.matches ? "light" : "dark", false); });
 
   const searchBtn = document.getElementById("searchBtn");
   const searchBar = document.getElementById("searchBar");
