@@ -12,6 +12,7 @@ data/events.json for the dashboard.
 """
 
 import json
+import statistics
 import os
 import re
 import sys
@@ -134,6 +135,28 @@ def dedupe(events):
     return list(merged.values())
 
 
+SHORT_READ = "all cities (short read)"
+SHORT_SHARE = 0.5  # under half the usual count is a short read
+
+
+def short_reads(collected, ran):
+    """{source: (shows read now, usual)} for sources read this run that brought back under half their usual count.
+    "Usual" is the median of the source's recent runs (health.json); a source needs a few runs and 20+ shows first."""
+    recent = {k: v.get("recent", []) for k, v in health.load().get("sources", {}).items()}
+    got = {}
+    for e in collected:
+        got[e["source"]] = got.get(e["source"], 0) + 1
+    out = {}
+    for name in ran:
+        base = recent.get(name, [])
+        if len(base) < 3 or name not in got:  # nothing at all is handled as "no fresh results" below
+            continue
+        usual = statistics.median(base)
+        if usual >= 20 and got[name] < SHORT_SHARE * usual:
+            out[name] = (got[name], usual)
+    return out
+
+
 def main(dry_run=False, only=None, remerge=False, refilter=False):
     sources = yaml.safe_load((ROOT / "sources.yaml").read_text())
     # While the proxied collector is on trial (no source lists "proxy" in its runs_on yet), it only reports what it
@@ -206,11 +229,18 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
     previous = json.loads(OUT.read_text()) if OUT.exists() else {}
     is_sample = str(previous.get("updated_at", "")).startswith("SAMPLE")
 
+    # A short read never replaces a full one: a source that brought back well under its usual number of shows (a
+    # blocked or half-loaded page, a misbehaving collector) adds what it found and keeps its earlier shows too.
+    short = short_reads(collected, ran)
+    for name, (got, usual) in short.items():
+        failed.setdefault(name, set()).add(SHORT_READ)
+        print(f"  {name}: {got} shows, well under its usual {usual:.0f}; keeping its earlier shows as well")
+
     # A source that came back empty (blocked, down, or skipped here) keeps its last known
     # upcoming shows rather than vanishing from the dashboard; so does a city it didn't answer.
     refreshed = {e["source"] for e in collected}
     stale = {s["name"] for s in sources} - refreshed
-    covered = lambda src, e: src in refreshed and e["city"] not in failed.get(src, ())  # noqa: E731
+    covered = lambda src, e: src in refreshed and src not in short and e["city"] not in failed.get(src, ())  # noqa: E731
     carried = [] if is_sample else [
         e for e in previous.get("events", [])
         if e["date"] >= today and not any(covered(src, e) for src in e.get("sources", [e["source"]]))

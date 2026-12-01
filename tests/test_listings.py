@@ -415,3 +415,13 @@ def test_proxied_collector_on_trial_changes_nothing(monkeypatch, tmp_path):
     monkeypatch.setattr(run.health, "record", lambda *a, **k: wrote.append("health"))
     run.main()
     assert wrote == []  # a dry run: no health record, no events.json
+
+
+def test_a_short_read_keeps_the_earlier_shows(monkeypatch):
+    import run
+    monkeypatch.setattr(run.health, "load", lambda: {"sources": {
+        "BookMyShow": {"recent": [800, 820, 810, 790]}, "Tiny": {"recent": [6, 7, 5]}}})
+    collected = [{"source": "BookMyShow"}] * 219 + [{"source": "Tiny"}] * 1
+    assert run.short_reads(collected, ["BookMyShow", "Tiny"]) == {"BookMyShow": (219, 805.0)}
+    collected = [{"source": "BookMyShow"}] * 700
+    assert run.short_reads(collected, ["BookMyShow"]) == {}
