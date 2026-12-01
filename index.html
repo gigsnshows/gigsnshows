@@ -802,18 +802,35 @@
     .shelf .tile:hover .share, .shelf .tile:focus-within .share,
     .results .tile:hover .share, .results .tile:focus-within .share { opacity: 1; }
   }
-  /* Computers: each row runs edge to edge across the screen (the first card still lines up with the heading), about
-     seven cards across, and each card carries just its title and the price; the heart and share come up on hover. */
+  /* Computers, the way Netflix pages a row: the row lines up with the page's column, five tiles fill it exactly, and a
+     slim gutter each side (--g) shows a slice of the tile before and after. Scrolling stops at the first and last
+     show; an arrow (only while the mouse is over the row) moves exactly one page of tiles. Narrower windows show four
+     or three tiles a page. */
   @media (min-width: 641px) {
     .tray { padding: 14px 0 0; }
     .tray-head { margin: 0 0 8px; }
     .tray h2 { font-size: 1.15rem; }
+    .shelf-wrap { --g: 20px; --per: 5; --gap: 8px; }  /* the gutter fits the page's side margin: 20px, 48px on wide screens */
     .shelf {
-      grid-auto-columns: clamp(150px, calc((100vw - 120px) / 7.15), 300px); gap: 8px;
-      margin: 0 calc(50% - 50vw); padding: 4px calc(50vw - 50%) 6px; scroll-padding-inline: calc(50vw - 50%); scroll-snap-type: none;
+      grid-auto-columns: calc((100% - (var(--per) - 1) * var(--gap)) / var(--per)); gap: var(--gap);
+      margin: 0 calc(-1 * var(--g)); padding: 4px var(--g) 6px;
+      scroll-padding-inline: var(--g); scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
     }
-    .shelf-wrap .arrow.prev { left: calc(50% - 50vw + 8px); }
-    .shelf-wrap .arrow.next { right: calc(50% - 50vw + 8px); }
+    .shelf .tile { scroll-snap-align: start; }
+    .shelf-wrap .arrow {
+      top: 4px; transform: none; width: var(--g); min-width: 28px; height: var(--art-h, 56%); border-radius: 0;
+      border: 0; box-shadow: none; backdrop-filter: none; background: rgba(0, 0, 0, 0.55); color: #fff;
+      font-size: 2.2rem; font-weight: 300; opacity: 0; transition: opacity 160ms ease, background 160ms ease;
+    }
+    .shelf-wrap .arrow.prev { left: calc(-1 * var(--g)); border-radius: 0 4px 4px 0; }
+    .shelf-wrap .arrow.next { right: calc(-1 * var(--g)); border-radius: 4px 0 0 4px; }
+    .shelf-wrap:hover .arrow:not(:disabled), .shelf-wrap .arrow:focus-visible { opacity: 1; }
+    .shelf-wrap .arrow:hover { background: rgba(0, 0, 0, 0.75); font-size: 2.6rem; }
+  }
+  @media (min-width: 1340px) { .shelf-wrap { --g: 48px; } }
+  @media (min-width: 641px) and (max-width: 1099px) { .shelf-wrap { --per: 4; } }
+  @media (min-width: 641px) and (max-width: 819px) { .shelf-wrap { --per: 3; } }
+  @media (min-width: 641px) {
     .shelf .art { border-radius: 4px; margin-bottom: 6px; box-shadow: none; }
     .shelf .tile .name { font-size: 0.82rem; min-height: 0; -webkit-line-clamp: 1; }
     .shelf .tile .name .pill-new { display: none; }
@@ -2013,11 +2030,21 @@
   }
 
   // Hide an arrow once its tray can't scroll any further that way (or at all).
+  // One click pages a row by exactly the tiles that fill its column (five on a wide screen), landing on a tile edge.
+  function pageWidth(shelf) {
+    const tiles = shelf.querySelectorAll(".tile");
+    if (tiles.length < 2) return shelf.clientWidth;
+    const step = tiles[1].getBoundingClientRect().left - tiles[0].getBoundingClientRect().left;
+    const per = Number(getComputedStyle(shelf.closest(".shelf-wrap")).getPropertyValue("--per")) || Math.max(1, Math.floor(shelf.clientWidth / step));
+    return per * step;
+  }
   function refreshArrows(root = document) {
     root.querySelectorAll(".shelf-wrap").forEach(wrap => {
       const shelf = wrap.querySelector(".shelf");
       const prev = wrap.querySelector(".arrow.prev");
       const next = wrap.querySelector(".arrow.next");
+      const art = shelf.querySelector(".art");
+      if (art) wrap.style.setProperty("--art-h", art.offsetHeight + "px");
       const update = () => {
         const scrollable = shelf.scrollWidth > shelf.clientWidth + 4;
         prev.disabled = !scrollable || shelf.scrollLeft <= 4;
@@ -4246,7 +4273,7 @@
     const seeAll = e.target.closest("[data-seeall]");
     if (seeAll) { goTab(seeAll.dataset.seeall); return; }
     const arrow = e.target.closest("[data-scroll]");
-    if (arrow) { const shelf = arrow.closest(".shelf-wrap").querySelector(".shelf"); shelf.scrollBy({ left: arrow.dataset.scroll === "next" ? 640 : -640, behavior: "smooth" }); }
+    if (arrow) { const shelf = arrow.closest(".shelf-wrap").querySelector(".shelf"); shelf.scrollBy({ left: (arrow.dataset.scroll === "next" ? 1 : -1) * pageWidth(shelf), behavior: "smooth" }); }
   });
   shareMenu.addEventListener("click", async ev => {
     if (ev.target.closest("[data-close]")) { track("share", { method: "whatsapp", item_id: shareOpener?.dataset.share }); setTimeout(() => closeShareMenu(false), 0); return; }
