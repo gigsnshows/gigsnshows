@@ -403,3 +403,15 @@ def test_only_the_sites_own_page_goes_through_the_proxy():
     assert _proxy_allowed(Req("https://in.bmscdn.com/app.js", "script"), keep)  # the full-page fallback runs its scripts
     assert not _proxy_allowed(Req("https://assets-in.bmscdn.com/poster.jpg", "image"), keep)
     assert not _proxy_allowed(Req("https://www.googletagmanager.com/gtm.js", "script"), keep)
+
+
+def test_proxied_collector_on_trial_changes_nothing(monkeypatch, tmp_path):
+    import run
+    monkeypatch.setattr(run, "WHERE", "proxy")
+    src = [{"name": "BookMyShow Sports", "proxy": "BMS_PROXY", "runs_on": ["mac"], "urls": []}]
+    monkeypatch.setattr(run.yaml, "safe_load", lambda _: src)
+    monkeypatch.delenv("BMS_PROXY", raising=False)
+    wrote = []
+    monkeypatch.setattr(run.health, "record", lambda *a, **k: wrote.append("health"))
+    run.main()
+    assert wrote == []  # a dry run: no health record, no events.json

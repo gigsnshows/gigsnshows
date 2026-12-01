@@ -136,6 +136,12 @@ def dedupe(events):
 
 def main(dry_run=False, only=None, remerge=False, refilter=False):
     sources = yaml.safe_load((ROOT / "sources.yaml").read_text())
+    # While the proxied collector is on trial (no source lists "proxy" in its runs_on yet), it only reports what it
+    # read and the proxy data it used; the listings stay as the source's own collector (the Mac) last left them.
+    # A short read through the proxy must never replace a full one.
+    if WHERE == "proxy" and not any("proxy" in s.get("runs_on", []) for s in sources if s.get("proxy")):
+        print("Proxied collector on trial: reading and reporting only; the listings are not changed.")
+        dry_run = True
     today = date.today().isoformat()
     collected, failed, ran = [], {}, []  # failed: source -> cities whose pages all came back empty; ran: sources read
     if remerge:
@@ -170,7 +176,7 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
             for url in entry["urls"]:
                 print(f"  {city or '-':10} {cat or 'all':8} {url}")
                 html = get_html(url, src.get("render", False), src.get("wait_ms", 2500),
-                                delay=src.get("crawl_delay", 0), lean=src.get("parser", "jsonld") == "jsonld")
+                                delay=src.get("crawl_delay", 0))
                 if not html:
                     continue
                 try:

@@ -170,8 +170,9 @@ def reset_browser():
 
 def render(url, wait_ms=2500, scroll=True, lean=False):
     """Load a page in headless Chromium and return the rendered HTML.
-    lean: the caller only needs the page's event data, not links its scripts add. Through the proxy, such a page is
-    loaded without its scripts first (a fraction of the data), and in full only if that lacks the event data."""
+    lean: a single event's own page, read only for its event data. Through the proxy, such a page is loaded without
+    its scripts first (a fraction of the data), and in full only if that lacks the event data. Listing pages always
+    load in full: BookMyShow adds most of a listing's shows with scripts as the page scrolls."""
     if PROXY and lean:
         html = _render(url, wait_ms, scroll, lean=True)
         if _has_event_data(html):
