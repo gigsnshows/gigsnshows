@@ -802,15 +802,18 @@
     .shelf .tile:hover .share, .shelf .tile:focus-within .share,
     .results .tile:hover .share, .results .tile:focus-within .share { opacity: 1; }
   }
-  /* Computers, the way Netflix pages a row: the row lines up with the page's column, five tiles fill it exactly, and a
-     slim gutter each side (--g) shows a slice of the tile before and after. Scrolling stops at the first and last
-     show; an arrow (only while the mouse is over the row) moves exactly one page of tiles. Narrower windows show four
-     or three tiles a page. */
+  /* Computers, laid out like Netflix: the page runs edge to edge with a gutter (--g, about 3.4% of the screen) each
+     side; the menu, filters and row titles line up on it. A row's tiles fill the width between the gutters (seven
+     on a big screen, fewer in smaller windows), and the gutters show a slice of the tile before and after. The
+     arrows show only while the mouse is over the row and move one row's worth of tiles, landing on a tile edge;
+     scrolling stops at the first and last show. */
   @media (min-width: 641px) {
+    :root { --g: clamp(20px, 3.4vw, 64px); }
+    .wrap { max-width: none; padding-left: var(--g); padding-right: var(--g); }
     .tray { padding: 14px 0 0; }
     .tray-head { margin: 0 0 8px; }
     .tray h2 { font-size: 1.15rem; }
-    .shelf-wrap { --g: 20px; --per: 5; --gap: 8px; }  /* the gutter fits the page's side margin: 20px, 48px on wide screens */
+    .shelf-wrap { --per: 7; --gap: 8px; }
     .shelf {
       grid-auto-columns: calc((100% - (var(--per) - 1) * var(--gap)) / var(--per)); gap: var(--gap);
       margin: 0 calc(-1 * var(--g)); padding: 4px var(--g) 6px;
@@ -818,7 +821,7 @@
     }
     .shelf .tile { scroll-snap-align: start; }
     .shelf-wrap .arrow {
-      top: 4px; transform: none; width: var(--g); min-width: 28px; height: var(--art-h, 56%); border-radius: 0;
+      top: 4px; transform: none; width: var(--g); min-width: 20px; height: var(--art-h, 56%); border-radius: 0;
       border: 0; box-shadow: none; backdrop-filter: none; background: rgba(0, 0, 0, 0.55); color: #fff;
       font-size: 2.2rem; font-weight: 300; opacity: 0; transition: opacity 160ms ease, background 160ms ease;
     }
@@ -827,7 +830,8 @@
     .shelf-wrap:hover .arrow:not(:disabled), .shelf-wrap .arrow:focus-visible { opacity: 1; }
     .shelf-wrap .arrow:hover { background: rgba(0, 0, 0, 0.75); font-size: 2.6rem; }
   }
-  @media (min-width: 1340px) { .shelf-wrap { --g: 48px; } }
+  @media (min-width: 641px) and (max-width: 1699px) { .shelf-wrap { --per: 6; } }
+  @media (min-width: 641px) and (max-width: 1399px) { .shelf-wrap { --per: 5; } }
   @media (min-width: 641px) and (max-width: 1099px) { .shelf-wrap { --per: 4; } }
   @media (min-width: 641px) and (max-width: 819px) { .shelf-wrap { --per: 3; } }
   @media (min-width: 641px) {
