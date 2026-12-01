@@ -1,9 +1,9 @@
 {
  "coverage": {
   "BookMyShow": {
-   "at": "2026-10-13T12:12:55Z",
-   "listed": 5481,
-   "unread": 775,
+   "at": "2026-12-01T03:31:15Z",
+   "listed": 6197,
+   "unread": 1107,
    "watched_unread": 0
   },
   "District": {
@@ -15,13 +15,12 @@
  },
  "sources": {
   "BookMyShow": {
-   "by": "mac",
-   "count": 822,
+   "by": "proxy",
+   "count": 219,
    "failed_cities": [],
-   "last_ok": "2026-11-30T13:33:19Z",
-   "last_run": "2026-11-30T13:33:19Z",
+   "last_ok": "2026-12-01T03:31:15Z",
+   "last_run": "2026-12-01T03:31:15Z",
    "recent": [
-    973,
     967,
     981,
     994,
@@ -34,19 +33,27 @@
     956,
     830,
     821,
-    822
+    822,
+    219
    ]
   },
   "BookMyShow Plays": {
-   "by": "mac",
-   "count": 213,
+   "by": "proxy",
+   "count": 84,
    "failed_cities": [
-    "Goa"
+    "Ahmedabad",
+    "Bengaluru",
+    "Chandigarh",
+    "Chennai",
+    "Delhi",
+    "Goa",
+    "Hyderabad",
+    "Kolkata",
+    "Pune"
    ],
-   "last_ok": "2026-11-30T13:33:19Z",
-   "last_run": "2026-11-30T13:33:19Z",
+   "last_ok": "2026-12-01T03:31:15Z",
+   "last_run": "2026-12-01T03:31:15Z",
    "recent": [
-    71,
     246,
     248,
     232,
@@ -59,19 +66,27 @@
     210,
     90,
     225,
-    213
+    213,
+    84
    ]
   },
   "BookMyShow Sports": {
-   "by": "mac",
-   "count": 95,
+   "by": "proxy",
+   "count": 23,
    "failed_cities": [
-    "Goa"
+    "Ahmedabad",
+    "Bengaluru",
+    "Chandigarh",
+    "Chennai",
+    "Goa",
+    "Hyderabad",
+    "Jaipur",
+    "Kolkata",
+    "Pune"
    ],
-   "last_ok": "2026-11-30T13:33:19Z",
-   "last_run": "2026-11-30T13:33:19Z",
+   "last_ok": "2026-12-01T03:31:15Z",
+   "last_run": "2026-12-01T03:31:15Z",
    "recent": [
-    33,
     109,
     97,
     98,
@@ -84,7 +99,8 @@
     88,
     9,
     92,
-    95
+    95,
+    23
    ]
   },
   "District": {
@@ -298,10 +314,9 @@
   }
  },
  "total": {
-  "at": "2026-11-30T13:33:19Z",
-  "count": 2181,
+  "at": "2026-12-01T03:31:15Z",
+  "count": 1513,
   "recent": [
-   2591,
    2609,
    2587,
    2472,
@@ -320,8 +335,9 @@
    2127,
    2170,
    2186,
-   2181
+   2181,
+   1513
   ]
  },
- "updated_at": "2026-11-30T13:33:19Z"
+ "updated_at": "2026-12-01T03:31:15Z"
 }

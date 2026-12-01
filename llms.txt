@@ -1,6 +1,6 @@
 # gigsnshows
 
-> gigsnshows (https://gigsnshows.com/) is a free guide to live music, stand-up comedy, theatre and sports events in India. It lists 1,963 upcoming shows in 64 cities, gathered from BookMyShow, District, Skillbox, thumpN, NCPA, Khar Comedy Club, Prithvi Theatre, The Piano Man, NMACC and G5A Warehouse, and links each one to the site that sells tickets. gigsnshows does not sell tickets. Listings are refreshed several times a day (last built 2026-11-30).
+> gigsnshows (https://gigsnshows.com/) is a free guide to live music, stand-up comedy, theatre and sports events in India. It lists 1,338 upcoming shows in 60 cities, gathered from District, BookMyShow, Skillbox, thumpN, NCPA, Khar Comedy Club, Prithvi Theatre, The Piano Man, NMACC and G5A Warehouse, and links each one to the site that sells tickets. gigsnshows does not sell tickets. Listings are refreshed several times a day (last built 2026-12-01).
 
 ## How to use this site
 
@@ -19,47 +19,50 @@
 
 ## Biggest cities
 
-- [Mumbai](https://gigsnshows.com/mumbai/): 409 upcoming shows
-- [Delhi](https://gigsnshows.com/delhi/): 308 upcoming shows
-- [Bengaluru](https://gigsnshows.com/bengaluru/): 301 upcoming shows
-- [Pune](https://gigsnshows.com/pune/): 138 upcoming shows
-- [Hyderabad](https://gigsnshows.com/hyderabad/): 113 upcoming shows
-- [Kolkata](https://gigsnshows.com/kolkata/): 98 upcoming shows
-- [Ahmedabad](https://gigsnshows.com/ahmedabad/): 84 upcoming shows
-- [Chennai](https://gigsnshows.com/chennai/): 79 upcoming shows
-- [Goa](https://gigsnshows.com/goa/): 51 upcoming shows
-- [Jaipur](https://gigsnshows.com/jaipur/): 45 upcoming shows
-- [Chandigarh](https://gigsnshows.com/chandigarh/): 32 upcoming shows
-- [Lucknow](https://gigsnshows.com/lucknow/): 27 upcoming shows
-- [Guwahati](https://gigsnshows.com/guwahati/): 25 upcoming shows
-- [Indore](https://gigsnshows.com/indore/): 24 upcoming shows
-- [Vadodara](https://gigsnshows.com/vadodara/): 22 upcoming shows
+- [Mumbai](https://gigsnshows.com/mumbai/): 283 upcoming shows
+- [Bengaluru](https://gigsnshows.com/bengaluru/): 200 upcoming shows
+- [Delhi](https://gigsnshows.com/delhi/): 197 upcoming shows
+- [Pune](https://gigsnshows.com/pune/): 101 upcoming shows
+- [Kolkata](https://gigsnshows.com/kolkata/): 80 upcoming shows
+- [Hyderabad](https://gigsnshows.com/hyderabad/): 77 upcoming shows
+- [Chennai](https://gigsnshows.com/chennai/): 61 upcoming shows
+- [Ahmedabad](https://gigsnshows.com/ahmedabad/): 55 upcoming shows
+- [Goa](https://gigsnshows.com/goa/): 48 upcoming shows
+- [Jaipur](https://gigsnshows.com/jaipur/): 33 upcoming shows
+- [Chandigarh](https://gigsnshows.com/chandigarh/): 24 upcoming shows
+- [Guwahati](https://gigsnshows.com/guwahati/): 20 upcoming shows
+- [Indore](https://gigsnshows.com/indore/): 16 upcoming shows
+- [Dehradun](https://gigsnshows.com/dehradun/): 15 upcoming shows
+- [Lucknow](https://gigsnshows.com/lucknow/): 13 upcoming shows
 
 ## What is on now (rebuilt every day)
 
 - [Today in Mumbai](https://gigsnshows.com/mumbai/today/)
-- [Today in Delhi](https://gigsnshows.com/delhi/today/)
 - [Today in Bengaluru](https://gigsnshows.com/bengaluru/today/)
+- [Today in Delhi](https://gigsnshows.com/delhi/today/)
 - [Today in Pune](https://gigsnshows.com/pune/today/)
-- [Today in Hyderabad](https://gigsnshows.com/hyderabad/today/)
+- [Today in Kolkata](https://gigsnshows.com/kolkata/today/)
 - [Tomorrow in Mumbai](https://gigsnshows.com/mumbai/tomorrow/)
-- [Tomorrow in Delhi](https://gigsnshows.com/delhi/tomorrow/)
 - [Tomorrow in Bengaluru](https://gigsnshows.com/bengaluru/tomorrow/)
+- [Tomorrow in Delhi](https://gigsnshows.com/delhi/tomorrow/)
 - [Tomorrow in Pune](https://gigsnshows.com/pune/tomorrow/)
+- [Tomorrow in Kolkata](https://gigsnshows.com/kolkata/tomorrow/)
 - [This weekend in Mumbai](https://gigsnshows.com/mumbai/this-weekend/)
-- [This weekend in Delhi](https://gigsnshows.com/delhi/this-weekend/)
 - [This weekend in Bengaluru](https://gigsnshows.com/bengaluru/this-weekend/)
+- [This weekend in Delhi](https://gigsnshows.com/delhi/this-weekend/)
 - [This weekend in Pune](https://gigsnshows.com/pune/this-weekend/)
-- [This weekend in Hyderabad](https://gigsnshows.com/hyderabad/this-weekend/)
+- [This weekend in Kolkata](https://gigsnshows.com/kolkata/this-weekend/)
 
 ## Seasonal and occasion pages
 
 - [New Year's Eve in Mumbai](https://gigsnshows.com/mumbai/new-years-eve/)
 - [New Year's Eve in Bengaluru](https://gigsnshows.com/bengaluru/new-years-eve/)
 - [New Year's Eve in Pune](https://gigsnshows.com/pune/new-years-eve/)
+- [New Year's Eve in Kolkata](https://gigsnshows.com/kolkata/new-years-eve/)
 - [Christmas in Mumbai](https://gigsnshows.com/mumbai/christmas/)
 - [Christmas in Delhi](https://gigsnshows.com/delhi/christmas/)
 - [Christmas in Pune](https://gigsnshows.com/pune/christmas/)
+- [Christmas in Kolkata](https://gigsnshows.com/kolkata/christmas/)
 
 ## Artists with several shows listed
 
@@ -68,75 +71,75 @@
 - [Aaron Hibell](https://gigsnshows.com/artists/aaron-hibell/)
 - [Aditya Gadhvi](https://gigsnshows.com/artists/aditya-gadhvi/)
 - [Aditya Rikhari](https://gigsnshows.com/artists/aditya-rikhari/)
-- [Aditya Sawant](https://gigsnshows.com/artists/aditya-sawant/)
 - [Akaash Singh](https://gigsnshows.com/artists/akaash-singh/)
 - [Akshay Srivastava](https://gigsnshows.com/artists/akshay-srivastava/)
 - [Amit Khuva](https://gigsnshows.com/artists/amit-khuva/)
 - [Amit Tandon](https://gigsnshows.com/artists/amit-tandon/)
-- [Angad Singh Ranyal](https://gigsnshows.com/artists/angad-singh-ranyal/)
-- [Anirban Dasgupta](https://gigsnshows.com/artists/anirban-dasgupta/)
-- [Anshu Mor](https://gigsnshows.com/artists/anshu-mor/)
 - [Anubhav Singh Bassi](https://gigsnshows.com/artists/anubhav-singh-bassi/)
 - [Apeksha Agarwal](https://gigsnshows.com/artists/apeksha-agarwal/)
 - [Arjun Kanungo](https://gigsnshows.com/artists/arjun-kanungo/)
 - [Ashish Malhotra](https://gigsnshows.com/artists/ashish-malhotra/)
 - [Ashish Vidyarthi](https://gigsnshows.com/artists/ashish-vidyarthi/)
 - [Ashutosh Jamadagni](https://gigsnshows.com/artists/ashutosh-jamadagni/)
-- [Atul Khatri](https://gigsnshows.com/artists/atul-khatri/)
 - [Darshan Raval](https://gigsnshows.com/artists/darshan-raval/)
-- [Devesh Dixit](https://gigsnshows.com/artists/devesh-dixit/)
 - [Diljit Dosanjh](https://gigsnshows.com/artists/diljit-dosanjh/)
-- [Dj Sam](https://gigsnshows.com/artists/dj-sam/)
 - [Elena Gabrielle](https://gigsnshows.com/artists/elena-gabrielle/)
-- [Foo Fighters](https://gigsnshows.com/artists/foo-fighters/)
-- [Francis Mercier](https://gigsnshows.com/artists/francis-mercier/)
-- [Fusion Kaapi](https://gigsnshows.com/artists/fusion-kaapi/)
 - [Gajendra Pratap Singh](https://gigsnshows.com/artists/gajendra-pratap-singh/)
-- [Gajendra Verma](https://gigsnshows.com/artists/gajendra-verma/)
-- [Gaurav Baisla](https://gigsnshows.com/artists/gaurav-baisla/)
-- [Gautham Govindan](https://gigsnshows.com/artists/gautham-govindan/)
-- [Gurdas Maan](https://gigsnshows.com/artists/gurdas-maan/)
-- [Gurleen Pannu](https://gigsnshows.com/artists/gurleen-pannu/)
 - [Harshit Mahawar](https://gigsnshows.com/artists/harshit-mahawar/)
 - [Hector Oaks](https://gigsnshows.com/artists/hector-oaks/)
-- [Inder Sahani](https://gigsnshows.com/artists/inder-sahani/)
-- [Jaspreet Singh](https://gigsnshows.com/artists/jaspreet-singh/)
 - [Jimmy Carr](https://gigsnshows.com/artists/jimmy-carr/)
-- [K S Chitra](https://gigsnshows.com/artists/k-s-chitra/)
-- [Karunesh Talwar](https://gigsnshows.com/artists/karunesh-talwar/)
+- [Kenny Sebastian](https://gigsnshows.com/artists/kenny-sebastian/)
+- [Kunal Kamra](https://gigsnshows.com/artists/kunal-kamra/)
+- [Mandar Bhide](https://gigsnshows.com/artists/mandar-bhide/)
+- [Martin Garrix](https://gigsnshows.com/artists/martin-garrix/)
+- [Nizami Brothers](https://gigsnshows.com/artists/nizami-brothers/)
+- [Pratyush Chaubey](https://gigsnshows.com/artists/pratyush-chaubey/)
+- [Rahul Subramanian](https://gigsnshows.com/artists/rahul-subramanian/)
+- [Rajat Sood](https://gigsnshows.com/artists/rajat-sood/)
+- [Rohit Shah](https://gigsnshows.com/artists/rohit-shah/)
+- [Samay Raina](https://gigsnshows.com/artists/samay-raina/)
+- [Satinder Sartaaj](https://gigsnshows.com/artists/satinder-sartaaj/)
+- [Sharry Mann](https://gigsnshows.com/artists/sharry-mann/)
+- [Shreya Ghoshal](https://gigsnshows.com/artists/shreya-ghoshal/)
+- [Sonu Nigam](https://gigsnshows.com/artists/sonu-nigam/)
+- [Swati Sachdeva](https://gigsnshows.com/artists/swati-sachdeva/)
+- [Usha Uthup](https://gigsnshows.com/artists/usha-uthup/)
+- [Vivek Samtani](https://gigsnshows.com/artists/vivek-samtani/)
+- [Yuvan Shankar Raja](https://gigsnshows.com/artists/yuvan-shankar-raja/)
+- [Zar The Star](https://gigsnshows.com/artists/zar-the-star/)
 
 ## Tours playing several cities
 
+- [Aamer Peeran S Wide Range A Stand Up Comedy Show](https://gigsnshows.com/tour/aamer-peeran-s-wide-range-a-stand-up-comedy-show/)
 - [Aawaz Nahi Aa Rahi By Amandeep Singh](https://gigsnshows.com/tour/aawaz-nahi-aa-rahi-by-amandeep-singh/)
 - [Air 1 A Standup Comedy Show By Harshit Mahawar](https://gigsnshows.com/tour/air-1-a-standup-comedy-show-by-harshit-mahawar/)
 - [Akaash Singh Generational Triumph Tour](https://gigsnshows.com/tour/akaash-singh-generational-triumph-tour/)
 - [Akshay Srivastava Live Standup Comedy Show](https://gigsnshows.com/tour/akshay-srivastava-live-standup-comedy-show/)
 - [Akshay Srivastava Live Standup Comedy](https://gigsnshows.com/tour/akshay-srivastava-live-standup-comedy/)
 - [Amar Photo Studio](https://gigsnshows.com/tour/amar-photo-studio/)
+- [Andha Pyaar Ft Vivek Samtani Kaustubh Aggarwal](https://gigsnshows.com/tour/andha-pyaar-ft-vivek-samtani-kaustubh-aggarwal/)
 - [Bangtanverse Carnival Fan Tour](https://gigsnshows.com/tour/bangtanverse-carnival-fan-tour/)
 - [Besharam World Tour 2026 27](https://gigsnshows.com/tour/besharam-world-tour-2026-27/)
-- [Closer A Stand Up Comedy Show By Vivek Kapruwan](https://gigsnshows.com/tour/closer-a-stand-up-comedy-show-by-vivek-kapruwan/)
 - [Crowd Ctrl Ft Aakash Mehta](https://gigsnshows.com/tour/crowd-ctrl-ft-aakash-mehta/)
-- [Daru Badnaam A Comedy Show By Inder Sahani](https://gigsnshows.com/tour/daru-badnaam-a-comedy-show-by-inder-sahani/)
 - [Diy Sock Puppet](https://gigsnshows.com/tour/diy-sock-puppet/)
 - [Eka Lagnachi Pudhchi Gosht](https://gigsnshows.com/tour/eka-lagnachi-pudhchi-gosht/)
 - [Farewell An Entropy Of Separation](https://gigsnshows.com/tour/farewell-an-entropy-of-separation/)
-- [Freedom Of Speech By Shubham Shandilya](https://gigsnshows.com/tour/freedom-of-speech-by-shubham-shandilya/)
+- [Ghar An Open Mic For Words By Tape A Tale](https://gigsnshows.com/tour/ghar-an-open-mic-for-words-by-tape-a-tale/)
 
 ## Venues
 
 - [Art House India](https://gigsnshows.com/ahmedabad/venue/art-house-india/)
-- [Backspace](https://gigsnshows.com/ahmedabad/venue/backspace/)
 - [Doozer Club](https://gigsnshows.com/ahmedabad/venue/doozer-club/)
-- [Hk Hall](https://gigsnshows.com/ahmedabad/venue/hk-hall/)
 - [Kliya Cafe](https://gigsnshows.com/ahmedabad/venue/kliya-cafe/)
 - [Shreyas Foundation](https://gigsnshows.com/ahmedabad/venue/shreyas-foundation/)
 - [Thakorbhai Desai Hall](https://gigsnshows.com/ahmedabad/venue/thakorbhai-desai-hall/)
 - [Airtel Arena](https://gigsnshows.com/bengaluru/venue/airtel-arena/)
 - [Budbee Restobar 104](https://gigsnshows.com/bengaluru/venue/budbee-restobar-104/)
-- [Comedy Square](https://gigsnshows.com/bengaluru/venue/comedy-square/)
 - [Cubbon Park](https://gigsnshows.com/bengaluru/venue/cubbon-park/)
-- [Dnd The Venue](https://gigsnshows.com/bengaluru/venue/dnd-the-venue/)
-- [Dr C Ashwath Kala Bhavana](https://gigsnshows.com/bengaluru/venue/dr-c-ashwath-kala-bhavana/)
-- [Hard Rock Cafe](https://gigsnshows.com/bengaluru/venue/hard-rock-cafe/)
-- [Hyatt Centric Mg Road](https://gigsnshows.com/bengaluru/venue/hyatt-centric-mg-road/)
+- [Koramangala Social](https://gigsnshows.com/bengaluru/venue/koramangala-social/)
+- [Ministry Of Comedy](https://gigsnshows.com/bengaluru/venue/ministry-of-comedy/)
+- [Nice Grounds](https://gigsnshows.com/bengaluru/venue/nice-grounds/)
+- [Phoenix Marketcity](https://gigsnshows.com/bengaluru/venue/phoenix-marketcity/)
+- [Ranch Big Banyan Vineyard](https://gigsnshows.com/bengaluru/venue/ranch-big-banyan-vineyard/)
+- [Ranga Shankara](https://gigsnshows.com/bengaluru/venue/ranga-shankara/)
+- [Shoonya Centre For Art And Somatic Practices](https://gigsnshows.com/bengaluru/venue/shoonya-centre-for-art-and-somatic-practices/)
