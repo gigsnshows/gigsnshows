@@ -558,6 +558,9 @@
   .getapp { position: relative; z-index: 21; display: flex; align-items: center; justify-content: center; min-height: 36px; padding: 6px 40px 6px 14px;
     background: linear-gradient(90deg, rgba(10,132,255,.24), rgba(139,92,246,.22) 50%, rgba(255,45,149,.24)); border-bottom: 1px solid var(--line); }
   .getapp[hidden] { display: none; }
+  .getapp.closing { overflow: hidden; min-height: 0; padding-top: 0; padding-bottom: 0; opacity: 0;
+    transition: height 300ms ease, padding 300ms ease, opacity 200ms ease; }
+  @media (max-width: 640px) { .getapp { min-height: 32px; padding: 4px 38px 4px 12px; } .getapp .go { font-size: 0.78rem; } }
   .getapp .go { display: inline-flex; align-items: center; gap: 8px; font-size: 0.84rem; font-weight: 700; color: var(--ink); }
   .getapp .go svg { width: 15px; height: 15px; }
   .getapp .go i { font-style: normal; font-size: 1.1rem; line-height: 1; opacity: .8; }
@@ -862,7 +865,7 @@
 <div class="ambient" aria-hidden="true"></div>
 
 <div class="getapp" id="getApp" hidden>
-  <button class="go" data-getapp><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Get gigsnshows on your phone <i aria-hidden="true">›</i></button>
+  <button class="go" data-getapp><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span>Get gigsnshows on your phone</span> <i aria-hidden="true">›</i></button>
   <button class="x" data-getapp-no aria-label="Hide this">×</button>
 </div>
 
@@ -1524,7 +1527,8 @@
       if (sessionStorage.getItem("whatsOn.offered")) return;
       sessionStorage.setItem("whatsOn.offered", "1");
     } catch {}
-    installBar.hidden = false;
+    // The offer is the slim strip at the top of the page (never a pop-up over the shows); it was already shown
+    // this visit, so this only records the moment.
     track("install_offer", { reason });
   }
   function queueInstallOffer(reason) {  // from the swipe view the offer waits until it's closed
@@ -1592,15 +1596,37 @@
     }
   } catch {}
   const getApp = document.getElementById("getApp"), LS_STRIP_NO = "whatsOn.stripNo";
+  // The "get the app" strip sits above the page, never over a show: once a visit, for 45 seconds, then it slides
+  // away by itself. "×" keeps it away for 30 days; it never shows once the app is installed.
+  const STRIP_SECONDS = 45;
+  let stripTimer = null;
   function syncGetApp() {
     let hide = isStandalone();
-    try { hide = hide || !!localStorage.getItem(LS_INSTALLED) || Date.now() - Number(localStorage.getItem(LS_STRIP_NO) || 0) < 30 * 864e5; } catch {}
-    getApp.hidden = hide;
+    try {
+      hide = hide || !!localStorage.getItem(LS_INSTALLED) || Date.now() - Number(localStorage.getItem(LS_STRIP_NO) || 0) < 30 * 864e5
+        || !!sessionStorage.getItem("whatsOn.stripShown");
+    } catch {}
+    if (hide) { closeStrip(false); return; }
+    getApp.querySelector(".go span").textContent = platform() === "desktop" ? "Get gigsnshows on your phone" : "Add gigsnshows to your home screen";
+    getApp.hidden = false;
+    try { sessionStorage.setItem("whatsOn.stripShown", "1"); } catch {}
+    clearTimeout(stripTimer);
+    stripTimer = setTimeout(() => closeStrip(true), STRIP_SECONDS * 1000);
+  }
+  function closeStrip(animate) {
+    clearTimeout(stripTimer);
+    if (getApp.hidden) return;
+    const h = getApp.offsetHeight, below = scrollY > h;  // reading further down: keep the page still as it goes
+    const done = () => { getApp.hidden = true; getApp.classList.remove("closing"); if (below) scrollBy(0, -h); };
+    if (!animate || below || matchMedia("(prefers-reduced-motion: reduce)").matches) return done();
+    getApp.style.height = h + "px";
+    requestAnimationFrame(() => { getApp.classList.add("closing"); getApp.style.height = "0px"; });
+    setTimeout(() => { getApp.style.height = ""; done(); }, 320);
   }
   syncGetApp();
   document.addEventListener("click", ev => {
     if (ev.target.closest("[data-getapp]")) { track("getapp_click", { device: platform() }); installApp(platform() === "desktop" ? "top-desktop" : "top"); return; }
-    if (ev.target.closest("[data-getapp-no]")) { try { localStorage.setItem(LS_STRIP_NO, String(Date.now())); } catch {} syncGetApp(); }
+    if (ev.target.closest("[data-getapp-no]")) { try { localStorage.setItem(LS_STRIP_NO, String(Date.now())); } catch {} closeStrip(true); }
   });
   if (new URLSearchParams(location.search).get("install")) setTimeout(() => { if (!isStandalone()) installApp("link"); }, 1500);  // gigsnshows.com/?install=1
   if ("serviceWorker" in navigator) addEventListener("load", () => { navigator.serviceWorker.register("/sw.js").catch(() => {}); });
