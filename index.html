@@ -805,7 +805,7 @@
     .tray-head { margin: 0 0 8px; }
     .tray h2 { font-size: 1.15rem; }
     .shelf {
-      grid-auto-columns: calc((100vw - 120px) / 7.15); gap: 8px;
+      grid-auto-columns: clamp(150px, calc((100vw - 120px) / 7.15), 300px); gap: 8px;
       margin: 0 calc(50% - 50vw); padding: 4px calc(50vw - 50%) 6px; scroll-padding-inline: calc(50vw - 50%); scroll-snap-type: none;
     }
     .shelf-wrap .arrow.prev { left: calc(50% - 50vw + 8px); }
