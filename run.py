@@ -23,7 +23,7 @@ from pathlib import Path
 import yaml
 
 import health
-from scrapers import base
+from scrapers import base, parsers
 from scrapers.base import NOT_SHOWS, fix_category, get_html, now_iso
 from scrapers import seo, sharepages
 from scrapers.genres import catalog, language, languages, tag
@@ -165,6 +165,8 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
     if WHERE == "proxy" and not any("proxy" in s.get("runs_on", []) for s in sources if s.get("proxy")):
         print("Proxied collector on trial: reading and reporting only; the listings are not changed.")
         dry_run = True
+        # its reading progress stays on the server too, outside the repository, so a trial run commits nothing
+        parsers.BMS_PAGES = Path.home() / ".gns-bms-pages-trial.json"
     today = date.today().isoformat()
     collected, failed, ran = [], {}, []  # failed: source -> cities whose pages all came back empty; ran: sources read
     if remerge:
