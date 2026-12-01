@@ -4,7 +4,7 @@
  * only the fallback. It touches nothing except this site's own page, calendar code, icons and
  * listings (Firebase, Google Analytics and ticket sites are left alone).
  */
-const CACHE = "gigsnshows-v1";
+const CACHE = "gigsnshows-v2";
 const SHELL = ["/", "/calendar.js", "/manifest.webmanifest", "/icon-192.png", "/icon-512.png", "/data/events.json"];
 const KEEP = new Set(SHELL);
 
@@ -27,7 +27,9 @@ self.addEventListener("activate", event => {
 async function networkFirst(request, key) {
   const cache = await caches.open(CACHE);
   try {
-    const response = await fetch(request);
+    // "no-cache": always ask the site whether there's a newer copy (a quick check when nothing changed), so an
+    // update shows on the next open instead of up to 10 minutes later from the browser's own cache.
+    const response = await fetch(request.url, { cache: "no-cache", credentials: "same-origin" });
     if (response.ok && key) cache.put(key, response.clone());
     return response;
   } catch (err) {
