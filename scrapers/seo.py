@@ -123,7 +123,7 @@ header{padding:18px 0;border-bottom:1px solid var(--line)}header .wrap{display:f
 .top a{color:var(--ink2);text-decoration:none;font-size:.9rem;margin-left:16px}.top a:hover{color:var(--ink)}
 main{padding:24px 0 48px}.crumbs{font-size:.85rem;color:var(--ink3);margin:0 0 14px}.crumbs a{color:var(--ink2);text-decoration:none}
 h1{font-family:var(--brand);font-size:2rem;line-height:1.15;margin:0 0 8px}h2{font-size:1.15rem;margin:32px 0 10px}
-.meta{color:var(--ink2);margin:0 0 14px}.lead{color:var(--ink2);margin:0 0 18px}
+.meta{color:var(--ink2);margin:0 0 14px}.lead{color:var(--ink2);margin:0 0 18px}.src{color:var(--ink3);font-size:.92rem;margin:0 0 18px}.src a{color:var(--ink2)}
 .poster{width:100%;aspect-ratio:16/9;max-height:420px;object-fit:cover;border-radius:14px;margin:0 0 18px;background:var(--bg-3)}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.tag{padding:3px 11px;border-radius:999px;background:var(--fill-2);font-size:.8rem;font-weight:600}
 .dates{list-style:none;margin:0;padding:0;display:grid;gap:10px}.dates li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--fill)}
@@ -557,6 +557,7 @@ def page(title, desc, path, body, extra_head="", image=None, ld=None, noindex=Fa
     return doc.replace('<a class="btn alt" href="/?', '<a class="btn alt" rel="nofollow" href="/?').replace('<a class="btn" href="/?', '<a class="btn" rel="nofollow" href="/?').replace('<a href="/?', '<a rel="nofollow" href="/?')
 
 
+SUMMARY = {}  # show id -> our own summary of it, set while its page is written (for its event data)
 PERFORMER = {}  # show id -> artist name, set while a site is being written (from the artist pages' matching)
 GROUP_WORDS = re.compile(r"^the\b|\b(band|project|collective|orchestra|trio|quartet|ensemble|choir|crew|brothers|sisters)\b", re.I)
 
@@ -584,8 +585,8 @@ def event_ld(show, e):
         ld["organizer"] = {"@type": "Organization", "name": e["organizer"], "url": e["organizer_url"]}
     if show.image:
         ld["image"] = [show.image]
-    if show.about:
-        ld["description"] = show.about
+    if SUMMARY.get(show.id) or show.about:
+        ld["description"] = SUMMARY.get(show.id) or about_excerpt(show.about)
     if link:
         offer = {"@type": "Offer", "url": link, "priceCurrency": "INR", "availability": "https://schema.org/InStock"}
         if e.get("price_from"):
@@ -596,7 +597,63 @@ def event_ld(show, e):
     return ld
 
 
-def show_page(show, related, hubs=""):
+ABOUT_SHOWN = 300  # characters of the ticketing site's own description shown on a show page (the app keeps it whole)
+
+
+def human_days(events):
+    days = sorted({e["date"] for e in events})
+    a, b = date.fromisoformat(days[0]), date.fromisoformat(days[-1])
+    if len(days) == 1:
+        return when(events[0])
+    return f"{len(days)} dates from {a:%a} {a.day} {a:%b} to {b:%a} {b.day} {b:%b}"
+
+
+def show_summary(show, ctx):
+    """A few sentences of our own about a show, written from what we know across every source: who performs, what kind
+    of show, where and when, the price and the sellers, and how it sits among what else is on. Every word comes from the
+    listings' own facts, so nothing is invented; it is what this page adds over the ticketing sites' copy."""
+    f = show.first
+    cat_slug, cat_head, cat_label = CATEGORIES[show.category]
+    artist = ctx.get("artist")
+    genres = [GENRE_LABELS.get(g, g.replace("-", " ").title()) for g in show.genres[:2]]
+    title = calm_caps(show.title)
+    kind = {"music": "live music show", "comedy": "stand-up comedy show", "theatre": "play", "sports": "sports event"}.get(show.category, "live show")
+    if show.category == "theatre" and "musicals" in show.genres:
+        kind = "musical"
+    venues = list(dict.fromkeys(venue_short(e) for e in show.events if venue_short(e)))
+    where = human_list(venues[:3]) if venues else show.city
+    sellers = list(dict.fromkeys(link_for(e)[1] for e in show.events))
+    out = []
+    who = f"{artist} performs live in {show.city}" if artist and artist.lower() != show.title.lower() and artist.lower() in show.title.lower() else f"{title} is a {kind} in {show.city}"
+    if genres and not artist:
+        who += f" ({human_list(genres)})"
+    out.append(f"{who}, at {where}, on {human_days(show.events)}.")
+    if show.price:
+        out.append(f"Tickets start at ₹{int(show.price):,} on {human_list(sellers)}.")
+    else:
+        out.append(f"Tickets are on {human_list(sellers)}.")
+    if ctx.get("other_cities"):
+        oc = ctx["other_cities"]
+        places = human_list(oc) if len(oc) <= 4 else ", ".join(oc[:4]) + f" and {len(oc) - 4} more cities"
+        out.append(f"{artist or title} also plays {places} on this tour.")
+    if ctx.get("venue_count", 0) > 1:
+        out.append(f"It is one of {ctx['venue_count']} upcoming shows at {venues[0]}.")
+    if ctx.get("same_week", 0) > 1:
+        out.append(f"There are {ctx['same_week']} {cat_label} shows in {show.city} the same week.")
+    return " ".join(out)
+
+
+def about_excerpt(text, limit=ABOUT_SHOWN):
+    """The start of the ticketing site's description, cut at a sentence (or word) end."""
+    text = re.sub(r"\s+", " ", text or "").strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    end = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+    return cut[:end + 1] if end > limit * 0.5 else cut.rsplit(" ", 1)[0].rstrip(",;:-– ") + "…"
+
+
+def show_page(show, related, hubs="", ctx=None):
     cat_slug, cat_head, cat_label = CATEGORIES[show.category]
     city_slug = slug(show.city)
     link, platform = link_for(show.first)
@@ -613,6 +670,7 @@ def show_page(show, related, hubs=""):
     price = from_price(show.price)
     aliases = aliases_for(show.title)
     qa = show_faq(show)
+    summary = SUMMARY[show.id] = show_summary(show, ctx or {})
     body = f"""<p class="crumbs"><a href="/">Home</a> › <a href="/{city_slug}/">{esc(show.city)}</a> › <a href="/{city_slug}/{cat_slug}/">{esc(cat_head)}</a></p>
 <article>
 {img_tag(show.image, 800, 'class="poster" width="800" height="450" ', esc(show.title), "eager") if show.image else ''}
@@ -620,7 +678,8 @@ def show_page(show, related, hubs=""):
 <p class="meta">{esc(when(f))} · {esc(venue_short(f))}, {esc(show.city)}{esc(price)}{f' · {len(show.events)} dates' if len(show.events) > 1 else ''}</p>
 <div class="tags">{tags}</div>
 {hubs}
-{f'<p class="lead">{esc(show.about)}</p>' if show.about else ''}
+<p class="lead">{esc(summary)}</p>
+{f'<p class="src">From the {esc(platform)} listing: {esc(about_excerpt(show.about))}{f""" <a href="{esc(link)}" target="_blank" rel="noopener nofollow">Full details on {esc(platform)}</a>""" if len(show.about) > ABOUT_SHOWN else ""}</p>' if show.about else ''}
 {f'<p class="upd">Also searched as: {esc(", ".join(aliases))}</p>' if aliases else ''}
 <h2>{'Dates and venues' if len(show.events) > 1 else 'Date and venue'}</h2>
 <ul class="dates">{dates}</ul>
@@ -635,7 +694,7 @@ def show_page(show, related, hubs=""):
     in_city = "" if show.city.lower() in show.title.lower() else f" in {show.city}"
     desc = (f"{name}{kind}{in_city}: {venue_short(f)}, {when(f, True)}{price}. Tickets on {platform}. "
             + (f"Also searched as {', '.join(aliases[:2])}. " if aliases else "")
-            + (show.about[:70].rsplit(' ', 1)[0] + "…" if show.about else ""))
+            )
     shown = calm_caps(clip(show.title, 80))
     day = when(f).split(",")[0]
     tail = f"{kind}{'' if 'ticket' in show.title.lower() else ' Tickets'}{in_city}, {day} | gigsnshows"
@@ -1495,7 +1554,13 @@ def write(events, root, today=None):
             hubs.append(f'<a href="/{tour_path(tg)}">{esc(s.title if len(s.title) < 40 else "This show")} in {len({x.city for x in tg})} cities</a>')
         if s.id in artist_of:
             hubs.append(f'<a href="/{artist_path(artist_of[s.id])}">All {esc(artist_of[s.id])} shows</a>')
-        out[s.path + "index.html"] = show_page(s, related[:6], f'<p class="upd">{" · ".join(hubs)}</p>' if hubs else "")
+        ctx = {"artist": artist_of.get(s.id), "venue_count": len(vg) if vg else 0}
+        group = artists.get(artist_of[s.id]) if s.id in artist_of else tg
+        if group:
+            ctx["other_cities"] = sorted({x.city for x in group} - {s.city})
+        d0 = date.fromisoformat(s.first["date"])
+        ctx["same_week"] = 1 + sum(1 for r in related if abs((date.fromisoformat(r.first["date"]) - d0).days) <= 3)
+        out[s.path + "index.html"] = show_page(s, related[:6], f'<p class="upd">{" · ".join(hubs)}</p>' if hubs else "", ctx)
     by_city = defaultdict(list)
     for s in shows:
         by_city[s.city].append(s)

@@ -402,3 +402,19 @@ def test_ended_pages_are_kept_out_of_search():
     assert '<meta name="robots" content="noindex, follow">' in ended and ended.count("noindex") == 1
     assert seo.noindex(ended) == ended  # once only
     assert "noindex" not in page
+
+
+def test_show_page_leads_with_our_own_summary_and_only_an_excerpt_of_the_sellers_text():
+    long_about = "A night of songs. " * 40
+    ev = {"id": "e1", "title": "Kushal Bhanushali LIVE", "category": "comedy", "city": "Mumbai", "date": "2099-12-27", "time": "16:00",
+          "venue": "The Habitat", "source": "BookMyShow", "url": "https://in.bookmyshow.com/x", "price_from": 499, "about": long_about}
+    show = seo.Show("Mumbai", "kushalbhanushalilive", [ev])
+    h = seo.show_page(show, [], "", {"artist": "Kushal Bhanushali", "venue_count": 16, "same_week": 10,
+                                     "other_cities": ["Ahmedabad", "Bengaluru", "Delhi", "Hyderabad", "Pune"]})
+    lead = re.search(r'<p class="lead">(.*?)</p>', h).group(1)
+    assert lead.startswith("Kushal Bhanushali performs live in Mumbai, at The Habitat, on Sun 27 Dec, 4 pm.")
+    assert "₹499 on BookMyShow" in lead and "Ahmedabad, Bengaluru, Delhi, Hyderabad and 1 more cities" in lead
+    assert "one of 16 upcoming shows at The Habitat" in lead
+    assert long_about.strip() not in h  # only an excerpt of the seller's own copy
+    assert "From the BookMyShow listing: A night of songs." in h and "Full details on BookMyShow" in h
+    assert '"description": "Kushal Bhanushali performs live' in h  # event data carries our summary
