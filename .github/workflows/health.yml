@@ -1,13 +1,14 @@
 name: Health check
 
-# Twice a day, after the collectors have run (07:00 / 07:30 and 17:00 / 17:30 IST), this reads
+# Three times a day, half an hour after each refresh (every source is fresh by 10:00, 14:00 and 18:00 IST), this reads
 # data/health.json and the live site. If something is off the run fails, and GitHub emails you
 # about the failed run; open it (Actions tab) to see what and why. A source that returns far
 # fewer shows than usual, a collector that has stopped, the site or its certificate, or the
 # database being unreachable all count. See health.py for exactly what is checked.
 on:
   schedule:
-    - cron: "0 3 * * *"    # 08:30 IST
+    - cron: "0 5 * * *"    # 10:30 IST, half an hour after each refresh (all sources are fresh by 10:00, 14:00, 18:00)
+    - cron: "0 9 * * *"    # 14:30 IST
     - cron: "0 13 * * *"   # 18:30 IST
   workflow_dispatch:
     inputs:
