@@ -94,7 +94,7 @@ def record(ran, collected, failed, today, where, total, coverage=None):
 def seed():
     """Start the record from the listings as they stand, so the first checks have something to compare."""
     d = json.loads(EVENTS.read_text())
-    sources = yaml.safe_load((ROOT / "sources.yaml").read_text())
+    sources = [s for s in yaml.safe_load((ROOT / "sources.yaml").read_text()) if not s.get("movies")]
     h = {"sources": {}, "total": {"count": d["count"], "at": d["updated_at"], "recent": [d["count"]]}, "updated_at": d["updated_at"]}
     for src in sources:
         n = sum(1 for e in d["events"] if src["name"] in e.get("sources", [e["source"]]))
@@ -258,10 +258,27 @@ def site_checks():
     return errors, warnings, notes
 
 
+def check_movies():
+    """Films in cinemas (data/movies.json): a warning, never a failure, when they go stale or thin out."""
+    try:
+        m = json.loads((ROOT / "data" / "movies.json").read_text())
+    except (OSError, ValueError):
+        return []
+    age = hours_since(m.get("updated_at"))
+    n = len(m.get("movies", []))
+    out = []
+    if age is not None and age > 36:
+        out.append(f"Movies: not refreshed for {age:.0f} hours")
+    if n < 50:
+        out.append(f"Movies: only {n} films listed")
+    return out
+
+
 def check(offline=False):
     h = load()
-    sources = yaml.safe_load((ROOT / "sources.yaml").read_text())
+    sources = [s for s in yaml.safe_load((ROOT / "sources.yaml").read_text()) if not s.get("movies")]
     errors, warnings, rows = check_sources(h, sources)
+    warnings += check_movies()
     notes = []
     if not offline:
         e2, w2, notes = site_checks()

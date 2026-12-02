@@ -5,3 +5,4 @@ __pycache__/
 data/.fresh.json
 build/
 data/.daily-*
+data/.movies-fresh.json

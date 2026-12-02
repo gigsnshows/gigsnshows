@@ -171,6 +171,31 @@
     - {url: https://www.thepianoman.in/venue/event/list/2, city: Delhi}
     - {url: https://www.thepianoman.in/venue/event/list/3, city: Delhi}
 
+# ---------------------------------------------------------------- movies (data/movies.json; see movies.py)
+# Films in cinemas, one entry per film per city with a link to each platform that sells it.
+- name: District Movies
+  movies: true
+  platform: District
+  parser: district_movies
+  runs_on: [aws]
+  crawl_delay: 1
+  url: https://www.district.in/movies/{city}-movie-tickets
+  cities: {Mumbai: mumbai, Delhi: delhi-ncr, Bengaluru: bengaluru, Pune: pune, Hyderabad: hyderabad,
+           Chennai: chennai, Kolkata: kolkata, Ahmedabad: ahmedabad, Jaipur: jaipur, Goa: goa, Kochi: kochi,
+           Chandigarh: chandigarh, Lucknow: lucknow, Indore: indore, Surat: surat, Vadodara: vadodara,
+           Nagpur: nagpur, Bhopal: bhopal, Coimbatore: coimbatore, Guwahati: guwahati, Dehradun: dehradun}
+
+- name: BookMyShow Movies
+  movies: true
+  platform: BookMyShow
+  parser: bms_movies
+  runs_on: [mac]            # refuses cloud servers, like BookMyShow's other pages
+  proxy: BMS_PROXY
+  render: true              # the page adds more films as it scrolls
+  crawl_delay: 10
+  url: https://in.bookmyshow.com/explore/movies-{city}
+  cities: *bms_cities
+
 - name: Khar Comedy Club
   parser: kcc               # the club's config.js names the published sheet its own site lists shows from
   urls:

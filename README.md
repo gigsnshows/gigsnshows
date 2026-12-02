@@ -173,3 +173,15 @@ Nothing is sent by default. Make a free list on Buttondown or Substack, paste th
 ## A note on scraping
 
 None of these sites offer public APIs, so this reads their public pages. One run a day is polite; check each platform's terms if you plan to share the page widely.
+
+
+## Movies
+
+Films in cinemas live in `data/movies.json`, apart from the dated shows: a film runs every day for weeks at dozens of
+cinemas, so it's one entry per film per city with a link to each platform that sells it (see `movies.py`).
+District's city pages (`/movies/<city>-movie-tickets`, read on the server) carry every film now showing or open for
+advance booking, with genres, languages, certificate, running time, release date and trailer; BookMyShow's
+`explore/movies-<city>` (read on the Mac) adds its link to the same films and any film District doesn't have. The same
+film on both is matched by title, ignoring case, punctuation and format notes. Each run replaces a platform's films
+for the cities it read; a short read only adds. The site shows them in the Movies tab (Now showing, Coming soon, by
+language) and an "In cinemas" row on the home page; they stay out of the dated rows (Tonight, This weekend).

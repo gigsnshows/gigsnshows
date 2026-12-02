@@ -872,6 +872,16 @@
     .results { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 8px; }
   }
 
+  /* ---------- movie cards: cinema posters, certificate and languages, a link per platform ---------- */
+  .tile.movie .art picture { position: absolute; inset: 0; }
+  .tile.movie .art picture img { width: 100%; height: 100%; object-fit: cover; }
+  .tile.movie .foot { gap: 6px; }
+  .tile.movie .book { display: flex; gap: 4px; margin-left: auto; }
+  .tile.movie .book-on { text-decoration: none; font-size: 0.68rem; font-weight: 600; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-2); white-space: nowrap; }
+  .tile.movie .book-on:hover { color: var(--ink); border-color: var(--ink-3); }
+  @media (min-width: 641px) { .shelf .tile.movie .venue { display: none; } }
+  @media (max-width: 640px) { .tile.movie .book { display: none; } }
+
   /* ---------- light / dark toggle ---------- */
   @media (max-width: 720px) { .bar-right .theme-btn { display: none; } }
   .theme-btn .moon { display: none; }
@@ -1075,6 +1085,7 @@
     { key: "theatre", label: "Theatre" },
     { key: "sports",  label: "Sports" },
     { key: "comedy",  label: "Stand-up" },
+    { key: "movies",  label: "Movies" },
   ];
 
   // ---------- state (kept in the URL so views are shareable) ----------
@@ -1887,7 +1898,11 @@
       empty: activeVenue ? `No upcoming shows at <b>${esc(activeVenue.name)}</b> yet — check back soon.` : `Nothing from your favourite venues in ${esc(state.city)} right now.`,
     }));
 
-    TABS.filter(t => t.key !== "all").forEach(t => {
+    const showing = cityMovies().filter(m => !isComingSoon(m));
+    if (showing.length) sections.push(trayHtml("movies", "In cinemas", showing.length, showing.slice(0, 20).map(renderMovieTile),
+      { seeAll: seeAllFor("movies"), unit: "movie" }));
+
+    TABS.filter(t => t.key !== "all" && t.key !== "movies").forEach(t => {
       const items = groupShows(evs.filter(e => e.category === t.key).sort(byDateTime));
       if (items.length) sections.push(trayHtml(t.key, t.label, items.length, items.slice(0, 14).map(e => renderTile(e)), { seeAll: seeAllFor(t.key) }));
     });
@@ -1944,6 +1959,7 @@
   function renderList() {
     if (state.q.trim()) renderSearch();
     else if (state.tab === "all") renderHome();
+    else if (state.tab === "movies") renderMovies();
     else renderCategory();
     refreshArrows();
   }
@@ -2068,6 +2084,65 @@
     const ang = 120 + h % 120;
     return `<div class="poster" style="background:linear-gradient(${ang}deg, ${a}, ${b} 85%)"><b>${esc(e.title)}</b></div>`;
   }
+
+  // ---------- movies: data/movies.json, one entry per film per city with each platform's link ----------
+  let moviesData = [];
+  let movieLang = "";
+  const cityMovies = () => moviesData.filter(m => m.city === state.city);
+  const isComingSoon = m => !!m.release && m.release > todayISO;
+  function movieChip(m) {
+    if (!isComingSoon(m)) return "In cinemas";
+    const d = new Date(m.release + "T12:00:00");
+    return `Releasing ${fmtDay.format(d)} ${fmtDate.format(d)}`;
+  }
+  function renderMovieTile(m) {
+    const sources = m.sources || [];
+    const href = m.links[sources[0]] || "#";
+    const pic = m.image ? `<picture>${m.cover ? `<source media="(min-width: 641px)" srcset="${esc(sized(m.cover, 480))}">` : ""}${imgTag(m.image, 400)}</picture>` : "";
+    const langs = m.lang || [];
+    const meta = [m.cert, langs.slice(0, 2).join(", ") + (langs.length > 2 ? ` +${langs.length - 2}` : "")].filter(Boolean).join(" · ");
+    const book = sources.map(s => `<a class="book-on" href="${esc(m.links[s])}" target="_blank" rel="noopener" data-movie-book="${esc(s)}">${esc(s)}</a>`).join("");
+    return `<div class="tile movie" data-movie="${esc(m.id)}">
+      <div class="art">
+        <a class="art-link" href="${esc(href)}" target="_blank" rel="noopener" aria-label="${esc(m.title)}">
+          ${poster({ id: m.id, title: m.title, category: "movies" })}${pic}<span class="when">${movieChip(m)}</span>
+        </a>
+      </div>
+      <a class="body" href="${esc(href)}" target="_blank" rel="noopener">
+        <p class="name">${esc(m.title)}</p>
+        <p class="venue">${esc((m.genres || []).slice(0, 3).join(", "))}</p>
+      </a>
+      <div class="foot"><span class="meta">${esc(meta)}</span><span class="book">${book}</span></div>
+    </div>`;
+  }
+  function renderMovies() {
+    const all = cityMovies();
+    const main = document.getElementById("main");
+    if (!all.length) {
+      main.innerHTML = `<div class="empty"><b>No movies listed for ${esc(state.city)} yet.</b><br>Movies refresh every few hours from District and BookMyShow. Try another city, or check back soon.</div>`;
+      return;
+    }
+    const counts = {};
+    all.forEach(m => (m.lang || []).forEach(l => counts[l] = (counts[l] || 0) + 1));
+    const langs = Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
+    if (!counts[movieLang]) movieLang = "";
+    const bar = langs.length > 1 ? `<div class="genre-bar" role="toolbar" aria-label="Movie languages">
+        <button class="chip" data-movie-lang="" aria-pressed="${!movieLang}">All<small>${all.length}</small></button>
+        ${langs.map(l => `<button class="chip" data-movie-lang="${esc(l)}" aria-pressed="${movieLang === l}">${esc(l)}<small>${counts[l]}</small></button>`).join("")}
+      </div>` : "";
+    const shown = movieLang ? all.filter(m => (m.lang || []).includes(movieLang)) : all;
+    const now = shown.filter(m => !isComingSoon(m));
+    const soon = shown.filter(isComingSoon).sort((a, b) => a.release.localeCompare(b.release));
+    main.innerHTML = bar
+      + (now.length ? trayHtml("movies-now", "Now showing", now.length, now.map(renderMovieTile), { unit: "movie" }) : "")
+      + (soon.length ? trayHtml("movies-soon", "Coming soon", soon.length, soon.map(renderMovieTile), { unit: "movie", note: "Advance booking open" }) : "");
+  }
+  document.addEventListener("click", ev => {
+    const b = ev.target.closest("[data-movie-lang]");
+    if (b) { movieLang = b.dataset.movieLang; renderMovies(); refreshArrows(); return; }
+    const a = ev.target.closest(".tile.movie a");
+    if (a) track("movie_click", { platform: a.dataset.movieBook || "tile", city: state.city });
+  });
 
   function renderTile(e) {
     const sources = e.sources || [e.source];
@@ -2341,7 +2416,7 @@
         <div class="ob-actions"><span></span><button class="ob-primary" data-ob="next">Next</button></div>
       </div>`;
     } else {
-      const cats = TABS.filter(t => t.key !== "all");
+      const cats = TABS.filter(t => t.key !== "all" && t.key !== "movies");
       onboard.innerHTML = `<div class="ob-card">${skip}
         <p class="ob-step">Step 2 of 2</p>
         <h2 id="obTitle">What are you into?</h2>
@@ -4008,8 +4083,8 @@
         "out_of_scope", "Sorry, I can only help you find and book live shows.");
     }
     if (req.film && !found.shows.length && !req.category) {
-      return reply(`<p class="assist-msg">gigsnshows lists live shows, not films. Looking for a gig, play, stand-up or a match instead? ${SCOPE_EXAMPLES}</p>${tryChips}`,
-        "film", "gigsnshows lists live shows, not films.");
+      return reply(`<p class="assist-msg">For films in cinemas, open the <button class="see-all" data-foot-tab="movies">Movies</button> tab: what's showing in ${esc(state.city)}, with links to book on District and BookMyShow. Looking for a gig, play, stand-up or a match? ${SCOPE_EXAMPLES}</p>${tryChips}`,
+        "film", "For films, open the Movies tab.");
     }
 
     let note = "";
@@ -4410,6 +4485,9 @@
       state.city = (shared && shared.city) || find(state.city) || find(remembered) || citiesByShows()[0];
       if (state.q) { searchBar.hidden = false; searchBtn.setAttribute("aria-expanded", "true"); qInput.value = state.q; }
       renderFooter(); render();
+      fetch("data/movies.json", { cache: "no-store" }).then(r => r.ok ? r.json() : { movies: [] })
+        .then(m => { moviesData = m.movies || []; if (!state.q && (state.tab === "all" || state.tab === "movies")) renderList(); })
+        .catch(() => {});
       track("city_view", { city: state.city });
       count({ c: String(state.city).toLowerCase().replace(/[^a-z0-9]+/g, "-") });
       if (state.sharedId || state.planId || state.listId) track("shared_link_open", { status: state.planId ? "plan" : state.listId ? "list" : shared ? "opened" : "show_over" });

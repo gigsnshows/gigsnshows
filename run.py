@@ -24,6 +24,7 @@ import yaml
 
 import health
 from scrapers import base, parsers
+import movies
 from scrapers.base import NOT_SHOWS, fix_category, get_html, now_iso
 from scrapers import seo, sharepages
 from scrapers.genres import catalog, language, languages, tag
@@ -173,6 +174,9 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
         fresh = json.loads(FRESH.read_text())
         collected, failed, ran = fresh["events"], {k: set(v) for k, v in fresh["failed"].items()}, fresh.get("ran", [])
 
+    if not refilter:  # films in cinemas: their own list (data/movies.json), one entry per film per city
+        movies.run(sources, WHERE, get_html, dry_run=dry_run, remerge=remerge, only=only, set_proxy=base.set_proxy)
+    sources = [s for s in sources if not s.get("movies")]
     for src in [] if (remerge or refilter) else sources:  # --refilter reads nothing: it re-applies today's rules to the listings already published
         if only and only.lower() not in src["name"].lower():
             continue
