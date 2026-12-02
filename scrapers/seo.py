@@ -618,7 +618,7 @@ def show_summary(show, ctx):
     genres = [GENRE_LABELS.get(g, g.replace("-", " ").title()) for g in show.genres[:2]]
     title = calm_caps(show.title)
     kind = {"music": "live music show", "comedy": "stand-up comedy show", "theatre": "play", "sports": "sports event"}.get(show.category, "live show")
-    if show.category == "theatre" and "musicals" in show.genres:
+    if show.category == "theatre" and any("musical" in g for g in show.genres):
         kind = "musical"
     venues = list(dict.fromkeys(venue_short(e) for e in show.events if venue_short(e)))
     where = human_list(venues[:3]) if venues else show.city
