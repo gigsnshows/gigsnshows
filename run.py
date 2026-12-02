@@ -184,7 +184,9 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
     if WHERE == "proxy" and not any("proxy" in s.get("runs_on", []) for s in sources if s.get("proxy")):
         print("Proxied collector on trial: reading and reporting only; the listings are not changed.")
         dry_run = True
-        # its reading progress stays on the server too, outside the repository, so a trial run commits nothing
+    if WHERE == "proxy" and not os.environ.get("GNS_BMS_PAGES"):
+        # the proxied collector's reading progress (which BookMyShow pages it has read, and their shows) stays on the
+        # server, outside the clone that every run resets: kept from the trial on, so it carries on where the trial was
         parsers.BMS_PAGES = Path.home() / ".gns-bms-pages-trial.json"
     today = date.today().isoformat()
     collected, failed, ran = [], {}, []  # failed: source -> cities whose pages all came back empty; ran: sources read
