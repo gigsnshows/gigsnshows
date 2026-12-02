@@ -123,11 +123,11 @@ header{padding:18px 0;border-bottom:1px solid var(--line)}header .wrap{display:f
 .top a{color:var(--ink2);text-decoration:none;font-size:.9rem;margin-left:16px}.top a:hover{color:var(--ink)}
 main{padding:24px 0 48px}.crumbs{font-size:.85rem;color:var(--ink3);margin:0 0 14px}.crumbs a{color:var(--ink2);text-decoration:none}
 h1{font-family:var(--brand);font-size:2rem;line-height:1.15;margin:0 0 8px}h2{font-size:1.15rem;margin:32px 0 10px}
-.meta{color:var(--ink2);margin:0 0 14px}.lead{color:var(--ink2);margin:0 0 18px}.src{color:var(--ink3);font-size:.92rem;margin:0 0 18px}.src a{color:var(--ink2)}
+.meta{color:var(--ink2);margin:0 0 14px}.lead{color:var(--ink2);margin:0 0 18px}.src{color:var(--ink3);font-size:.92rem;margin:0 0 18px}.src a{color:var(--ink2)}details.faq{margin:28px 0 8px;border-top:1px solid var(--line);padding-top:14px}details.faq summary{cursor:pointer;font-weight:600;color:var(--ink2)}details.faq h3{font-size:1rem;margin:16px 0 4px}details.faq p{color:var(--ink2);margin:0}
 .poster{width:100%;aspect-ratio:16/9;max-height:420px;object-fit:cover;border-radius:14px;margin:0 0 18px;background:var(--bg-3)}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.tag{padding:3px 11px;border-radius:999px;background:var(--fill-2);font-size:.8rem;font-weight:600}
 .dates{list-style:none;margin:0;padding:0;display:grid;gap:10px}.dates li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--fill)}
-.dates b{display:block}.dates span{color:var(--ink2);font-size:.9rem}.dates a.cal{display:inline-block;margin-top:4px;color:var(--ink2);font-size:.85rem}.dates a.cal:hover{color:var(--ink)}
+.dates b{display:block}.dates span{color:var(--ink2);font-size:.9rem}.dates a.cal{display:inline-block;margin:4px 0 0 10px;color:var(--ink2);font-size:.85rem}.dates a.cal:hover{color:var(--ink)}
 .btn{display:inline-block;padding:11px 20px;border-radius:999px;background:var(--ink);color:var(--on-ink);font-weight:700;text-decoration:none;white-space:nowrap}
 .btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}.cta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
 .cats{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}.cats a{padding:7px 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:.9rem}.cats a[aria-current]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
@@ -464,6 +464,15 @@ def faq_html(qa, heading):
     return f'<section class="faq"><h2>{esc(heading)}</h2>{items}</section>'
 
 
+def faq_details(qa):
+    """A show page's questions, folded away under one line: the answers mostly restate the page, so they stay out of
+    the reader's way but are still there for search engines and for anyone who opens them."""
+    if not qa:
+        return ""
+    items = "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in qa)
+    return f'<details class="faq"><summary>Questions about this show</summary>{items}</details>'
+
+
 def faq_ld(qa):
     return {"@context": "https://schema.org", "@type": "FAQPage",
             "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]} if qa else None
@@ -644,6 +653,31 @@ def show_summary(show, ctx):
     return " ".join(out)
 
 
+def show_context(show, ctx):
+    """What this page adds that the title, date line and buttons above don't already say, in one or two short
+    sentences with the links folded in: the tour, the venue's other shows, and what else is on that week."""
+    cat_slug, cat_head, cat_label = CATEGORIES[show.category]
+    city_slug = slug(show.city)
+    venue = venue_short(show.first)
+    out = []
+    oc = ctx.get("other_cities") or []
+    tour_url = ctx.get("artist_url") or ctx.get("tour_url")
+    if oc and tour_url:
+        named = human_list(oc) if len(oc) <= 3 else ", ".join(oc[:3]) + " and more"
+        out.append(f'<a href="/{esc(tour_url)}">On tour in {len(oc) + 1} cities</a>, including {esc(named)}.')
+    elif ctx.get("artist_url"):
+        out.append(f'<a href="/{esc(ctx["artist_url"])}">More from {esc(ctx["artist"])}</a>.')
+    bits = []
+    if ctx.get("venue_count", 0) > 1 and ctx.get("venue_url"):
+        bits.append(f'<a href="/{esc(ctx["venue_url"])}">{esc(venue)} has {ctx["venue_count"]} shows coming up</a>')
+    others = ctx.get("same_week", 0) - 1
+    if others > 0:
+        bits.append(f'{esc(show.city)} has <a href="/{city_slug}/{cat_slug}/">{others} more {esc(cat_label)} show{"s" if others > 1 else ""} that week</a>')
+    if bits:
+        out.append(", and ".join(bits) + ".")
+    return " ".join(out)
+
+
 BOILERPLATE = re.compile(r"^Book (?:online )?tickets (?:online )?for .{0,200}? on BookMyShow\b", re.I)  # says nothing about the show
 
 
@@ -666,7 +700,8 @@ def show_page(show, related, hubs="", ctx=None):
         f'<li><div><b>{esc(when(e))}</b><span>{esc(venue_short(e))}{", " + esc(e["city"]) if e["city"] != show.city else ""}'
         f'{esc(from_price(e.get("price_from")))}</span>'
         f'<a class="cal" href="{esc(gcal_url(e, f"{SITE}/{show.path}"))}" target="_blank" rel="noopener nofollow">Add to calendar</a></div>'
-        f'<a class="btn alt" data-ticket="{esc(link_for(e)[1])}" href="{esc(link_for(e)[0])}" target="_blank" rel="noopener nofollow">Tickets on {esc(link_for(e)[1])}</a></li>'
+        + (f'<a class="btn alt" data-ticket="{esc(link_for(e)[1])}" href="{esc(link_for(e)[0])}" target="_blank" rel="noopener nofollow">Tickets on {esc(link_for(e)[1])}</a>' if len(show.events) > 1 else '')
+        + '</li>'
         for e in show.events)
     tags = "".join(f'<span class="tag">{esc(t)}</span>' for t in [cat_head] + [GENRE_LABELS.get(g, g.replace("-", " ").title()) for g in show.genres[:3]])
     more = "".join(f'<li>{thumb(r.image)}<div><a class="t" href="/{r.path}">{esc(r.title)}</a>'
@@ -674,22 +709,22 @@ def show_page(show, related, hubs="", ctx=None):
     price = from_price(show.price)
     aliases = aliases_for(show.title)
     qa = show_faq(show)
-    summary = SUMMARY[show.id] = show_summary(show, ctx or {})
+    SUMMARY[show.id] = show_summary(show, ctx or {})  # the full version, for the event data
+    context = show_context(show, ctx or {})
     body = f"""<p class="crumbs"><a href="/">Home</a> › <a href="/{city_slug}/">{esc(show.city)}</a> › <a href="/{city_slug}/{cat_slug}/">{esc(cat_head)}</a></p>
 <article>
 {img_tag(show.image, 800, 'class="poster" width="800" height="450" ', esc(show.title), "eager") if show.image else ''}
 <h1>{esc(show.title)}</h1>
 <p class="meta">{esc(when(f))} · {esc(venue_short(f))}, {esc(show.city)}{esc(price)}{f' · {len(show.events)} dates' if len(show.events) > 1 else ''}</p>
 <div class="tags">{tags}</div>
-{hubs}
-<p class="lead">{esc(summary)}</p>
+{f'<p class="lead">{context}</p>' if context else hubs}
 {f'<p class="src">From the {esc(platform)} listing: {esc(about_excerpt(show.about))}{f""" <a href="{esc(link)}" target="_blank" rel="noopener nofollow">Full details on {esc(platform)}</a>""" if len(show.about) > ABOUT_SHOWN else ""}</p>' if show.about and not BOILERPLATE.match(show.about) else ''}
 {f'<p class="upd">Also searched as: {esc(", ".join(aliases))}</p>' if aliases else ''}
-<h2>{'Dates and venues' if len(show.events) > 1 else 'Date and venue'}</h2>
-<ul class="dates">{dates}</ul>
+{f'<h2>Dates and venues</h2><ul class="dates">{dates}</ul>' if len(show.events) > 1 else ''}
 <div class="cta"><a class="btn" data-ticket="{esc(platform)}" href="{esc(link)}" target="_blank" rel="noopener nofollow">Get tickets on {esc(platform)}</a>
 <a class="btn alt" href="/?city={esc(city_slug)}&amp;event={esc(f['id'])}">Save it, share it or plan it with friends</a></div>
-{faq_html(qa, f"Questions about {show.title}")}
+{f'<p class="upd"><a class="cal" href="{esc(gcal_url(f, f"{SITE}/{show.path}"))}" target="_blank" rel="noopener nofollow">Add to calendar</a></p>' if len(show.events) == 1 else ''}
+{faq_details(qa)}
 <p class="upd">Something we haven't answered? <a href="/contact.html?show={quote(f'{clip(show.title, 90)} ({SITE}/{show.path})')}" rel="nofollow">Ask us about this show</a>.</p>
 </article>
 {f'<h2>More {esc(cat_label)} in {esc(show.city)}</h2><ul class="list">{more}</ul>' if more else ''}"""
@@ -1463,12 +1498,14 @@ def ended_page(html_, today):
     html_ = re.sub(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")([^"]*)"',
                    lambda m: m.group(1) + "This event has ended. " + re.sub(r" ?Tickets on [^.]*\.", "", m.group(2)).strip() + '"', html_)
     html_ = re.sub(r'<a class="cal" [^>]*>.*?</a>', "", html_, flags=re.S)
+    html_ = re.sub(r'<p class="upd">\s*</p>\n?', "", html_)
     html_ = re.sub(r'<a class="btn alt" [^>]*>Tickets on [^<]*</a>', "", html_)
     crumbs = re.findall(r'<a href="(/[a-z0-9-]+/(?:[a-z0-9-]+/)?)">([^<]+)</a>', re.search(r'<p class="crumbs">.*?</p>', html_, re.S).group(0)) if '<p class="crumbs">' in html_ else []
     links = " · ".join(f'<a href="{h}">What is on in {t}</a>' for h, t in crumbs[:2]) or '<a href="/">See what is on now</a>'
     notice = f'<div class="cta"><p class="lead"><b>This event has ended.</b> {links}</p></div>'
     html_ = re.sub(r'<div class="cta">.*?</div>', notice, html_, count=1, flags=re.S)
-    html_ = re.sub(r'<section class="faq">.*?</section>', "", html_, flags=re.S)  # its answers are about booking a show that is on
+    html_ = re.sub(r'<section class="faq">.*?</section>', "", html_, flags=re.S)
+    html_ = re.sub(r'<details class="faq">.*?</details>', "", html_, flags=re.S)  # its answers are about booking a show that is on
 
     def fix_ld(m):
         try:
@@ -1558,7 +1595,10 @@ def write(events, root, today=None):
             hubs.append(f'<a href="/{tour_path(tg)}">{esc(s.title if len(s.title) < 40 else "This show")} in {len({x.city for x in tg})} cities</a>')
         if s.id in artist_of:
             hubs.append(f'<a href="/{artist_path(artist_of[s.id])}">All {esc(artist_of[s.id])} shows</a>')
-        ctx = {"artist": artist_of.get(s.id), "venue_count": len(vg) if vg else 0}
+        ctx = {"artist": artist_of.get(s.id), "venue_count": len(vg) if vg else 0,
+               "venue_url": venue_path(s.city, venue_short(s.first)) if vg else None,
+               "artist_url": artist_path(artist_of[s.id]) if s.id in artist_of else None,
+               "tour_url": tour_path(tg) if tg else None}
         group = artists.get(artist_of[s.id]) if s.id in artist_of else tg
         if group:
             ctx["other_cities"] = sorted({x.city for x in group} - {s.city})

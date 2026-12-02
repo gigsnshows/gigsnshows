@@ -129,7 +129,7 @@ def test_venue_and_tour_hub_pages(tmp_path):
     assert "listed in 3 cities" in t and "Delhi" in t and "Pune" in t
     assert "/mumbai/venue/blue-hall/" in (tmp_path / "mumbai" / "index.html").read_text()
     shows_dir = tmp_path / "shows"
-    assert any("All shows at Blue Hall" in p.read_text() for p in shows_dir.glob("*/index.html"))
+    assert any('href="/mumbai/venue/blue-hall/">Blue Hall has' in p.read_text() for p in shows_dir.glob("*/index.html"))
     sm = (tmp_path / "sitemap.xml").read_text()
     assert "/tour/big-artist-india-tour/" in sm and "/mumbai/venue/blue-hall/" in sm
 
@@ -344,7 +344,7 @@ def test_artist_pages_need_two_shows_and_leave_out_tribute_nights(tmp_path):
     seo.write(events, str(tmp_path), "2026-11-13")
     assert (tmp_path / "artists" / "charlie-jeer" / "index.html").exists() and (tmp_path / "artists" / "index.html").exists()
     show = next(p for p in (tmp_path / "shows").iterdir() if p.name.startswith("charlie-jeer-live-in-mumbai"))
-    assert "All Charlie Jeer shows" in (show / "index.html").read_text()
+    assert 'href="/artists/charlie-jeer/">On tour in 2 cities</a>, including Delhi.' in (show / "index.html").read_text()
     assert "/artists/charlie-jeer/" in (tmp_path / "sitemap.xml").read_text()
 
 
@@ -404,20 +404,21 @@ def test_ended_pages_are_kept_out_of_search():
     assert "noindex" not in page
 
 
-def test_show_page_leads_with_our_own_summary_and_only_an_excerpt_of_the_sellers_text():
+def test_show_page_adds_context_once_and_only_an_excerpt_of_the_sellers_text():
     long_about = "A night of songs. " * 40
     ev = {"id": "e1", "title": "Kushal Bhanushali LIVE", "category": "comedy", "city": "Mumbai", "date": "2099-12-27", "time": "16:00",
           "venue": "The Habitat", "source": "BookMyShow", "url": "https://in.bookmyshow.com/x", "price_from": 499, "about": long_about}
     show = seo.Show("Mumbai", "kushalbhanushalilive", [ev])
-    h = seo.show_page(show, [], "", {"artist": "Kushal Bhanushali", "venue_count": 16, "same_week": 10,
+    h = seo.show_page(show, [], "", {"artist": "Kushal Bhanushali", "artist_url": "artists/kushal-bhanushali/",
+                                     "venue_count": 16, "venue_url": "mumbai/venue/the-habitat/", "same_week": 10,
                                      "other_cities": ["Ahmedabad", "Bengaluru", "Delhi", "Hyderabad", "Pune"]})
     lead = re.search(r'<p class="lead">(.*?)</p>', h).group(1)
-    assert lead.startswith("Kushal Bhanushali performs live in Mumbai, at The Habitat, on Sun 27 Dec, 4 pm.")
-    assert "₹499 on BookMyShow" in lead and "Ahmedabad, Bengaluru, Delhi, Hyderabad and 1 more cities" in lead
-    assert "one of 16 upcoming shows at The Habitat" in lead
+    text = re.sub(r"<[^>]+>", "", lead)
+    assert text == ("On tour in 6 cities, including Ahmedabad, Bengaluru, Delhi and more. "
+                    "The Habitat has 16 shows coming up, and Mumbai has 9 more stand-up shows that week.")
     assert long_about.strip() not in h  # only an excerpt of the seller's own copy
     assert "From the BookMyShow listing: A night of songs." in h and "Full details on BookMyShow" in h
-    assert '"description": "Kushal Bhanushali performs live' in h  # event data carries our summary
+    assert '"description": "Kushal Bhanushali performs live' in h  # event data carries the full summary
 
 
 def test_a_sellers_boilerplate_is_not_shown():
@@ -425,4 +426,4 @@ def test_a_sellers_boilerplate_is_not_shown():
           "source": "BookMyShow", "url": "https://in.bookmyshow.com/x",
           "about": "Book online tickets for Some Show in Mumbai on BookMyShow which is a comedy-shows event"}
     h = seo.show_page(seo.Show("Mumbai", "someshow", [ev]), [], "", {})
-    assert "From the BookMyShow listing" not in h and '<p class="lead">Some Show is a stand-up comedy show in Mumbai' in h
+    assert "From the BookMyShow listing" not in h
