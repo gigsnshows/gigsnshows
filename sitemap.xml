@@ -51,7 +51,6 @@
 <url><loc>https://gigsnshows.com/artists/anubhav-singh-bassi/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/arjun-kanungo/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/ashish-malhotra/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/artists/ashish-vidyarthi/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/ashutosh-jamadagni/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/atul-khatri/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/darshan-raval/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -94,7 +93,6 @@
 <url><loc>https://gigsnshows.com/artists/naman-jain/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/nizami-brothers/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/pankaj-upadhyay/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/artists/pranav-sharma/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/prashasti-singh/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/pratyush-chaubey/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/praveen-kumar/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -106,6 +104,7 @@
 <url><loc>https://gigsnshows.com/artists/rekha-bhardwaj/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/rohit-shah/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/rupali-tyagi/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/artists/sahil-gulati/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/sahil-shah/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/sajna-ve-sajna/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/samay-raina/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -125,6 +124,7 @@
 <url><loc>https://gigsnshows.com/artists/tomas-chyla-quintet/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/usha-mangeshkar-s/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/usha-uthup/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/artists/vaibhav-sethia/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/vijay-yadav/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/vikas-kush-sharma/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/artists/vinod-rathod/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -197,6 +197,7 @@
 <url><loc>https://gigsnshows.com/chandigarh/theatre/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/chandigarh/this-weekend/</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/chandigarh/tomorrow/</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+<url><loc>https://gigsnshows.com/chandigarh/venue/tagore-theatre/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/chandigarh/venue/the-laugh-club/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/chandigarh/venue/the-mad-house/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/chennai/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -243,12 +244,12 @@
 <url><loc>https://gigsnshows.com/delhi/venue/dirty-good/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/hideout-comedy-club/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/house-of-amp-comedy-club/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+<url><loc>https://gigsnshows.com/delhi/venue/jawaharlal-nehru-stadium/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/kamani-auditorium/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/laughter-nation-comedy-club-hauz-khas-village/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/little-theatre-group-ltg-auditorium/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/ministry-of-sound/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/project-otenga-shaheedi-park-delhi/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-<url><loc>https://gigsnshows.com/delhi/venue/project-otenga/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/room-xo-gurgaon/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/shri-ram-centre-for-performing-arts/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/studio-xo-noida/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
@@ -276,6 +277,7 @@
 <url><loc>https://gigsnshows.com/goa/sports/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/goa/theatre/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/goa/this-weekend/</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+<url><loc>https://gigsnshows.com/goa/today/</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/goa/tomorrow/</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/goa/venue/goya-night-club/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/goa/venue/house-of-chapora/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
@@ -283,6 +285,7 @@
 <url><loc>https://gigsnshows.com/goa/venue/salud/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/goa/venue/thalassa-beach-boutique-resort/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/goa/venue/the-loft-at-anamiva/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+<url><loc>https://gigsnshows.com/goa/venue/unvrs-club/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/gurdaspur/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/gurdaspur/music/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/gurugram/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -294,6 +297,7 @@
 <url><loc>https://gigsnshows.com/guwahati/this-weekend/</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/guwahati/tomorrow/</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/guwahati/venue/cafe-hendrix/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+<url><loc>https://gigsnshows.com/guwahati/venue/odiin-experiences/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/hoshiarpur/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/hoshiarpur/music/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/hyderabad/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -318,6 +322,7 @@
 <url><loc>https://gigsnshows.com/hyderabad/venue/the-comedy-theatre/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/hyderabad/venue/the-street-comedy-club/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/hyderabad/venue/urban-mayabazar-family-bar-and-kitchen/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+<url><loc>https://gigsnshows.com/hyderabad/venue/windmills-craftworks-madhapur/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/indore/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/indore/music/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/indore/sports/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -383,6 +388,7 @@
 <url><loc>https://gigsnshows.com/kolkata/today/</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/kolkata/venue/agora-space/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/kolkata/venue/aquatica-ground/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+<url><loc>https://gigsnshows.com/kolkata/venue/biswa-bangla-convention-centre/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/kolkata/venue/dramads-studio/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/kolkata/venue/gd-birla-sabhaghar/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/kolkata/venue/kala-kunj-auditorium/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
@@ -453,14 +459,12 @@
 <url><loc>https://gigsnshows.com/movies/ahmedabad/yeh-prem-mol-liya/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/ahmedabad/you-can-see-everything/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/aakasamlo-oka-tara/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-<url><loc>https://gigsnshows.com/movies/bengaluru/above-the-below/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/alias-rukmini/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/anantha-payana/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/aot/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/appakutty/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/avengers-doomsday/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/awaara-2010/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-<url><loc>https://gigsnshows.com/movies/bengaluru/bala-369-atajani-kaanche/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/bell-button/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/bhogi/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/brindavihari/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
@@ -475,6 +479,7 @@
 <url><loc>https://gigsnshows.com/movies/bengaluru/gunmaaster-g9/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/guruthwakarshane/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/hail-mary/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/bengaluru/hello-kadhal/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/hexed/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/high/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/i-play-rocky/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
@@ -490,6 +495,8 @@
 <url><loc>https://gigsnshows.com/movies/bengaluru/nanhey-dil/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/o-m-operation-mole/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/paper-tiger/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/bengaluru/ped-chalta-hai/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/bengaluru/pizza-boys/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/premada-oorali/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/pyre/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/bengaluru/ramayana/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
@@ -533,6 +540,7 @@
 <url><loc>https://gigsnshows.com/movies/chandigarh/hexed/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/chandigarh/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/movies/chandigarh/maatrubhumi-may-war-rest-in-peace/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/chandigarh/mayan-beyond-the-shadows/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/chandigarh/paper-tiger/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/chandigarh/pyre/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/chandigarh/ramayana-the-legend-of-prince-rama-2025/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
@@ -589,6 +597,7 @@
 <url><loc>https://gigsnshows.com/movies/chennai/sathyavan-savithiri/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/chennai/scene/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/chennai/signal-at-11-30/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/chennai/the-cat-in-the-hat/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/chennai/the-hunger-games-sunrise-on-the-reaping/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/chennai/thiruvilaiyadal-1965/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/chennai/train/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
@@ -605,7 +614,9 @@
 <url><loc>https://gigsnshows.com/movies/coimbatore/avengers-doomsday/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/coimbatore/cosmic-samson/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/coimbatore/delivery-boy/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/coimbatore/dune-part-one-2021/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/coimbatore/dune-part-three/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/coimbatore/dune-part-two-2024/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/coimbatore/eetha/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/coimbatore/gunmaaster-g9/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/coimbatore/hail-mary/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
@@ -718,7 +729,6 @@
 <url><loc>https://gigsnshows.com/movies/hyderabad/awaara-2010/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/hyderabad/badmash-pottey-returns/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/hyderabad/bala-369-atajani-kaanche/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-<url><loc>https://gigsnshows.com/movies/hyderabad/bala-369/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/hyderabad/bhogi/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/hyderabad/cosmic-samson/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/hyderabad/dad-s-little-friend/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
@@ -769,9 +779,11 @@
 <url><loc>https://gigsnshows.com/movies/indore/hail-mary/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/indore/hexed/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/indore/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/movies/indore/kaali-kheti/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/indore/maatrubhumi-may-war-rest-in-peace/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/indore/pyre/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/indore/ramayana/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/indore/the-hunger-games-sunrise-on-the-reaping/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/indore/udta-teer/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/indore/yeh-prem-mol-liya/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/indore/you-can-see-everything/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
@@ -791,27 +803,36 @@
 <url><loc>https://gigsnshows.com/movies/jaipur/udta-teer/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/jaipur/yeh-prem-mol-liya/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/jaipur/you-can-see-everything/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/kochi/above-the-below/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/kochi/alias-rukmini/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/aot/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/avengers-doomsday/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/bachelor-party-d-eux/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/kochi/bokshi/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/bouma/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/cosmic-samson/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/kochi/dune-part-one-2021/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/dune-part-three/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-<url><loc>https://gigsnshows.com/movies/kochi/focker-in-law/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/kochi/dune-part-two-2024/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/kochi/eetha/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/godzilla-minus-zero/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/gunmaaster-g9/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/hail-mary/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/kochi/hello-kadhal/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/hexed/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/movies/kochi/maatrubhumi-may-war-rest-in-peace/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/kochi/makkal-kaavalan/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/kochi/many-many-happy-returns/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/mayan-beyond-the-shadows/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/o-m-operation-mole/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-<url><loc>https://gigsnshows.com/movies/kochi/paper-tiger/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/prempaatta/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/ramayana/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/scene/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/the-hunger-games-sunrise-on-the-reaping/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/train/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-<url><loc>https://gigsnshows.com/movies/kochi/victorian-psycho/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/kochi/violent-night-2/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/kochi/vrushakarma/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/yeh-prem-mol-liya/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kochi/you-can-see-everything/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/kolkata/avengers-doomsday/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
@@ -918,6 +939,7 @@
 <url><loc>https://gigsnshows.com/movies/nagpur/you-can-see-everything/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/pune/aadi-anant/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/pune/aakasamlo-oka-tara/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/pune/alias-rukmini/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/pune/avengers-doomsday/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/pune/cosmic-samson/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/pune/drishyam-the-conclusion/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
@@ -975,9 +997,11 @@
 <url><loc>https://gigsnshows.com/movies/surat/you-can-see-everything/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/vadodara/aakasamlo-oka-tara/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/vadodara/avengers-doomsday/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/vadodara/bhogi/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/vadodara/doraemon-the-movie-new-nobita-and-the-castle-of-the-undersea/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/vadodara/drishyam-the-conclusion/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/vadodara/eetha/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/movies/vadodara/ene-repeat/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/vadodara/focker-in-law/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/vadodara/gunmaaster-g9/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/movies/vadodara/hail-mary/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
@@ -1015,7 +1039,6 @@
 <url><loc>https://gigsnshows.com/mumbai/venue/godrej-mangroves-area/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/high-note/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/ink-a-laugh-comedy-club/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-<url><loc>https://gigsnshows.com/mumbai/venue/jamshed-bhabha-theatre/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/jio-world-garden/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/khar-comedy-club/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/mahalaxmi-race-course/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
@@ -1032,7 +1055,6 @@
 <url><loc>https://gigsnshows.com/mumbai/venue/royal-opera-house-theatre/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/shanmukhananda-hall/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/sophia-bhabha-auditorium/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-<url><loc>https://gigsnshows.com/mumbai/venue/the-cube-nmacc/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/the-cube/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/the-grand-theatre/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/the-habitat/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
@@ -1086,7 +1108,7 @@
 <url><loc>https://gigsnshows.com/pune/venue/laugh-and-vibe-club/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/pune/venue/pandit-farms/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/pune/venue/ram-krishna-more-auditorium/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-<url><loc>https://gigsnshows.com/pune/venue/shisha-cafe/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+<url><loc>https://gigsnshows.com/pune/venue/shisha-jazz-cafe/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/pune/venue/vintage-comedy-club/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/pune/venue/yashwantrao-chavan-natyagruha/</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/raipur/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1116,6 +1138,7 @@
 <url><loc>https://gigsnshows.com/shows/10-mani-doctor-dark-adult-standup-comedy-show-1fc1a486ce/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/101-experience-ft-francis-mercier-delhi-3df491b5c9/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/12-angry-men-70dd797b76/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/12th-india-international-dance-and-music-festival-e9d6daa2b0/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/15th-annual-gcc-conclave-2026-5d80996426/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/18-stand-up-6fbdc23878/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/1857-ki-dastaan-kashmere-gate-walk-e3b57d03d2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1124,6 +1147,7 @@
 <url><loc>https://gigsnshows.com/shows/24-theatre-company-s-alibaba-and-forty-thieves-cb27a11f28/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/27-seconds-a-play-by-naseeruddin-shah-e05d26b387/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/2blue-uncensored-the-finch-9abf4c15bf/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/3-am-thoughts-by-manjeet-thakur-62834d0ca1/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/3-little-pigs-867c70a022/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/36-sati-savitri-nivasa-0a8d336bfe/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/5-km-run-and-ice-bath-0ba990944e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1164,11 +1188,11 @@
 <url><loc>https://gigsnshows.com/shows/aawaz-nahi-aa-rahi-by-amandeep-singh-2d6e312d3c/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/aawaz-nahi-aa-rahi-by-amandeep-singh-3698bdb0c2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/aawaz-nahi-aa-rahi-by-amandeep-singh-487c9ef05a/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/abaar-asi-phire-6bd19a71b0/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/abanchito-sobdoguchho-by-nandikar-cfaf8e6b84/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/abhijeet-bhattacharya-live-in-concert-2027-d21f66b9c1/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/abijit-ganguly-live-e853a921fe/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/accord-faridabad-half-marathon-5-o-979360b12e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/acoustic-sunday-ft-sunny-bhaat-b225926e25/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/ad-design-show-2026-bangalore-277d9e20e5/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/ad-design-show-2026-hyderabad-3f55500b87/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/adige-bhatta-a11b2074ba/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1202,7 +1226,6 @@
 <url><loc>https://gigsnshows.com/shows/air-1-a-standup-comedy-show-by-harshit-mahawar-5c2a99ba9f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/air-1-a-standup-comedy-show-by-harshit-mahawar-5cbc572d6a/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/air-1-a-standup-comedy-show-by-harshit-mahawar-62f41411c6/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/air-1-a-standup-comedy-show-by-harshit-mahawar-b376f0f535/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/airborne-gymnastic-workshoph-d9b9b7e6f0/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/airhaus-pres-sweely-fr-bbf736ed56/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/aise-kaise-by-amit-tandon-a-standup-comedy-special-419882e952/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1244,7 +1267,6 @@
 <url><loc>https://gigsnshows.com/shows/almost-famous-by-ashish-malhotra-a-comedy-show-c6bf387925/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/almost-famous-ft-rohan-joshi-govind-menon-siddharth-dudeja-n-db3ebef689/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/almost-famous-kcc-1e0fb16013/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/alpha-racing-cup-mumbai-round-6-1aacc3857b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/alt-comedy-showcase-night-7075fb9008/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/altaf-raja-live-cd57186ac3/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/aman-live-experience-pune-549b2beda7/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1283,8 +1305,8 @@
 <url><loc>https://gigsnshows.com/shows/arjun-kanungo-live-in-concert-220a427f0e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/arjun-kanungo-live-in-concert-aa6d2f8f8e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/art-connect-fest-af91a14c0b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/artie-s-festival-india-mostly-beethoven-day-1-9a83aa7724/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/artie-s-festival-india-mostly-beethoven-day-2-246a3a9569/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/arties-festival-india-mostly-beethoven-day-1-9a83aa7724/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/arties-festival-india-mostly-beethoven-day-2-246a3a9569/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/arties-festival-india-mostly-beethoven-e27fe201d2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/artisan-bay-fest-b7fd9e8568/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/arvind-sunder-live-a7f66331d6/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1358,6 +1380,7 @@
 <url><loc>https://gigsnshows.com/shows/best-of-ahmedabad-cf04e17480/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/best-of-ahmedabad-live-recording-show-73385e437e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/best-of-indore-the-lineup-show-cec3043133/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/best-of-jaipur-e91fee9285/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/beyond-bhakti-the-bhajan-concert-ft-gajendra-pratap-singh-13eb3e9a65/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/beyond-bhakti-the-bhajan-concert-ft-gajendra-pratap-singh-99578b3866/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/beyond-midnight-2027-new-year-rooftop-party-208ac69679/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1385,6 +1408,7 @@
 <url><loc>https://gigsnshows.com/shows/bhramacha-bhopla-3ac70d6fe2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/bhumika-66dfb8c38e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/bhumika-f67e6de75e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/bibidho-bhander-e2de33363f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/big-bash-league-opening-2026-melbourne-renegades-vs-perth-sc-3de98ff31f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/big-music-concert-2658223eb9/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/big-music-concert-2e5a7efa05/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1421,9 +1445,11 @@
 <url><loc>https://gigsnshows.com/shows/boogie-call-e9c7648dc0/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/boris-afters-ft-ash-roy-calm-chor-at-per-se-gurgaon-d6af2af496/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/boro-alor-din-81768d6169/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/brew-n-paint-an-afternoon-of-coffee-art-conversations-ab6871c7c3/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/brigade-road-biggest-kannada-dj-party-abc70d0945/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/bubble-art-bb7f3b8444/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/build-a-thing-560af7de3d/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/build-smarter-with-microsoft-fabric-from-data-chaos-to-enter-46ced2d210/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/bun-xapa-at-artistry-goa-a9260c6365/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/bunty-a-standup-comedy-show-by-gaurav-kapoor-7a97a709fd/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/caferati-prithvi-6b42fe1d12/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1476,8 +1502,9 @@
 <url><loc>https://gigsnshows.com/shows/chicago-8f12a5bdf4/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/chirag-panjwani-live-a-stand-up-comedy-show-f17c69ed68/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/chor-bizarre-ep-24-once-upon-a-christmas-4c852ae252/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/christamas-eve-2b95b64cfd/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/christmas-brunch-celebration-2026-c04d4a164d/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/christmas-eve-188c153949/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/christmas-eve-7dcf83b141/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/christmas-eve-gala-dinner-at-raffles-udaipur-dc430999f1/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/christmas-eve-with-king-50334d4871/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/christmas-fiesta-2026-by-mumbai-meri-jaan-1ce963633a/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1575,6 +1602,7 @@
 <url><loc>https://gigsnshows.com/shows/day-1-8th-dec-afterparty-again-again-again-0a46cc6b93/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/day-2-9th-dec-afterparty-again-again-again-7dde42ba69/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/day-out-festival-7752dbcc51/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/dcr-milda-at-romeo-lane-indore-57e8592a83/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/dead-mans-face-debut-release-tour-bengaluru-519d769cc8/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/dead-mans-face-debut-release-tour-goa-3bde33b7b5/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/dead-mans-face-debut-release-tour-pune-c6e38a3b8c/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1590,6 +1618,7 @@
 <url><loc>https://gigsnshows.com/shows/delhi-dwarka-1-0-run-87ebe0baf0/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/delhi-open-mic-by-shayararia-86eb59751c/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/desi-nights-ft-mazhab-27082292d5/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/design-thinking-bootcamp-a359c022e8/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/detective-bakshi-505b7c4993/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/deva-darshanam-aa7fe377bc/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/deva-s-musical-tribute-gaana-habba-4911ff349a/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1614,6 +1643,7 @@
 <url><loc>https://gigsnshows.com/shows/dj-aerreo-live-at-unvrs-goa-3b9b0ee825/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/dj-chetas-live-at-mercii-ff4a8fc79f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/dj-chetas-live-at-unvrs-goa-e8599f19dc/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/dj-sahil-gulati-live-at-unvrs-club-goa-703810dd17/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/dj-sunny-leone-live-the-glam-night-c0404e527b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/don-t-give-your-best-by-rahul-subramanian-5dc9664f91/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/door-no-8-dd6741a148/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1702,7 +1732,6 @@
 <url><loc>https://gigsnshows.com/shows/friday-set-radisson-red-indore-543a2f8eaa/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/friends-like-family-ed-05-a73a8a0e6f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/friends-of-hifaf-3c37cd295c/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/fritters-fun-recital-4e00c105f4/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/fry-fenchie-adult-stand-up-comedy-show-2bdd39e261/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/funny-monday-a-stand-up-comedy-show-6a65ffa2a4/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/fusion-kaapi-live-at-ncpa-670bd1ec59/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1762,6 +1791,7 @@
 <url><loc>https://gigsnshows.com/shows/global-guitar-gita-2026-hyderabad-2246182701/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/global-youth-festival-ahmedabad-edition-2027-963fb1d5be/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/global-youth-festival-pune-edition-2027-aee86da458/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/goa-grooves-presented-by-iriss-258b53ae4b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/goa-sunsplash-2027-7b236e57ef/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/godawan-durbar-evenings-orchestral-qawwali-project-21a8ce9604/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/godawan-durbar-evenings-orchestral-qawwali-project-a1b4b48213/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1882,6 +1912,7 @@
 <url><loc>https://gigsnshows.com/shows/hyderabad-comic-con-x-india-joy-7cec64809e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/hyrox-adda-57715db471/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/i-am-worth-it-by-rajat-sood-070d9615c5/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/i-am-worth-it-by-rajat-sood-16799dfb45/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/i-am-worth-it-by-rajat-sood-2d6a12380c/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/i-run-goa-marathon-2027-8cd173df5c/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/ibaadat-a-musical-offering-by-sonam-kalra-44c9887829/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1938,7 +1969,6 @@
 <url><loc>https://gigsnshows.com/shows/ishq-suroor-mehfil-e-khan-ft-sonu-khan-d8bc7df683/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/iskate-by-roseate-da1ed26277/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/isl-2026-27-bengaluru-fc-vs-east-bengal-fc-2b99260fb3/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/isl-2026-27-churchill-brothers-vs-fc-goa-0c669697cf/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/isl-2026-27-east-bengal-fc-vs-punjab-fc-dfdc619f92/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/isl-2026-27-fc-goa-vs-mumbai-city-fc-45d7e6e109/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/isl-2026-27-inter-kashi-vs-mohun-bagan-super-giant-fca0f34188/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -1985,6 +2015,7 @@
 <url><loc>https://gigsnshows.com/shows/jeremy-zucker-live-in-delhi-ncr-debut-india-tour-2026-1f0205b560/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/jeremy-zucker-live-in-mumbai-debut-india-tour-2026-ec8d0ab522/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/jhadhpein-41579bdcf0/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/jhadpein-0d9e378f1b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/jimmy-carr-laughs-funny-india-tour-2027-32dfdf562b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/jimmy-carr-laughs-funny-india-tour-2027-34034f8c2b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/jimmy-carr-laughs-funny-india-tour-2027-34447f2f9f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2022,7 +2053,6 @@
 <url><loc>https://gigsnshows.com/shows/kahaniyan-sunaata-hun-by-neelesh-misra-323d6b9a4e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/kahaniyan-sunaata-hun-by-neelesh-misra-33d8d60d8c/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/kahaniyan-sunaata-hun-by-neelesh-misra-65c698fe1e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/kahat-kabir-by-anirudh-varma-collective-323e322484/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/kahat-kumar-53ef835c7e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/kailash-kher-kailasa-live-by-the-lakeside-759cc55761/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/kalaarth-productions-i-love-you-the-moon-and-back-ac6210fa2f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2083,9 +2113,10 @@
 <url><loc>https://gigsnshows.com/shows/kleinetics-kommando-challenge-s6-f868673c21/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/kochi-comic-con-2027-49127a0517/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/kolalu-dot-comedy-1c123fdbc0/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/kolkata-comic-con-52f4c148d9/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/kolkata-s-biggest-bts-fan-party-2026-31cb5636b6/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/kommune-jharkhand-open-mic-ranchi-chapter-a1eddb4576/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/kommune-odisha-open-mic-kataka-chapter-420325efc2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/kommune-odisha-open-mic-kataka-chapter-c26f1e6596/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/kommune-presents-bohot-zor-se-pyaar-laga-hai-1c39ed63b1/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/korean-glass-decal-f789e72d5d/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/koregaon-park-mic-drop-weekend-open-mic-escape-22e78f6ab9/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2114,7 +2145,6 @@
 <url><loc>https://gigsnshows.com/shows/laagni-rj-viraj-e45304582b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/lace-fabric-art-8496a88a1b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/ladies-night-ft-mikora-scars-4c1158589a/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/lady-marris-presented-by-iriss-f954baaa93/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/lagna-geeto-live-by-lagna-the-musical-45efd3f87d/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/lagna-panchami-5da2dc7eb6/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/lagna-panchami-8ddcbb4a66/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2138,12 +2168,11 @@
 <url><loc>https://gigsnshows.com/shows/lazer-crazer-battlezone-noida-9140ad5841/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/lazer-crazer-noida-2-0-03c41214cc/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/lecture-festival-curated-by-pint-of-view-c139e5280b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/let-s-jam-193-with-ojas-joshi-c91bfec290/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/let-s-jam-with-sakhi-4122d3f2ff/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/let-s-laugh-kolkata-a-standup-comedy-show-94ee2101c4/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/let-your-stories-meet-mine-a-stand-up-comedy-show-7d0cdc2f54/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/let-your-stories-meet-mine-a-stand-up-comedy-show-cf9bac6244/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/let-your-stories-meet-mine-ft-nishant-tanwar-ee722d5911/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/lets-jam-193-with-ojas-joshi-c91bfec290/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/level-one-5c738f65e0/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/level-up-play-fest-centrio-mall-8ae2c483b8/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/level-up-play-fest-centrio-mall-dehradun-df81b0f8d1/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2196,7 +2225,6 @@
 <url><loc>https://gigsnshows.com/shows/mahol-music-at-repertwahr-festival-525587463d/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/maifal-unplugged-3d92e6f1ec/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/main-ab-bhi-wahin-hun-by-pankaj-jeena-1f1c49e7f6/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/main-ab-bhi-wahin-hun-by-pankaj-jeena-4e44e01f38/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/main-ab-bhi-wahin-hun-by-pankaj-jeena-7a159b6972/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/main-madhubala-17ebcdf3b1/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/main-pal-do-pal-ka-shayar-hoon-079d12191b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2227,7 +2255,9 @@
 <url><loc>https://gigsnshows.com/shows/margazhi-festival-sikkil-mala-chandrasekhar-e74c487292/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/marham-poetry-and-music-1f34fe319f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/marham-poetry-music-kolkata-the-journey-within-f7d3430b4b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/married-bachelor-60235c2d09/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/marwadi-dreams-standup-comedy-by-mayank-parakh-d487b5bf3b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/masoom-vichar-bangalore-indiranagar-e6a9610668/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/massive-mohapatra-odia-stand-up-show-4e6ae783b9/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/massive-mohapatra-odia-stand-up-show-59565fe11e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/massive-mohapatra-odia-stand-up-show-8d737d7c51/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2244,6 +2274,7 @@
 <url><loc>https://gigsnshows.com/shows/mera-alag-scene-hai-a-stand-up-comedy-solo-5ca97436b6/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/mera-naam-joker-dipangshu-acharya-live-bengali-0c1267a856/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/mercedes-benz-indian-padel-tour-city-open-mumbai-6-0-2cad35e77f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/mercedes-benz-indian-padel-tour-grand-slam-13-0-mumbai-editi-895e5e7435/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/mere-krishn-a-live-theatrical-experience-of-shree-krishn-lif-0002231dac/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/mere-krishn-a-live-theatrical-experience-of-shree-krishn-s-l-2ec86b88ad/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/mere-krishn-a-live-theatrical-experience-of-shree-krishn-s-l-3dd42b09b5/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2365,6 +2396,7 @@
 <url><loc>https://gigsnshows.com/shows/no-escape-malad-1a56fc5b3a/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/no-norms-showcase-mumbai-10547fffa0/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/no-parking-fridays-35e4816512/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/no-plans-club-new-year-new-me-nah-b7949cdca4/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/no-script-attached-77ec9cfce4/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/noc-exclusive-a-stand-up-lineup-show-3cd348568f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/nomada-music-festival-a5c68c1ca8/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2412,6 +2444,7 @@
 <url><loc>https://gigsnshows.com/shows/ode-to-bruno-mars-8f897de2df/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/offweek-india-b8c8e36324/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/on-the-run-2-917f425ad5/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/once-in-a-xmoon-xmas-edition-560d0eff78/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/once-upon-a-christmas-night-ee0f6f83dc/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/one-mic-away-hahakaar-comedy-festival-fd78985f92/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/one-night-in-toki-o-21fd9c01d9/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2469,7 +2502,7 @@
 <url><loc>https://gigsnshows.com/shows/pandey-ji-on-duty-story-telling-show-by-culture-and-chorus-bf0832ff7d/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/pankaj-upadhyay-live-64db5b6ad6/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/pankaj-upadhyay-live-standup-comedy-show-689d77e60a/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/papa-don-t-preach-a-standup-show-by-atul-khatri-7a8f698a3f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/papa-don-t-preach-a-stand-up-show-by-atul-khatri-7a8f698a3f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/papa-in-the-making-a-standup-show-by-rajat-964eee7353/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/papon-live-in-concert-3a7457f2ed/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/papon-live-in-concert-4d155fabf2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2487,7 +2520,7 @@
 <url><loc>https://gigsnshows.com/shows/paws-at-the-pier-3cffc66d80/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/pay-play-basketball-sessions-614ee7728b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/pehchan-by-banti-banerjee-06d4161004/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/peptaura-discount-code-save10-save-10-on-eligible-orders-cb1b417432/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/peptaura-discount-code-save10-save-10-on-eligible-orders-a20c1e1f63/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/petromax-panchayithi-39a1583973/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/phack-you-avacado-by-siddhartha-shetty-80914ace54/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/phack-you-avacado-by-siddhartha-shetty-b9b3ec3844/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2523,6 +2556,7 @@
 <url><loc>https://gigsnshows.com/shows/pratyush-chaubey-live-6386804cd1/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/pratyush-chaubey-live-9bc1e83dcf/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/pratyush-chaubey-live-delhi-8be1d464f9/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/pratyush-chaubey-live-ea84e639fc/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/pravaha-dance-festival-2026-day-1-ec19e32e8b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/pravaha-dance-festival-2026-day-2-441fe1965b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/pravaha-dance-festival-2026-day-3-8f1d2b05a4/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2535,7 +2569,6 @@
 <url><loc>https://gigsnshows.com/shows/proposal-3fca0e5c63/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/proposal-42310c2c0b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/proposal-92e569c2e5/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/ps-i-love-you-by-pranav-sharma-351ddb9afd/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/psy-on-the-fly-a-2-day-psy-trance-festival-2f2829bccb/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/psyambol-vol-1-dad4f82982/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/pudhchya-shukrawari-saat-waajtaa-2677ab3fdf/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2570,6 +2603,7 @@
 <url><loc>https://gigsnshows.com/shows/raghav-chaitanya-live-in-concert-17641a9ef5/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/raghu-dixit-and-hooliganism-live-f7bbe080ba/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/raghu-dixit-live-in-concert-144db3a07d/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/raghunath-9c34a5adfc/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/rahul-sipligunj-live-in-concert-at-mayabazar-dec19-7b3bddb0df/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/rainbow-bridge-artist-sessions-with-sharmi-surianarain-6daf16e948/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/rainbow-bridge-artist-sessions-with-this-is-gabriel-d9e2edb5d9/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2621,6 +2655,7 @@
 <url><loc>https://gigsnshows.com/shows/renault-hifaf-competition-vertical-pass-d7ee98bde3/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/renault-hifaf-festival-pass-5cc12b3591/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/retired-not-hurt-a-tamil-stand-up-show-05156b03f5/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/retro-night-by-bollyexpress-362bd0349f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/retro-rewind-ft-d-horizon-88ec236c0d/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/retro-station-7c720b267b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/retro-to-metro-live-orchestra-28679b77b5/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2799,11 +2834,11 @@
 <url><loc>https://gigsnshows.com/shows/shyntor-festival-2026-meghalaya-40a0d3c933/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/sid-sriram-classical-concert-73fc488176/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/sidhuku-dore-aaa580aa05/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/silk-soul-3f78fdb432/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/silly-papa-by-angad-singh-ranyal-5656b5d08e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/silly-papa-by-angad-singh-ranyal-6c003227c5/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/single-bells-single-bells-christmas-comedy-show-e8538a455a/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/slaughterfest-2026-4af8f92a84/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/smooth-adi-a-tamil-standup-comedy-d3b5f00045/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/soch-raha-hoon-ft-pardeep-bogra-22b864432f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/social-offsite-ft-avneet-sarjapur-social-3e95080fa2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/social-offsite-ft-dj-lijo-bellandur-social-ec55854ab7/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2811,7 +2846,7 @@
 <url><loc>https://gigsnshows.com/shows/soi-prithvi-winds-and-percussion-a743455493/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/soilathon-2026-run-for-the-soil-earth-15acc386b7/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/solance-f9a3861f58/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/sold-out-saturday-ft-rj-hoon-tos-club-hyderabad-1e9a1f33da/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/sold-out-saturday-ft-ruhoon-tos-club-hyderabad-69e4ae9bcb/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/something-like-truth-18ccd45bbe/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/sonic-rituals-2-0-496c697ba3/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/sonu-nigam-s-revolution-tour-f45a914a47/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2843,7 +2878,6 @@
 <url><loc>https://gigsnshows.com/shows/sporting-club-delhi-v-s-churchill-brothers-a15e4270b1/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/spotlight-tribe-open-mic-ce32107eab/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/ssf-kolkata-333f9d416a/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/stand-up-comedy-open-mic-at-kiona-patio-bar-7c3e96aa45/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/stand-up-with-d-girls-1f2d0f1876/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/standing-up-by-kunal-kamra-2a2a0ee989/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/standing-up-by-kunal-kamra-acb185684f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2940,6 +2974,7 @@
 <url><loc>https://gigsnshows.com/shows/taylor-swift-s-the-eras-night-3-0-fan-event-c79efe46ac/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/taylor-swift-s-the-eras-night-3-0-fan-event-f97e20d69d/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/taylor-swift-s-the-eras-night-3-0-fan-event-fded440203/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/tea-ke-saath-comedy-5dbcefb3ce/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/technologic-35-0-60cc34b9c2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/tedxgibs-bangalore-458587889c/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/telangana-half-marathon-2k27-b7384f7787/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2960,6 +2995,7 @@
 <url><loc>https://gigsnshows.com/shows/the-boibhob-show-63766d05c8/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-boibhob-show-by-vaibhav-sethia-ef08a86355/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-boibhob-show-d6fc83abe7/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/the-boibhob-show-ft-vaibhav-sethia-e599d9cdaa/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-bollywood-baithak-sufi-cinema-with-additi-sharma-e4072db655/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-bollywood-edit-ft-dj-vee-scars-e3b5ad985f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-bollywood-sufi-jam-experience-4c62bd03b3/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -2996,6 +3032,7 @@
 <url><loc>https://gigsnshows.com/shows/the-hopeless-romantics-club-vol-2-166dcf5413/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-hosteller-unplugged-ft-ashwin-f29ebd8845/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-humming-tree-presents-guy-velvet-micah-bedford-8b6dc16728/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/the-humming-tree-presents-one-night-at-bflat-disco-inferno-cbd1362b76/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-humming-tree-presents-the-think-floydian-lojal-6c51a026f2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-humming-tree-presents-the-think-floydian-salt-rock-f3a3528c66/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-inner-circle-hyd-8517053a0e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -3064,6 +3101,7 @@
 <url><loc>https://gigsnshows.com/shows/the-reserved-compartment-anniversary-event-12th-december-fa0ba2dce2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-rezhonium-project-musical-ef83d7b7a3/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-saturday-soundtrack-ft-dj-sam-480aa9cde2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/the-simranjot-makkar-show-state-vs-hansraj-2d097c18b2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-south-meal-live-in-concert-dd7ded8c13/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-spoken-quill-english-open-mic-5879d0354b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-sufi-dinner-show-ft-nizami-brothers-b5ce41ac1b/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -3072,7 +3110,6 @@
 <url><loc>https://gigsnshows.com/shows/the-third-space-open-mic-jamming-session-6f14d3bd6e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-time-machine-a-concert-in-aid-of-bethany-special-school-79a6f35072/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-traitors-night-find-the-traitors-before-they-banish-you-549c4d8770/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/the-trio-a-line-up-stand-up-comedy-show-b0fa73cf15/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-ultimate-80-s-90-s-bollywood-concert-989f67b347/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-uninvited-6aec5a275a/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/the-unity-ultra-run-ab13717d81/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -3093,6 +3130,7 @@
 <url><loc>https://gigsnshows.com/shows/thekua-express-a-standup-comedy-show-9974d8ed38/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/thekua-express-a-standup-comedy-show-by-rishabh-tiwari-f045dfae6f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/theorem-of-joy-gom-26-81c67ab86d/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/thermal-and-a-quarter-at-odiin-experiences-134efee9e3/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/thermal-and-a-quarter-new-album-live-only-at-the-calcutta-li-3f662076ed/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/thermal-and-a-quarter-the-messiah-tour-mumbai-leg-4d1dcf54d4/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/thespo-28-aada-aada-lakhav-hai-dd463631fe/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -3132,12 +3170,14 @@
 <url><loc>https://gigsnshows.com/shows/trial-and-error-a-stand-up-comedy-show-55a63afe45/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/trial-show-by-prashasti-singh-a287855e21/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/tribal-sacrament-iv-6ac7b59644/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/tribute-to-john-mayer-by-mayerisms-630441d427/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/tribute-to-linkin-park-ft-road-48-7834dc52c7/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/tribute-to-shreya-ghoshal-sunidhi-chauhanjam-night-1220704f3f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/tribute-to-the-og-moksha-6ac9cd2001/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/trichur-brothers-present-classical-concert-c443b46328/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/trident-open-2026-a99c9b177e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/triple-seat-rohit-shah-aditya-gundeti-and-siddhartha-shetty-a274187cbf/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/triptika-2-0-fd3a5de120/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/tropicalwax-paloma-jitwam-backup-dancer-your-chin-8c4e23b197/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/tropika-yeshwanthpur-nye-2027-8918f12ec9/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/trunk-road-marathon-2-0-90cad2b386/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -3157,6 +3197,7 @@
 <url><loc>https://gigsnshows.com/shows/ufff-yellam-sari-agidum-953341b28c/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/ufff-yellam-sari-agidum-b52db197c5/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/umrao-jaan-tafreeh-festival-ba70a64953/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/under-sound-session-live-music-77d4f86bdd/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/underhouse-presents-the-afters-ft-pisapia-f915bdc7af/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/unframed-0-11-9901d38eb3/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/unhinged-laughs-fcd58e884f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -3166,6 +3207,8 @@
 <url><loc>https://gigsnshows.com/shows/unmask-the-night-edition-5-0-8b8256564d/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/unnikrishnan-uthara-present-classical-concert-191b87bedd/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/uno-with-strangers-99e02eb845/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/unplugged-night-ft-sumit-0047db85b2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/unplugged-saturday-ft-sunny-bhaat-78199e1656/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/unplugged-saturday-night-c45a67f7f9/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/unscripted-and-unfiltered-improv-comedy-show-09e19dbcf2/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/untested-db87bf6b33/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -3223,8 +3266,8 @@
 <url><loc>https://gigsnshows.com/shows/waterfront-indie-film-festival-wiff-2026-ce7e988a17/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/we-shine-open-mic-poetry-and-music-special-c738e59c9e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/wednesday-comedy-special-3d2eead8d0/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/wednesday-unplugged-ft-sumit-4df65f115a/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/wednesday-wave-radisson-red-indore-5630699c35/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/welcome-to-hell-6ae959b59e/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/weverse-con-festival-india-2027-65b1316610/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/what-happens-in-di-mora-stays-in-di-mora-d09ee84c26/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/while-i-still-can-by-chaitanya-tamhane-a2574e4e66/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -3247,7 +3290,7 @@
 <url><loc>https://gigsnshows.com/shows/world-chess-championship-broadcast-2026-5d61a06fe4/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/world-class-overthinker-ft-kishore-dayani-9120e05e0f/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/world-tennis-league-season-5-272466fca6/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/shows/world-women-s-day-run-namma-chennai-2027-0476a24506/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shows/world-womens-day-run-namma-chennai-2027-0476a24506/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/wunderland-andhra-s-largest-kids-festival-8345315f98/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/wunderland-andhra-s-largest-kids-festival-ca78f155da/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shows/x-mas-special-dj-hyperdrive-x-human-safari-antisocial-mumbai-2bcff81523/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -3317,6 +3360,7 @@
 <url><loc>https://gigsnshows.com/tour/halki-halki-fati-by-vikas-kush-sharma/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/tour/hi-dosti-tutaychi-naay/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/tour/humare-ram-ft-ashutosh-rana-and-rahull-r-bhuchar/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/tour/i-am-worth-it-by-rajat-sood/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/tour/imperfectly-yours-a-trial-solo-by-naman-jain/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/tour/introductory-course-in-olympic-pistol-shooting/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/tour/japanese-oshibana/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -3325,7 +3369,6 @@
 <url><loc>https://gigsnshows.com/tour/kahaniyan-sunaata-hun-by-neelesh-misra/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/tour/kamyab-zindagi-storytelling-show-by-ranmal-jain/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/tour/kushal-bhanushali-live/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/tour/main-ab-bhi-wahin-hun-by-pankaj-jeena/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/tour/mamooli-mota-by-karunesh-talwar/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/tour/massive-mohapatra-odia-stand-up-show/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/tour/mere-krishn-a-live-theatrical-experience-of-shree/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
