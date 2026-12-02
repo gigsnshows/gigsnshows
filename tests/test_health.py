@@ -69,3 +69,8 @@ def test_a_quiet_venue_empty_for_weeks_only_gets_a_note():
 def test_a_quiet_venue_whose_collector_stopped_still_fails():
     errors, _, _ = quiet(5, run_hours_ago=60)
     assert errors
+
+
+def test_timestamps_with_either_utc_spelling():
+    import health
+    assert health.parse("2026-12-02T10:52:49Z") == health.parse("2026-12-02T10:52:49+00:00")

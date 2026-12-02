@@ -51,7 +51,9 @@ def stamp(dt=None):
 
 
 def parse(ts):
-    return datetime.strptime(ts, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+    """A UTC timestamp, written either way: "2026-12-02T10:52:49Z" or "2026-12-02T10:52:49+00:00"."""
+    dt = datetime.fromisoformat(ts.replace("Z", "+00:00"))
+    return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
 
 
 def load():
