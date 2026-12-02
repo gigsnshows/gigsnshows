@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T08:32:51+00:00",
+ "updated_at": "2026-12-02T10:52:49+00:00",
  "movies": [
   {
    "id": "ahmedabad-ramayana",
@@ -7,13 +7,16 @@
    "key": "ramayana",
    "title": "Ramayana",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/ramayana-movie-tickets-in-ahmedabad-MV176276"
+    "District": "https://www.district.in/movies/ramayana-movie-tickets-in-ahmedabad-MV176276",
+    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/ramayana/ET00451914"
    },
    "rank": {
-    "District": 0
+    "District": 0,
+    "BookMyShow": 2
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/ramyana%20(1)%20(1)-795b1200-d45b-11f1-bcfc-6d9ff8f3eae0.jpg",
    "cert": "U",
@@ -33,7 +36,11 @@
    "about": "When Rakshasa emperor Ravana, invincible to all but man, conquers the three worlds, Lord Vishnu descends as noble prince Rama. Bound by his father's vow, Rama enters perilous exile with virtuous Sita and devoted Lakshmana. When Ravana abducts Sita, God in human form rises to fight the greatest war ever.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.",
    "trailer": "AYkPRN874m8",
    "lang": [
-    "Hindi"
+    "Hindi",
+    "Kannada",
+    "Telugu",
+    "Tamil",
+    "Malayalam"
    ],
    "seen": "2026-12-02"
   },
@@ -43,13 +50,16 @@
    "key": "gunmaasterg9",
    "title": "Gunmaaster G9",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/gunmaaster-g9-movie-tickets-in-ahmedabad-MV201788"
+    "District": "https://www.district.in/movies/gunmaaster-g9-movie-tickets-in-ahmedabad-MV201788",
+    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/gunmaaster-g9/ET00452908"
    },
    "rank": {
-    "District": 1
+    "District": 1,
+    "BookMyShow": 6
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/gum-master-G9-1287a910-df34-11f1-a060-bd63b5e9a502.jpg",
    "cert": "A",
@@ -119,7 +129,7 @@
     "District": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-ahmedabad-MV176735"
    },
    "rank": {
-    "BookMyShow": 0,
+    "BookMyShow": 1,
     "District": 3
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/avenger-%20(1)-3e6ab470-d6ae-11f1-9d08-63dbb7fa7e8c.jpg",
@@ -161,7 +171,7 @@
     "District": "https://www.district.in/movies/you-can-see-everything-movie-tickets-in-ahmedabad-MV239208"
    },
    "rank": {
-    "BookMyShow": 3,
+    "BookMyShow": 9,
     "District": 4
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/you-can-4f48dda0-de63-11f1-bd4d-1bb3b2e29d22.jpg",
@@ -197,7 +207,7 @@
     "District": "https://www.district.in/movies/godzilla-minus-zero-movie-tickets-in-ahmedabad-MV219297"
    },
    "rank": {
-    "BookMyShow": 12,
+    "BookMyShow": 11,
     "District": 5
    },
    "cert": "UA16+",
@@ -236,7 +246,7 @@
     "District": "https://www.district.in/movies/the-hunger-games-sunrise-on-the-reaping-movie-tickets-in-ahmedabad-MV174475"
    },
    "rank": {
-    "BookMyShow": 6,
+    "BookMyShow": 13,
     "District": 6
    },
    "cert": "UA16+",
@@ -306,7 +316,7 @@
     "District": "https://www.district.in/movies/dune-part-three-movie-tickets-in-ahmedabad-MV207332"
    },
    "rank": {
-    "BookMyShow": 2,
+    "BookMyShow": 7,
     "District": 8
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/dune-3-b6b76310-d2a3-11f1-8420-573362bdcd46.jpg",
@@ -337,11 +347,9 @@
    "key": "hailmary",
    "title": "Hail Mary",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/hail-mary/ET00526356",
     "District": "https://www.district.in/movies/hail-mary-movie-tickets-in-ahmedabad-MV238848"
    },
    "rank": {
@@ -373,11 +381,9 @@
    "key": "hexed",
    "title": "Hexed",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/hexed/ET00504799",
     "District": "https://www.district.in/movies/hexed-movie-tickets-in-ahmedabad-MV213955"
    },
    "rank": {
@@ -445,13 +451,16 @@
    "key": "udtateer",
    "title": "Udta Teer",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/udta-teer-movie-tickets-in-ahmedabad-MV219550"
+    "District": "https://www.district.in/movies/udta-teer-movie-tickets-in-ahmedabad-MV219550",
+    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/udta-teer/ET00495822"
    },
    "rank": {
-    "District": 12
+    "District": 12,
+    "BookMyShow": 15
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/udata-teer-1cdf6650-ac2b-11f1-8022-dd288f256080.jpg",
    "cert": "UA13+",
@@ -478,11 +487,9 @@
    "key": "iplayrocky",
    "title": "I Play Rocky",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/i-play-rocky/ET00508520",
     "District": "https://www.district.in/movies/i-play-rocky-movie-tickets-in-ahmedabad-MV227343"
    },
    "rank": {
@@ -514,11 +521,9 @@
    "key": "fockerinlaw",
    "title": "Focker In-Law",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/fockerinlaw/ET00504811",
     "District": "https://www.district.in/movies/focker-in-law-movie-tickets-in-ahmedabad-MV209243"
    },
    "rank": {
@@ -558,7 +563,7 @@
     "District": "https://www.district.in/movies/wildwood-movie-tickets-in-ahmedabad-MV225188"
    },
    "rank": {
-    "BookMyShow": 13,
+    "BookMyShow": 4,
     "District": 15
    },
    "cert": "UA13+",
@@ -620,13 +625,16 @@
    "key": "omoperationmole",
    "title": "O.M: Operation Mole",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/o-m-operation-mole-movie-tickets-in-ahmedabad-MV225928"
+    "District": "https://www.district.in/movies/o-m-operation-mole-movie-tickets-in-ahmedabad-MV225928",
+    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/om-operation-mole/ET00504901"
    },
    "rank": {
-    "District": 17
+    "District": 17,
+    "BookMyShow": 14
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/OM--aa4a17e0-e03f-11f1-9a38-cbf7efe34ad4.jpg",
    "cert": "UA16+",
@@ -644,7 +652,9 @@
    "about": "In the forests of Tiruvannamalai, an undercover mission to rescue 20 arrested woodcutters draws an operative into the world of a powerful red-sandalwood syndicate and a dangerous clash with the law of criminals.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'ADX by PostX' app.",
    "trailer": "6ov8KjUENv0",
    "lang": [
-    "Hindi"
+    "Hindi",
+    "Tamil",
+    "Telugu"
    ],
    "seen": "2026-12-02"
   },
@@ -654,11 +664,9 @@
    "key": "victorianpsycho",
    "title": "Victorian Psycho",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/victorian-psycho/ET00526426",
     "District": "https://www.district.in/movies/victorian-psycho-movie-tickets-in-ahmedabad-MV227321"
    },
    "rank": {
@@ -690,11 +698,9 @@
    "key": "papertiger",
    "title": "Paper Tiger",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/paper-tiger/ET00522380",
     "District": "https://www.district.in/movies/paper-tiger-movie-tickets-in-ahmedabad-MV227340"
    },
    "rank": {
@@ -727,13 +733,16 @@
    "key": "maatrubhumimaywarrestinpeace",
    "title": "Maatrubhumi: May War Rest in Peace",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-in-ahmedabad-MV201390"
+    "District": "https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-in-ahmedabad-MV201390",
+    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/maatrubhumi-may-war-rest-in-peace/ET00452351"
    },
    "rank": {
-    "District": 20
+    "District": 20,
+    "BookMyShow": 3
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/maatrubhumi-4351bfe0-e317-11f1-8f5c-63061ed68a3c.png",
    "cert": "UA16+",
@@ -794,11 +803,9 @@
    "key": "onelastloveletter",
    "title": "One Last Love Letter",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/one-last-love-letter/ET00526489",
     "District": "https://www.district.in/movies/one-last-love-letter-movie-tickets-in-ahmedabad-MV241183"
    },
    "rank": {
@@ -896,11 +903,9 @@
    "key": "samuraivengeance",
    "title": "Samurai Vengeance",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/samurai-vengeance/ET00526281",
     "District": "https://www.district.in/movies/samurai-vengeance-movie-tickets-in-ahmedabad-MV239276"
    },
    "rank": {
@@ -931,13 +936,16 @@
    "key": "eetha",
    "title": "Eetha",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/eetha-movie-tickets-in-ahmedabad-MV224797"
+    "District": "https://www.district.in/movies/eetha-movie-tickets-in-ahmedabad-MV224797",
+    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/eetha/ET00502500"
    },
    "rank": {
-    "District": 26
+    "District": 26,
+    "BookMyShow": 5
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/eetha-8a5e70b0-e7e8-11f1-b756-af9d8eac9fe6.jpg",
    "cert": "UA16+",
@@ -964,13 +972,16 @@
    "key": "kingofsalangpur",
    "title": "King of Salangpur",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/king-of-salangpur-movie-tickets-in-ahmedabad-MV232791"
+    "District": "https://www.district.in/movies/king-of-salangpur-movie-tickets-in-ahmedabad-MV232791",
+    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/king-of-salangpur/ET00519222"
    },
    "rank": {
-    "District": 27
+    "District": 27,
+    "BookMyShow": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/king-of-salar-8a2b24e0-e378-11f1-a142-f76f54900d69.jpg",
    "cert": "U",
@@ -997,13 +1008,16 @@
    "key": "ruffandtuffkanya",
    "title": "Ruff and Tuff Kanya",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/ruff-and-tuff-kanya-movie-tickets-in-ahmedabad-MV236494"
+    "District": "https://www.district.in/movies/ruff-and-tuff-kanya-movie-tickets-in-ahmedabad-MV236494",
+    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/ruff-and-tuff-kanya/ET00523472"
    },
    "rank": {
-    "District": 28
+    "District": 28,
+    "BookMyShow": 10
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/Ruff-%26-Tuff-12bfa220-d1c4-11f1-ba9d-8f69043a5afb.jpg",
    "cert": "UA13+",
@@ -1066,13 +1080,16 @@
    "key": "drishyamtheconclusion",
    "title": "Drishyam: The Conclusion",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/drishyam-the-conclusion-movie-tickets-in-ahmedabad-MV207254"
+    "District": "https://www.district.in/movies/drishyam-the-conclusion-movie-tickets-in-ahmedabad-MV207254",
+    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/drishyam-the-conclusion/ET00477911"
    },
    "rank": {
-    "District": 30
+    "District": 30,
+    "BookMyShow": 12
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster%20(24)-c25c7590-ab87-11f1-bcb6-fdfb134d4939.jpg",
    "cert": "UA16+",
@@ -1195,44 +1212,23 @@
    "seen": "2026-12-02"
   },
   {
-   "id": "ahmedabad-train",
+   "id": "ahmedabad-hanumanansh",
    "city": "Ahmedabad",
-   "key": "train",
-   "title": "Train",
+   "key": "hanumanansh",
+   "title": "Hanuman Ansh",
    "sources": [
     "BookMyShow"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/train/ET00522201"
-   },
-   "rank": {
-    "BookMyShow": 7
-   },
-   "cert": "UA16+",
-   "lang": [
-    "Tamil"
-   ],
-   "seen": "2026-12-02"
-  },
-  {
-   "id": "ahmedabad-aotaakasamlookatara",
-   "city": "Ahmedabad",
-   "key": "aotaakasamlookatara",
-   "title": "AOT - Aakasamlo Oka Tara",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/aot-aakasamlo-oka-tara/ET00482388"
+    "BookMyShow": "https://in.bookmyshow.com/movies/ahmedabad/hanuman-ansh/ET00507738"
    },
    "rank": {
     "BookMyShow": 8
    },
-   "cert": "UA13+",
+   "cert": "U",
    "lang": [
-    "Telugu",
-    "Tamil",
-    "Malayalam"
+    "Hindi",
+    "Telugu"
    ],
    "seen": "2026-12-02"
   },
@@ -1250,7 +1246,7 @@
     "District": "https://www.district.in/movies/ramayana-movie-tickets-in-bengaluru-MV176276"
    },
    "rank": {
-    "BookMyShow": 10,
+    "BookMyShow": 0,
     "District": 0
    },
    "cert": "U",
@@ -1320,11 +1316,9 @@
    "key": "enerepeat",
    "title": "ENE Repeat",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/ene-repeat/ET00506990",
     "District": "https://www.district.in/movies/ene-repeat-movie-tickets-in-bengaluru-MV227790"
    },
    "rank": {
@@ -1356,11 +1350,9 @@
    "key": "omoperationmole",
    "title": "O.M: Operation Mole",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/om-operation-mole/ET00504901",
     "District": "https://www.district.in/movies/o-m-operation-mole-movie-tickets-in-bengaluru-MV225928"
    },
    "rank": {
@@ -1505,7 +1497,7 @@
     "District": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-bengaluru-MV176735"
    },
    "rank": {
-    "BookMyShow": 9,
+    "BookMyShow": 14,
     "District": 7
    },
    "cert": "UA16+",
@@ -1541,11 +1533,9 @@
    "key": "godzillaminuszero",
    "title": "Godzilla Minus Zero",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/godzilla-minus-zero/ET00524518",
     "District": "https://www.district.in/movies/godzilla-minus-zero-movie-tickets-in-bengaluru-MV219297"
    },
    "rank": {
@@ -1581,11 +1571,9 @@
    "key": "youcanseeeverything",
    "title": "You Can See Everything",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/you-can-see-everything/ET00526232",
     "District": "https://www.district.in/movies/you-can-see-everything-movie-tickets-in-bengaluru-MV239208"
    },
    "rank": {
@@ -1651,13 +1639,16 @@
    "key": "shankarabharanna",
    "title": "Shankarabharanna",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/shankarabharanna-movie-tickets-in-bengaluru-MV237814"
+    "District": "https://www.district.in/movies/shankarabharanna-movie-tickets-in-bengaluru-MV237814",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/shankarabharanna/ET00523262"
    },
    "rank": {
-    "District": 11
+    "District": 11,
+    "BookMyShow": 5
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/shankarabharm-psoter-ee1570e0-d36b-11f1-b23f-83f56b1fe8b9.jpg",
    "cert": "UA16+",
@@ -1684,13 +1675,16 @@
    "key": "lakshmiputhra",
    "title": "Lakshmiputhra",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/lakshmiputhra-movie-tickets-in-bengaluru-MV240156"
+    "District": "https://www.district.in/movies/lakshmiputhra-movie-tickets-in-bengaluru-MV240156",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/lakshmiputhra/ET00514747"
    },
    "rank": {
-    "District": 12
+    "District": 12,
+    "BookMyShow": 1
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/lakshmi-poster-41f18c50-e4c7-11f1-89bd-235ce681d605.jpg",
    "cert": "UA16+",
@@ -1718,11 +1712,9 @@
    "key": "scene",
    "title": "Scene",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/scene/ET00516631",
     "District": "https://www.district.in/movies/scene-movie-tickets-in-bengaluru-MV233181"
    },
    "rank": {
@@ -1863,11 +1855,9 @@
    "key": "dunepartthree",
    "title": "Dune: Part Three",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/dune-part-three/ET00491771",
     "District": "https://www.district.in/movies/dune-part-three-movie-tickets-in-bengaluru-MV207332"
    },
    "rank": {
@@ -1904,11 +1894,9 @@
    "key": "bhogi",
    "title": "Bhogi",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/bhogi/ET00489093",
     "District": "https://www.district.in/movies/bhogi-movie-tickets-in-bengaluru-MV196977"
    },
    "rank": {
@@ -1975,13 +1963,16 @@
    "key": "brindavihari",
    "title": "Brindavihari",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/brindavihari-movie-tickets-in-bengaluru-MV235911"
+    "District": "https://www.district.in/movies/brindavihari-movie-tickets-in-bengaluru-MV235911",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/brindavihari/ET00520736"
    },
    "rank": {
-    "District": 20
+    "District": 20,
+    "BookMyShow": 2
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/birndavihari-poster-8088ac10-c3ba-11f1-b7d7-e7dea7f056b4.jpg",
    "cert": "UA16+",
@@ -2206,13 +2197,16 @@
    "key": "kakhandakisrimahipatidasaru",
    "title": "Kakhandaki Sri Mahipati Dasaru",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/kakhandaki-sri-mahipati-dasaru-movie-tickets-in-bengaluru-MV240571"
+    "District": "https://www.district.in/movies/kakhandaki-sri-mahipati-dasaru-movie-tickets-in-bengaluru-MV240571",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/kakhandaki-sri-mahipati-dasaru/ET00526436"
    },
    "rank": {
-    "District": 27
+    "District": 27,
+    "BookMyShow": 10
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/kakkandaki-sri-4b3f15f0-e8bb-11f1-8672-dd019f3f7f5c.jpg",
    "cert": "U",
@@ -2272,13 +2266,16 @@
    "key": "premadaoorali",
    "title": "Premada Oorali",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/premada-oorali-movie-tickets-in-bengaluru-MV234253"
+    "District": "https://www.district.in/movies/premada-oorali-movie-tickets-in-bengaluru-MV234253",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/premada-oorali/ET00412717"
    },
    "rank": {
-    "District": 29
+    "District": 29,
+    "BookMyShow": 7
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster%20(34)-b084d340-b680-11f1-b5c6-a555d1105f35.jpg",
    "cert": "UA16+",
@@ -2338,11 +2335,9 @@
    "key": "dadslittlefriend",
    "title": "Dad's Little Friend",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/dads-little-friend/ET00526414",
     "District": "https://www.district.in/movies/dad-s-little-friend-movie-tickets-in-bengaluru-MV238020"
    },
    "rank": {
@@ -2573,11 +2568,9 @@
    "key": "maatrubhumimaywarrestinpeace",
    "title": "Maatrubhumi: May War Rest in Peace",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/maatrubhumi-may-war-rest-in-peace/ET00452351",
     "District": "https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-in-bengaluru-MV201390"
    },
    "rank": {
@@ -2618,7 +2611,7 @@
     "District": "https://www.district.in/movies/vrushakarma-movie-tickets-in-bengaluru-MV210428"
    },
    "rank": {
-    "BookMyShow": 4,
+    "BookMyShow": 13,
     "District": 39
    },
    "cert": "UA16+",
@@ -2683,13 +2676,16 @@
    "key": "the1979",
    "title": "The 1979",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/the-1979-movie-tickets-in-bengaluru-MV240235"
+    "District": "https://www.district.in/movies/the-1979-movie-tickets-in-bengaluru-MV240235",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/the-1979/ET00524643"
    },
    "rank": {
-    "District": 41
+    "District": 41,
+    "BookMyShow": 9
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/the-1979-poster-78baea30-e70e-11f1-b133-3106532cb0f4.jpg",
    "cert": "UA16+",
@@ -2747,13 +2743,16 @@
    "key": "relaxaagi",
    "title": "Relax Aagi",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/relax-aagi-movie-tickets-in-bengaluru-MV240570"
+    "District": "https://www.district.in/movies/relax-aagi-movie-tickets-in-bengaluru-MV240570",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/relax-aagi/ET00526299"
    },
    "rank": {
-    "District": 43
+    "District": 43,
+    "BookMyShow": 4
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/relx-poste-8b69ec30-e8b7-11f1-bba9-ff8684c77825.jpg",
    "cert": "UA16+",
@@ -2879,13 +2878,16 @@
    "key": "bellbutton",
    "title": "Bell Button",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/bell-button-movie-tickets-in-bengaluru-MV240982"
+    "District": "https://www.district.in/movies/bell-button-movie-tickets-in-bengaluru-MV240982",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/bell-button/ET00500072"
    },
    "rank": {
-    "District": 47
+    "District": 47,
+    "BookMyShow": 12
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/bell-botton-36d50cf0-e9c4-11f1-ab2d-a901a705d812.jpg",
    "cert": "UA13+",
@@ -2913,13 +2915,16 @@
    "key": "devimahathme",
    "title": "Devi Mahathme",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/devi-mahathme-movie-tickets-in-bengaluru-MV237619"
+    "District": "https://www.district.in/movies/devi-mahathme-movie-tickets-in-bengaluru-MV237619",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/devi-mahathme/ET00518679"
    },
    "rank": {
-    "District": 48
+    "District": 48,
+    "BookMyShow": 6
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/devi-mahatame-poster-dc799950-d1d2-11f1-8b2e-7b21872f1153.jpg",
    "cert": "UA13+",
@@ -2946,13 +2951,16 @@
    "key": "ananthapayana",
    "title": "Anantha Payana",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/anantha-payana-movie-tickets-in-bengaluru-MV239593"
+    "District": "https://www.district.in/movies/anantha-payana-movie-tickets-in-bengaluru-MV239593",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/ananthapayana/ET00526197"
    },
    "rank": {
-    "District": 49
+    "District": 49,
+    "BookMyShow": 8
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/ananthapayana-psoter-0d3c15e0-e326-11f1-84d5-6d33b974b5f3.jpg",
    "cert": "UA16+",
@@ -2987,7 +2995,7 @@
     "District": "https://www.district.in/movies/eetha-movie-tickets-in-bengaluru-MV224797"
    },
    "rank": {
-    "BookMyShow": 11,
+    "BookMyShow": 15,
     "District": 50
    },
    "cert": "UA16+",
@@ -3015,11 +3023,9 @@
    "key": "aliasrukmini",
    "title": "Alias Rukmini",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/alias-rukmini/ET00521603",
     "District": "https://www.district.in/movies/alias-rukmini-movie-tickets-in-bengaluru-MV229981"
    },
    "rank": {
@@ -3047,45 +3053,43 @@
    "trailer": "cRLn0QiWoxY"
   },
   {
-   "id": "bengaluru-aotaakasamlookatara",
+   "id": "bengaluru-misterjack",
    "city": "Bengaluru",
-   "key": "aotaakasamlookatara",
-   "title": "AOT - Aakasamlo Oka Tara",
+   "key": "misterjack",
+   "title": "Mister Jack",
    "sources": [
     "BookMyShow"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/aot-aakasamlo-oka-tara/ET00482388"
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/mister-jack/ET00525655"
    },
    "rank": {
-    "BookMyShow": 0
+    "BookMyShow": 3
    },
-   "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600/et00482388-lzaauzxgee-portrait.jpg",
-   "cert": "UA13+",
+   "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600/et00525655-vdrmuwvbze-portrait.jpg",
+   "cert": "UA16+",
    "lang": [
-    "Telugu",
-    "Tamil",
-    "Malayalam"
+    "Kannada"
    ],
    "seen": "2026-12-02"
   },
   {
-   "id": "bengaluru-bala369",
+   "id": "bengaluru-guruthwakarshane",
    "city": "Bengaluru",
-   "key": "bala369",
-   "title": "Bala 369",
+   "key": "guruthwakarshane",
+   "title": "Guruthwakarshane",
    "sources": [
     "BookMyShow"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/bala-369-atajani-kanche/ET00526279"
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/guruthwakarshane/ET00502610"
    },
    "rank": {
-    "BookMyShow": 8
+    "BookMyShow": 11
    },
-   "cert": "UA16+",
+   "cert": "UA13+",
    "lang": [
-    "Telugu"
+    "Kannada"
    ],
    "seen": "2026-12-02"
   },
@@ -3474,7 +3478,7 @@
     "District": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-chandigarh-MV176735"
    },
    "rank": {
-    "BookMyShow": 2,
+    "BookMyShow": 1,
     "District": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/avenger-%20(1)-3e6ab470-d6ae-11f1-9d08-63dbb7fa7e8c.jpg",
@@ -3516,7 +3520,7 @@
     "District": "https://www.district.in/movies/ramayana-movie-tickets-in-chandigarh-MV176276"
    },
    "rank": {
-    "BookMyShow": 5,
+    "BookMyShow": 2,
     "District": 1
    },
    "cert": "U",
@@ -3595,7 +3599,7 @@
     "District": "https://www.district.in/movies/godzilla-minus-zero-movie-tickets-in-chandigarh-MV219297"
    },
    "rank": {
-    "BookMyShow": 11,
+    "BookMyShow": 10,
     "District": 3
    },
    "cert": "UA16+",
@@ -3634,7 +3638,7 @@
     "District": "https://www.district.in/movies/gunmaaster-g9-movie-tickets-in-chandigarh-MV201788"
    },
    "rank": {
-    "BookMyShow": 6,
+    "BookMyShow": 9,
     "District": 4
    },
    "cert": "A",
@@ -3704,7 +3708,7 @@
     "District": "https://www.district.in/movies/hail-mary-movie-tickets-in-chandigarh-MV238848"
    },
    "rank": {
-    "BookMyShow": 10,
+    "BookMyShow": 0,
     "District": 6
    },
    "cert": "UA16+",
@@ -3740,7 +3744,7 @@
     "District": "https://www.district.in/movies/you-can-see-everything-movie-tickets-in-chandigarh-MV239208"
    },
    "rank": {
-    "BookMyShow": 12,
+    "BookMyShow": 5,
     "District": 7
    },
    "cert": "A",
@@ -3908,11 +3912,9 @@
    "key": "papertiger",
    "title": "Paper Tiger",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/chandigarh/paper-tiger/ET00522380",
     "District": "https://www.district.in/movies/paper-tiger-movie-tickets-in-chandigarh-MV227340"
    },
    "rank": {
@@ -3953,7 +3955,7 @@
     "District": "https://www.district.in/movies/the-hunger-games-sunrise-on-the-reaping-movie-tickets-in-chandigarh-MV174475"
    },
    "rank": {
-    "BookMyShow": 9,
+    "BookMyShow": 4,
     "District": 13
    },
    "cert": "UA16+",
@@ -3982,13 +3984,16 @@
    "key": "victorianpsycho",
    "title": "Victorian Psycho",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/victorian-psycho-movie-tickets-in-chandigarh-MV227321"
+    "District": "https://www.district.in/movies/victorian-psycho-movie-tickets-in-chandigarh-MV227321",
+    "BookMyShow": "https://in.bookmyshow.com/movies/chandigarh/victorian-psycho/ET00526426"
    },
    "rank": {
-    "District": 14
+    "District": 14,
+    "BookMyShow": 15
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/vicorian-phuycho%20(1)-b1aa7f80-b7e9-11f1-ae38-45e624928efa.jpg",
    "cert": "A",
@@ -4023,7 +4028,7 @@
     "District": "https://www.district.in/movies/sanjog-movie-tickets-in-chandigarh-MV236994"
    },
    "rank": {
-    "BookMyShow": 0,
+    "BookMyShow": 6,
     "District": 15
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/sanjog-efbab360-cd3f-11f1-bcce-b363b6357eb1.jpg",
@@ -4159,7 +4164,7 @@
     "District": "https://www.district.in/movies/chakkven-movie-tickets-in-chandigarh-MV237361"
    },
    "rank": {
-    "BookMyShow": 1,
+    "BookMyShow": 12,
     "District": 19
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/chakkeven-poster-8b0ff860-d129-11f1-8299-d5fd03b479fa.jpg",
@@ -4221,11 +4226,9 @@
    "key": "ramayanathelegendofprincerama",
    "title": "Ramayana: The Legend of Prince Rama (2025)",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/chandigarh/ramayana-the-legend-of-prince-rama/ET00413205",
     "District": "https://www.district.in/movies/ramayana-the-legend-of-prince-rama-2025-movie-tickets-in-chandigarh-MV178202"
    },
    "rank": {
@@ -4270,7 +4273,7 @@
     "District": "https://www.district.in/movies/eetha-movie-tickets-in-chandigarh-MV224797"
    },
    "rank": {
-    "BookMyShow": 4,
+    "BookMyShow": 3,
     "District": 22
    },
    "cert": "UA16+",
@@ -4306,7 +4309,7 @@
     "District": "https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-in-chandigarh-MV201390"
    },
    "rank": {
-    "BookMyShow": 3,
+    "BookMyShow": 7,
     "District": 23
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/maatrubhumi-4351bfe0-e317-11f1-8f5c-63061ed68a3c.png",
@@ -4343,7 +4346,7 @@
     "District": "https://www.district.in/movies/pyre-movie-tickets-in-chandigarh-MV235005"
    },
    "rank": {
-    "BookMyShow": 7,
+    "BookMyShow": 11,
     "District": 24
    },
    "cert": "U",
@@ -4364,6 +4367,28 @@
    "release": "2026-10-30",
    "about": "Set in the breathtaking Himalayas, Pyre is a deeply moving love story of an elderly couple who have waited 28 years for their son to return. When a letter arrives, it rekindles hope and stirs emotions long buried. A haunting cinematic journey into love, longing and the enduring power of hope.",
    "trailer": "ETmBXE66Xv4"
+  },
+  {
+   "id": "chandigarh-aotaakasamlookatara",
+   "city": "Chandigarh",
+   "key": "aotaakasamlookatara",
+   "title": "AOT - Aakasamlo Oka Tara",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/chandigarh/aot-aakasamlo-oka-tara/ET00482388"
+   },
+   "rank": {
+    "BookMyShow": 14
+   },
+   "cert": "UA13+",
+   "lang": [
+    "Telugu",
+    "Tamil",
+    "Malayalam"
+   ],
+   "seen": "2026-12-02"
   },
   {
    "id": "chennai-gunmaasterg9",
@@ -7618,11 +7643,9 @@
    "key": "hailmary",
    "title": "Hail Mary",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/hail-mary/ET00526356",
     "District": "https://www.district.in/movies/hail-mary-movie-tickets-in-delhi-ncr-MV238848"
    },
    "rank": {
@@ -7654,11 +7677,9 @@
    "key": "cosmicsamson",
    "title": "Cosmic Samson",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/cosmic-samson/ET00525197",
     "District": "https://www.district.in/movies/cosmic-samson-movie-tickets-in-delhi-ncr-MV231860"
    },
    "rank": {
@@ -7691,13 +7712,16 @@
    "key": "ramayana",
    "title": "Ramayana",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/ramayana-movie-tickets-in-delhi-ncr-MV176276"
+    "District": "https://www.district.in/movies/ramayana-movie-tickets-in-delhi-ncr-MV176276",
+    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/ramayana/ET00451914"
    },
    "rank": {
-    "District": 2
+    "District": 2,
+    "BookMyShow": 7
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/ramyana%20(1)%20(1)-795b1200-d45b-11f1-bcfc-6d9ff8f3eae0.jpg",
    "cert": "U",
@@ -7718,7 +7742,11 @@
    "about": "When Rakshasa emperor Ravana, invincible to all but man, conquers the three worlds, Lord Vishnu descends as noble prince Rama. Bound by his father's vow, Rama enters perilous exile with virtuous Sita and devoted Lakshmana. When Ravana abducts Sita, God in human form rises to fight the greatest war ever.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.",
    "trailer": "AYkPRN874m8",
    "lang": [
-    "Hindi"
+    "Hindi",
+    "Kannada",
+    "Telugu",
+    "Tamil",
+    "Malayalam"
    ],
    "seen": "2026-12-02"
   },
@@ -7771,7 +7799,7 @@
     "District": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-delhi-ncr-MV176735"
    },
    "rank": {
-    "BookMyShow": 3,
+    "BookMyShow": 2,
     "District": 4
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/avenger-%20(1)-3e6ab470-d6ae-11f1-9d08-63dbb7fa7e8c.jpg",
@@ -7806,13 +7834,16 @@
    "key": "godzillaminuszero",
    "title": "Godzilla Minus Zero",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/godzilla-minus-zero-movie-tickets-in-delhi-ncr-MV219297"
+    "District": "https://www.district.in/movies/godzilla-minus-zero-movie-tickets-in-delhi-ncr-MV219297",
+    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/godzilla-minus-zero/ET00524518"
    },
    "rank": {
-    "District": 5
+    "District": 5,
+    "BookMyShow": 10
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster%20(10)-c971a700-ac3c-11f1-8eb0-757c34d98f5e.jpg",
    "cert": "UA16+",
@@ -7833,7 +7864,8 @@
    "about": "Japan is still rebuilding in 1949, two years after Godzilla’s devastating attack. Just as the Shikishima family begins to find its footing, a new threat shatters the fragile peace and puts their future at risk.",
    "trailer": "cE6lW-gvrko",
    "lang": [
-    "Japanese"
+    "Japanese",
+    "English"
    ],
    "seen": "2026-12-02"
   },
@@ -7851,7 +7883,7 @@
     "District": "https://www.district.in/movies/yeh-prem-mol-liya-movie-tickets-in-delhi-ncr-MV223177"
    },
    "rank": {
-    "BookMyShow": 2,
+    "BookMyShow": 3,
     "District": 6
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/yeh-prem-mol-liya-13ead270-e3dd-11f1-a7f9-e72675a58980.jpg",
@@ -7881,11 +7913,9 @@
    "key": "fockerinlaw",
    "title": "Focker In-Law",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/fockerinlaw/ET00504811",
     "District": "https://www.district.in/movies/focker-in-law-movie-tickets-in-delhi-ncr-MV209243"
    },
    "rank": {
@@ -7954,11 +7984,9 @@
    "key": "papertiger",
    "title": "Paper Tiger",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/paper-tiger/ET00522380",
     "District": "https://www.district.in/movies/paper-tiger-movie-tickets-in-delhi-ncr-MV227340"
    },
    "rank": {
@@ -7999,7 +8027,7 @@
     "District": "https://www.district.in/movies/you-can-see-everything-movie-tickets-in-delhi-ncr-MV239208"
    },
    "rank": {
-    "BookMyShow": 7,
+    "BookMyShow": 9,
     "District": 10
    },
    "cert": "A",
@@ -8068,13 +8096,16 @@
    "key": "iplayrocky",
    "title": "I Play Rocky",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/i-play-rocky-movie-tickets-in-delhi-ncr-MV227343"
+    "District": "https://www.district.in/movies/i-play-rocky-movie-tickets-in-delhi-ncr-MV227343",
+    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/i-play-rocky/ET00508520"
    },
    "rank": {
-    "District": 12
+    "District": 12,
+    "BookMyShow": 15
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/I-Play-Rocky-poster-59102a80-8104-11f1-9084-a5b498007722.jpg",
    "cert": "A",
@@ -8134,11 +8165,9 @@
    "key": "dholi",
    "title": "Dholi",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/dholi/ET00526416",
     "District": "https://www.district.in/movies/dholi-movie-tickets-in-delhi-ncr-MV240569"
    },
    "rank": {
@@ -8170,11 +8199,9 @@
    "key": "supnyu",
    "title": "Supnyu",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/supnyu/ET00526450",
     "District": "https://www.district.in/movies/supnyu-movie-tickets-in-delhi-ncr-MV240587"
    },
    "rank": {
@@ -8515,13 +8542,16 @@
    "key": "wildwood",
    "title": "Wildwood",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/wildwood-movie-tickets-in-delhi-ncr-MV225188"
+    "District": "https://www.district.in/movies/wildwood-movie-tickets-in-delhi-ncr-MV225188",
+    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/wildwood/ET00516584"
    },
    "rank": {
-    "District": 25
+    "District": 25,
+    "BookMyShow": 12
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/wildwood-poster-3bd812f0-ad3e-11f1-bfe6-f343db73dee9.jpg",
    "cert": "UA13+",
@@ -8582,11 +8612,9 @@
    "key": "victorianpsycho",
    "title": "Victorian Psycho",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/victorian-psycho/ET00526426",
     "District": "https://www.district.in/movies/victorian-psycho-movie-tickets-in-delhi-ncr-MV227321"
    },
    "rank": {
@@ -8618,13 +8646,16 @@
    "key": "thehungergamessunriseonthereaping",
    "title": "The Hunger Games: Sunrise on the Reaping",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/the-hunger-games-sunrise-on-the-reaping-movie-tickets-in-delhi-ncr-MV174475"
+    "District": "https://www.district.in/movies/the-hunger-games-sunrise-on-the-reaping-movie-tickets-in-delhi-ncr-MV174475",
+    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/the-hunger-games-sunrise-on-the-reaping/ET00496180"
    },
    "rank": {
-    "District": 28
+    "District": 28,
+    "BookMyShow": 11
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/the-games--179b3ad0-b57b-11f1-8646-5371ba863b0f.jpg",
    "cert": "UA16+",
@@ -8758,13 +8789,16 @@
    "key": "pyre",
    "title": "Pyre",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/pyre-movie-tickets-in-delhi-ncr-MV235005"
+    "District": "https://www.district.in/movies/pyre-movie-tickets-in-delhi-ncr-MV235005",
+    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/pyre/ET00519811"
    },
    "rank": {
-    "District": 32
+    "District": 32,
+    "BookMyShow": 13
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/pyre-chita-1bd4d070-cd22-11f1-b56b-53b0cd17cccd.jpg",
    "cert": "U",
@@ -8791,11 +8825,9 @@
    "key": "sanjog",
    "title": "Sanjog",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/sanjog/ET00522586",
     "District": "https://www.district.in/movies/sanjog-movie-tickets-in-delhi-ncr-MV236994"
    },
    "rank": {
@@ -8828,13 +8860,16 @@
    "key": "spidermanbrandnewday",
    "title": "Spider-Man: Brand New Day",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/spider-man-brand-new-day-movie-tickets-in-delhi-ncr-MV194537"
+    "District": "https://www.district.in/movies/spider-man-brand-new-day-movie-tickets-in-delhi-ncr-MV194537",
+    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/spiderman-brand-new-day/ET00447840"
    },
    "rank": {
-    "District": 34
+    "District": 34,
+    "BookMyShow": 8
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/image-(29)-598ac6b0-6a24-11f1-8579-1756095b1930.jpg",
    "cert": "UA13+",
@@ -8852,7 +8887,34 @@
    "about": "Four years after No Way Home, Peter lives alone, erased from the lives of those he loves. Fully devoted to protecting New York, mounting pressure triggers a physical evolution that threatens his existence as a powerful new threat emerges.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'MovieReading' app",
    "trailer": "lE2QTE64r0w",
    "lang": [
-    "English"
+    "English",
+    "Hindi",
+    "Tamil",
+    "Telugu",
+    "Malayalam",
+    "Kannada"
+   ],
+   "seen": "2026-12-02"
+  },
+  {
+   "id": "delhi-aotaakasamlookatara",
+   "city": "Delhi",
+   "key": "aotaakasamlookatara",
+   "title": "AOT - Aakasamlo Oka Tara",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/aot-aakasamlo-oka-tara/ET00482388"
+   },
+   "rank": {
+    "BookMyShow": 14
+   },
+   "cert": "UA13+",
+   "lang": [
+    "Telugu",
+    "Tamil",
+    "Malayalam"
    ],
    "seen": "2026-12-02"
   },
@@ -8870,7 +8932,7 @@
     "District": "https://www.district.in/movies/ramayana-movie-tickets-in-goa-MV176276"
    },
    "rank": {
-    "BookMyShow": 3,
+    "BookMyShow": 4,
     "District": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/ramyana%20(1)%20(1)-795b1200-d45b-11f1-bcfc-6d9ff8f3eae0.jpg",
@@ -8948,7 +9010,7 @@
     "District": "https://www.district.in/movies/yeh-prem-mol-liya-movie-tickets-in-goa-MV223177"
    },
    "rank": {
-    "BookMyShow": 4,
+    "BookMyShow": 3,
     "District": 2
    },
    "cert": "UA13+",
@@ -8985,7 +9047,7 @@
     "District": "https://www.district.in/movies/godzilla-minus-zero-movie-tickets-in-goa-MV219297"
    },
    "rank": {
-    "BookMyShow": 11,
+    "BookMyShow": 14,
     "District": 3
    },
    "cert": "UA16+",
@@ -9175,46 +9237,6 @@
    "seen": "2026-12-02"
   },
   {
-   "id": "goa-youcanseeeverything",
-   "city": "Goa",
-   "key": "youcanseeeverything",
-   "title": "You Can See Everything",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/goa/you-can-see-everything/ET00526232"
-   },
-   "rank": {
-    "BookMyShow": 6
-   },
-   "cert": "A",
-   "lang": [
-    "English"
-   ],
-   "seen": "2026-12-02"
-  },
-  {
-   "id": "goa-cosmicsamson",
-   "city": "Goa",
-   "key": "cosmicsamson",
-   "title": "Cosmic Samson",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/goa/cosmic-samson/ET00525197"
-   },
-   "rank": {
-    "BookMyShow": 7
-   },
-   "cert": "UA16+",
-   "lang": [
-    "Malayalam"
-   ],
-   "seen": "2026-12-02"
-  },
-  {
    "id": "goa-dunepartthree",
    "city": "Goa",
    "key": "dunepartthree",
@@ -9226,7 +9248,7 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/goa/dune-part-three/ET00491771"
    },
    "rank": {
-    "BookMyShow": 8
+    "BookMyShow": 6
    },
    "cert": "UA16+",
    "lang": [
@@ -9247,9 +9269,29 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/goa/the-hunger-games-sunrise-on-the-reaping/ET00496180"
    },
    "rank": {
-    "BookMyShow": 9
+    "BookMyShow": 7
    },
    "cert": "UA16+",
+   "lang": [
+    "English"
+   ],
+   "seen": "2026-12-02"
+  },
+  {
+   "id": "goa-youcanseeeverything",
+   "city": "Goa",
+   "key": "youcanseeeverything",
+   "title": "You Can See Everything",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/goa/you-can-see-everything/ET00526232"
+   },
+   "rank": {
+    "BookMyShow": 8
+   },
+   "cert": "A",
    "lang": [
     "English"
    ],
@@ -9267,11 +9309,53 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/goa/aadi-anant/ET00521921"
    },
    "rank": {
-    "BookMyShow": 10
+    "BookMyShow": 9
    },
    "cert": "UA13+",
    "lang": [
     "Marathi"
+   ],
+   "seen": "2026-12-02"
+  },
+  {
+   "id": "goa-cosmicsamson",
+   "city": "Goa",
+   "key": "cosmicsamson",
+   "title": "Cosmic Samson",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/goa/cosmic-samson/ET00525197"
+   },
+   "rank": {
+    "BookMyShow": 10
+   },
+   "cert": "UA16+",
+   "lang": [
+    "Malayalam"
+   ],
+   "seen": "2026-12-02"
+  },
+  {
+   "id": "goa-aotaakasamlookatara",
+   "city": "Goa",
+   "key": "aotaakasamlookatara",
+   "title": "AOT - Aakasamlo Oka Tara",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/goa/aot-aakasamlo-oka-tara/ET00482388"
+   },
+   "rank": {
+    "BookMyShow": 11
+   },
+   "cert": "UA13+",
+   "lang": [
+    "Telugu",
+    "Tamil",
+    "Malayalam"
    ],
    "seen": "2026-12-02"
   },
@@ -9293,28 +9377,6 @@
    "lang": [
     "English",
     "Hindi"
-   ],
-   "seen": "2026-12-02"
-  },
-  {
-   "id": "goa-aotaakasamlookatara",
-   "city": "Goa",
-   "key": "aotaakasamlookatara",
-   "title": "AOT - Aakasamlo Oka Tara",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/goa/aot-aakasamlo-oka-tara/ET00482388"
-   },
-   "rank": {
-    "BookMyShow": 14
-   },
-   "cert": "UA13+",
-   "lang": [
-    "Telugu",
-    "Tamil",
-    "Malayalam"
    ],
    "seen": "2026-12-02"
   },
@@ -9729,13 +9791,16 @@
    "key": "ramayana",
    "title": "Ramayana",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/ramayana-movie-tickets-in-hyderabad-MV176276"
+    "District": "https://www.district.in/movies/ramayana-movie-tickets-in-hyderabad-MV176276",
+    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/ramayana/ET00451914"
    },
    "rank": {
-    "District": 0
+    "District": 0,
+    "BookMyShow": 5
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/ramyana%20(1)%20(1)-795b1200-d45b-11f1-bcfc-6d9ff8f3eae0.jpg",
    "cert": "U",
@@ -9755,7 +9820,10 @@
    "trailer": "AYkPRN874m8",
    "lang": [
     "Hindi",
-    "Telugu"
+    "Telugu",
+    "Kannada",
+    "Tamil",
+    "Malayalam"
    ],
    "seen": "2026-12-02"
   },
@@ -9765,11 +9833,9 @@
    "key": "yehpremmolliya",
    "title": "Yeh Prem Mol Liya",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/yeh-prem-mol-liya/ET00496261",
     "District": "https://www.district.in/movies/yeh-prem-mol-liya-movie-tickets-in-hyderabad-MV223177"
    },
    "rank": {
@@ -9802,11 +9868,9 @@
    "key": "gunmaasterg9",
    "title": "Gunmaaster G9",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/gunmaaster-g9/ET00452908",
     "District": "https://www.district.in/movies/gunmaaster-g9-movie-tickets-in-hyderabad-MV201788"
    },
    "rank": {
@@ -9916,11 +9980,9 @@
    "key": "youcanseeeverything",
    "title": "You Can See Everything",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/you-can-see-everything/ET00526232",
     "District": "https://www.district.in/movies/you-can-see-everything-movie-tickets-in-hyderabad-MV239208"
    },
    "rank": {
@@ -9985,11 +10047,9 @@
    "key": "hailmary",
    "title": "Hail Mary",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/hail-mary/ET00526356",
     "District": "https://www.district.in/movies/hail-mary-movie-tickets-in-hyderabad-MV238848"
    },
    "rank": {
@@ -10295,13 +10355,16 @@
    "key": "phule",
    "title": "Phule (2025)",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/phule-2025-movie-tickets-in-hyderabad-MV172421"
+    "District": "https://www.district.in/movies/phule-2025-movie-tickets-in-hyderabad-MV172421",
+    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/phule-telugu/ET00526431"
    },
    "rank": {
-    "District": 16
+    "District": 16,
+    "BookMyShow": 15
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/phulee-5d0a3130-e95f-11f1-9892-b359534dc364.jpg",
    "cert": "U",
@@ -10325,11 +10388,9 @@
    "key": "hexed",
    "title": "Hexed",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/hexed/ET00504799",
     "District": "https://www.district.in/movies/hexed-movie-tickets-in-hyderabad-MV213955"
    },
    "rank": {
@@ -10508,7 +10569,7 @@
     "District": "https://www.district.in/movies/bhogi-movie-tickets-in-hyderabad-MV196977"
    },
    "rank": {
-    "BookMyShow": 2,
+    "BookMyShow": 4,
     "District": 22
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/Bhogi-251075c0-1316-11f1-9659-cde28a068bb0.jpg",
@@ -10537,13 +10598,16 @@
    "key": "scene",
    "title": "Scene",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/scene-movie-tickets-in-hyderabad-MV233181"
+    "District": "https://www.district.in/movies/scene-movie-tickets-in-hyderabad-MV233181",
+    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/scene/ET00516631"
    },
    "rank": {
-    "District": 23
+    "District": 23,
+    "BookMyShow": 9
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/scene-poster%20(1)-30ee9e10-d825-11f1-9c8e-773fe311b5e7.jpg",
    "cert": "UA16+",
@@ -10561,7 +10625,8 @@
    "about": "Inbaraj, a police officer is forced to reopen a case he left unfinished years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.",
    "trailer": "ho4ACWs1hwc",
    "lang": [
-    "Telugu"
+    "Telugu",
+    "Tamil"
    ],
    "seen": "2026-12-02"
   },
@@ -10613,7 +10678,7 @@
     "District": "https://www.district.in/movies/alias-rukmini-movie-tickets-in-hyderabad-MV229981"
    },
    "rank": {
-    "BookMyShow": 6,
+    "BookMyShow": 7,
     "District": 25
    },
    "cert": "UA16+",
@@ -10675,11 +10740,9 @@
    "key": "dunepartthree",
    "title": "Dune: Part Three",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/dune-part-three/ET00491771",
     "District": "https://www.district.in/movies/dune-part-three-movie-tickets-in-hyderabad-MV207332"
    },
    "rank": {
@@ -10755,7 +10818,7 @@
     "District": "https://www.district.in/movies/i-hate-marriage-movie-tickets-in-hyderabad-MV240574"
    },
    "rank": {
-    "BookMyShow": 15,
+    "BookMyShow": 13,
     "District": 29
    },
    "cert": "A",
@@ -10817,13 +10880,16 @@
    "key": "enerepeat",
    "title": "ENE Repeat",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/ene-repeat-movie-tickets-in-hyderabad-MV227790"
+    "District": "https://www.district.in/movies/ene-repeat-movie-tickets-in-hyderabad-MV227790",
+    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/ene-repeat/ET00506990"
    },
    "rank": {
-    "District": 31
+    "District": 31,
+    "BookMyShow": 3
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/ENE-9dcd32c0-df29-11f1-b715-8b6ff78de85f.jpg",
    "cert": "UA16+",
@@ -10858,7 +10924,7 @@
     "District": "https://www.district.in/movies/dad-s-little-friend-movie-tickets-in-hyderabad-MV238020"
    },
    "rank": {
-    "BookMyShow": 11,
+    "BookMyShow": 8,
     "District": 32
    },
    "cert": "UA13+",
@@ -11054,13 +11120,16 @@
    "key": "omoperationmole",
    "title": "O.M: Operation Mole",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/o-m-operation-mole-movie-tickets-in-hyderabad-MV225928"
+    "District": "https://www.district.in/movies/o-m-operation-mole-movie-tickets-in-hyderabad-MV225928",
+    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/om-operation-mole/ET00504901"
    },
    "rank": {
-    "District": 38
+    "District": 38,
+    "BookMyShow": 6
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/OM--aa4a17e0-e03f-11f1-9a38-cbf7efe34ad4.jpg",
    "cert": "UA16+",
@@ -11079,7 +11148,8 @@
    "trailer": "gHoJSbBNtYQ",
    "lang": [
     "Telugu",
-    "Tamil"
+    "Tamil",
+    "Hindi"
    ],
    "seen": "2026-12-02"
   },
@@ -11089,13 +11159,16 @@
    "key": "dangerboys",
    "title": "Danger Boys",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/danger-boys-movie-tickets-in-hyderabad-MV240572"
+    "District": "https://www.district.in/movies/danger-boys-movie-tickets-in-hyderabad-MV240572",
+    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/danger-boys/ET00526412"
    },
    "rank": {
-    "District": 39
+    "District": 39,
+    "BookMyShow": 14
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/danger-boys-psoter-561601d0-e895-11f1-b150-71a443872448.jpg",
    "cert": "UA16+",
@@ -11151,42 +11224,25 @@
    "seen": "2026-12-02"
   },
   {
-   "id": "hyderabad-maatrubhumimaywarrestinpeace",
+   "id": "hyderabad-aotaakasamlookatara",
    "city": "Hyderabad",
-   "key": "maatrubhumimaywarrestinpeace",
-   "title": "MaatruBhumi: May War Rest in Peace",
+   "key": "aotaakasamlookatara",
+   "title": "AOT - Aakasamlo Oka Tara",
    "sources": [
     "BookMyShow"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/maatrubhumi-may-war-rest-in-peace/ET00452351"
+    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/aot-aakasamlo-oka-tara/ET00482388"
    },
    "rank": {
-    "BookMyShow": 9
+    "BookMyShow": 2
    },
-   "cert": "UA16+",
+   "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600/et00482388-lzaauzxgee-portrait.jpg",
+   "cert": "UA13+",
    "lang": [
-    "Hindi"
-   ],
-   "seen": "2026-12-02"
-  },
-  {
-   "id": "hyderabad-nannakutty",
-   "city": "Hyderabad",
-   "key": "nannakutty",
-   "title": "Nanna Kutty",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/nanna-kutty/ET00526417"
-   },
-   "rank": {
-    "BookMyShow": 12
-   },
-   "cert": "UA16+",
-   "lang": [
-    "Telugu"
+    "Telugu",
+    "Tamil",
+    "Malayalam"
    ],
    "seen": "2026-12-02"
   },
@@ -11202,7 +11258,7 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/hello-kadhal/ET00522212"
    },
    "rank": {
-    "BookMyShow": 13
+    "BookMyShow": 10
    },
    "cert": "UA16+",
    "lang": [
@@ -11223,7 +11279,27 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/bala-369-atajani-kanche/ET00526279"
    },
    "rank": {
-    "BookMyShow": 14
+    "BookMyShow": 11
+   },
+   "cert": "UA16+",
+   "lang": [
+    "Telugu"
+   ],
+   "seen": "2026-12-02"
+  },
+  {
+   "id": "hyderabad-nannakutty",
+   "city": "Hyderabad",
+   "key": "nannakutty",
+   "title": "Nanna Kutty",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/nanna-kutty/ET00526417"
+   },
+   "rank": {
+    "BookMyShow": 12
    },
    "cert": "UA16+",
    "lang": [
@@ -11835,7 +11911,7 @@
     "District": "https://www.district.in/movies/gunmaaster-g9-movie-tickets-in-jaipur-MV201788"
    },
    "rank": {
-    "BookMyShow": 2,
+    "BookMyShow": 5,
     "District": 1
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/gum-master-G9-1287a910-df34-11f1-a060-bd63b5e9a502.jpg",
@@ -11951,7 +12027,7 @@
     "District": "https://www.district.in/movies/godzilla-minus-zero-movie-tickets-in-jaipur-MV219297"
    },
    "rank": {
-    "BookMyShow": 11,
+    "BookMyShow": 9,
     "District": 4
    },
    "cert": "UA16+",
@@ -12064,7 +12140,7 @@
     "District": "https://www.district.in/movies/you-can-see-everything-movie-tickets-in-jaipur-MV239208"
    },
    "rank": {
-    "BookMyShow": 12,
+    "BookMyShow": 8,
     "District": 7
    },
    "cert": "A",
@@ -12100,7 +12176,7 @@
     "District": "https://www.district.in/movies/udta-teer-movie-tickets-in-jaipur-MV219550"
    },
    "rank": {
-    "BookMyShow": 8,
+    "BookMyShow": 10,
     "District": 8
    },
    "cert": "UA13+",
@@ -12136,7 +12212,7 @@
     "District": "https://www.district.in/movies/eetha-movie-tickets-in-jaipur-MV224797"
    },
    "rank": {
-    "BookMyShow": 5,
+    "BookMyShow": 4,
     "District": 9
    },
    "cert": "UA16+",
@@ -12172,7 +12248,7 @@
     "District": "https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-in-jaipur-MV201390"
    },
    "rank": {
-    "BookMyShow": 4,
+    "BookMyShow": 2,
     "District": 10
    },
    "cert": "UA16+",
@@ -12209,7 +12285,7 @@
     "District": "https://www.district.in/movies/focker-in-law-movie-tickets-in-jaipur-MV209243"
    },
    "rank": {
-    "BookMyShow": 14,
+    "BookMyShow": 11,
     "District": 11
    },
    "cert": "A",
@@ -12245,7 +12321,7 @@
     "District": "https://www.district.in/movies/pyre-movie-tickets-in-jaipur-MV235005"
    },
    "rank": {
-    "BookMyShow": 9,
+    "BookMyShow": 12,
     "District": 12
    },
    "cert": "U",
@@ -12320,7 +12396,7 @@
     "District": "https://www.district.in/movies/kaali-kheti-movie-tickets-in-jaipur-MV235145"
    },
    "rank": {
-    "BookMyShow": 10,
+    "BookMyShow": 14,
     "District": 14
    },
    "cert": "A",
@@ -13103,7 +13179,7 @@
     "District": "https://www.district.in/movies/ramayana-movie-tickets-in-kolkata-MV176276"
    },
    "rank": {
-    "BookMyShow": 2,
+    "BookMyShow": 1,
     "District": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/ramyana%20(1)%20(1)-795b1200-d45b-11f1-bcfc-6d9ff8f3eae0.jpg",
@@ -13146,7 +13222,7 @@
     "District": "https://www.district.in/movies/godzilla-minus-zero-movie-tickets-in-kolkata-MV219297"
    },
    "rank": {
-    "BookMyShow": 9,
+    "BookMyShow": 10,
     "District": 1
    },
    "cert": "UA16+",
@@ -13185,7 +13261,7 @@
     "District": "https://www.district.in/movies/the-hunger-games-sunrise-on-the-reaping-movie-tickets-in-kolkata-MV174475"
    },
    "rank": {
-    "BookMyShow": 11,
+    "BookMyShow": 12,
     "District": 2
    },
    "cert": "UA16+",
@@ -13222,7 +13298,7 @@
     "District": "https://www.district.in/movies/dune-part-three-movie-tickets-in-kolkata-MV207332"
    },
    "rank": {
-    "BookMyShow": 7,
+    "BookMyShow": 9,
     "District": 3
    },
    "cert": "UA16+",
@@ -13261,7 +13337,7 @@
     "District": "https://www.district.in/movies/yeh-prem-mol-liya-movie-tickets-in-kolkata-MV223177"
    },
    "rank": {
-    "BookMyShow": 3,
+    "BookMyShow": 2,
     "District": 4
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/yeh-prem-mol-liya-13ead270-e3dd-11f1-a7f9-e72675a58980.jpg",
@@ -13298,7 +13374,7 @@
     "District": "https://www.district.in/movies/bohurupi-the-golden-daku-movie-tickets-in-kolkata-MV230211"
    },
    "rank": {
-    "BookMyShow": 13,
+    "BookMyShow": 14,
     "District": 5
    },
    "cert": "UA16+",
@@ -13326,11 +13402,9 @@
    "key": "hexed",
    "title": "Hexed",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/kolkata/hexed/ET00504799",
     "District": "https://www.district.in/movies/hexed-movie-tickets-in-kolkata-MV213955"
    },
    "rank": {
@@ -13363,13 +13437,16 @@
    "key": "wildwood",
    "title": "Wildwood",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/wildwood-movie-tickets-in-kolkata-MV225188"
+    "District": "https://www.district.in/movies/wildwood-movie-tickets-in-kolkata-MV225188",
+    "BookMyShow": "https://in.bookmyshow.com/movies/kolkata/wildwood/ET00516584"
    },
    "rank": {
-    "District": 7
+    "District": 7,
+    "BookMyShow": 13
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/wildwood-poster-3bd812f0-ad3e-11f1-bfe6-f343db73dee9.jpg",
    "cert": "UA13+",
@@ -13405,7 +13482,7 @@
     "District": "https://www.district.in/movies/sadhak-bamakhyapa-movie-tickets-in-kolkata-MV238329"
    },
    "rank": {
-    "BookMyShow": 1,
+    "BookMyShow": 8,
     "District": 8
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/sadhak--c70d3800-d6ab-11f1-aa7e-53c1936010c3.jpg",
@@ -13441,7 +13518,7 @@
     "District": "https://www.district.in/movies/eetha-movie-tickets-in-kolkata-MV224797"
    },
    "rank": {
-    "BookMyShow": 6,
+    "BookMyShow": 5,
     "District": 9
    },
    "cert": "UA16+",
@@ -13477,7 +13554,7 @@
     "District": "https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-in-kolkata-MV201390"
    },
    "rank": {
-    "BookMyShow": 5,
+    "BookMyShow": 4,
     "District": 10
    },
    "cert": "UA16+",
@@ -13506,11 +13583,9 @@
    "key": "nazarbandi",
    "title": "Nazarbandi",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/kolkata/nazarbandi/ET00526256",
     "District": "https://www.district.in/movies/nazarbandi-movie-tickets-in-kolkata-MV237820"
    },
    "rank": {
@@ -13541,11 +13616,9 @@
    "key": "fockerinlaw",
    "title": "Focker In-Law",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/kolkata/fockerinlaw/ET00504811",
     "District": "https://www.district.in/movies/focker-in-law-movie-tickets-in-kolkata-MV209243"
    },
    "rank": {
@@ -13610,13 +13683,16 @@
    "key": "pyre",
    "title": "Pyre",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/pyre-movie-tickets-in-kolkata-MV235005"
+    "District": "https://www.district.in/movies/pyre-movie-tickets-in-kolkata-MV235005",
+    "BookMyShow": "https://in.bookmyshow.com/movies/kolkata/pyre/ET00519811"
    },
    "rank": {
-    "District": 14
+    "District": 14,
+    "BookMyShow": 7
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/pyre-chita-1bd4d070-cd22-11f1-b56b-53b0cd17cccd.jpg",
    "cert": "U",
@@ -13726,7 +13802,7 @@
     "District": "https://www.district.in/movies/gunmaaster-g9-movie-tickets-in-kolkata-MV201788"
    },
    "rank": {
-    "BookMyShow": 4,
+    "BookMyShow": 3,
     "District": 17
    },
    "cert": "A",
@@ -13763,7 +13839,7 @@
     "District": "https://www.district.in/movies/you-can-see-everything-movie-tickets-in-kolkata-MV239208"
    },
    "rank": {
-    "BookMyShow": 12,
+    "BookMyShow": 11,
     "District": 18
    },
    "cert": "A",
@@ -13831,11 +13907,31 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/kolkata/chindi-pakad/ET00526344"
    },
    "rank": {
-    "BookMyShow": 15
+    "BookMyShow": 6
    },
    "cert": "A",
    "lang": [
     "Hindi"
+   ],
+   "seen": "2026-12-02"
+  },
+  {
+   "id": "kolkata-baba",
+   "city": "Kolkata",
+   "key": "baba",
+   "title": "Baba",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/kolkata/baba-2026/ET00498904"
+   },
+   "rank": {
+    "BookMyShow": 15
+   },
+   "cert": "UA13+",
+   "lang": [
+    "Bengali"
    ],
    "seen": "2026-12-02"
   },
@@ -14405,7 +14501,7 @@
     "District": "https://www.district.in/movies/ramayana-movie-tickets-in-mumbai-MV176276"
    },
    "rank": {
-    "BookMyShow": 9,
+    "BookMyShow": 3,
     "District": 0
    },
    "cert": "U",
@@ -14450,7 +14546,7 @@
     "District": "https://www.district.in/movies/gunmaaster-g9-movie-tickets-in-mumbai-MV201788"
    },
    "rank": {
-    "BookMyShow": 11,
+    "BookMyShow": 5,
     "District": 1
    },
    "cert": "A",
@@ -14479,13 +14575,16 @@
    "key": "yehpremmolliya",
    "title": "Yeh Prem Mol Liya",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/yeh-prem-mol-liya-movie-tickets-in-mumbai-MV223177"
+    "District": "https://www.district.in/movies/yeh-prem-mol-liya-movie-tickets-in-mumbai-MV223177",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/yeh-prem-mol-liya/ET00496261"
    },
    "rank": {
-    "District": 2
+    "District": 2,
+    "BookMyShow": 4
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/yeh-prem-mol-liya-13ead270-e3dd-11f1-a7f9-e72675a58980.jpg",
    "cert": "UA13+",
@@ -14557,11 +14656,9 @@
    "key": "youcanseeeverything",
    "title": "You Can See Everything",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/you-can-see-everything/ET00526232",
     "District": "https://www.district.in/movies/you-can-see-everything-movie-tickets-in-mumbai-MV239208"
    },
    "rank": {
@@ -14601,7 +14698,7 @@
     "District": "https://www.district.in/movies/hexed-movie-tickets-in-mumbai-MV213955"
    },
    "rank": {
-    "BookMyShow": 3,
+    "BookMyShow": 7,
     "District": 5
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster-3d026b00-6a07-11f1-8e99-437737a92329.jpg",
@@ -14740,7 +14837,7 @@
     "District": "https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-in-mumbai-MV201390"
    },
    "rank": {
-    "BookMyShow": 8,
+    "BookMyShow": 2,
     "District": 9
    },
    "cert": "UA16+",
@@ -14836,13 +14933,16 @@
    "key": "mirandawarning",
    "title": "Miranda Warning",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/miranda-warning-movie-tickets-in-mumbai-MV233835"
+    "District": "https://www.district.in/movies/miranda-warning-movie-tickets-in-mumbai-MV233835",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/miranda-warning/ET00520053"
    },
    "rank": {
-    "District": 12
+    "District": 12,
+    "BookMyShow": 13
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/miranda-warning-1ff55840-b8b5-11f1-8583-b75988d20951.jpg",
    "cert": "UA16+",
@@ -14935,11 +15035,9 @@
    "key": "dunepartthree",
    "title": "Dune: Part Three",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/dune-part-three/ET00491771",
     "District": "https://www.district.in/movies/dune-part-three-movie-tickets-in-mumbai-MV207332"
    },
    "rank": {
@@ -14976,11 +15074,9 @@
    "key": "papertiger",
    "title": "Paper Tiger",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/paper-tiger/ET00522380",
     "District": "https://www.district.in/movies/paper-tiger-movie-tickets-in-mumbai-MV227340"
    },
    "rank": {
@@ -15013,11 +15109,9 @@
    "key": "fockerinlaw",
    "title": "Focker In-Law",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/fockerinlaw/ET00504811",
     "District": "https://www.district.in/movies/focker-in-law-movie-tickets-in-mumbai-MV209243"
    },
    "rank": {
@@ -15183,13 +15277,16 @@
    "key": "pyre",
    "title": "Pyre",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/pyre-movie-tickets-in-mumbai-MV235005"
+    "District": "https://www.district.in/movies/pyre-movie-tickets-in-mumbai-MV235005",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/pyre/ET00519811"
    },
    "rank": {
-    "District": 22
+    "District": 22,
+    "BookMyShow": 12
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/pyre-chita-1bd4d070-cd22-11f1-b56b-53b0cd17cccd.jpg",
    "cert": "U",
@@ -15216,13 +15313,16 @@
    "key": "ganadhavre",
    "title": "Gana Dhav Re",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/gana-dhav-re-movie-tickets-in-mumbai-MV239240"
+    "District": "https://www.district.in/movies/gana-dhav-re-movie-tickets-in-mumbai-MV239240",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/gana-dhav-re/ET00526274"
    },
    "rank": {
-    "District": 23
+    "District": 23,
+    "BookMyShow": 8
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/ghanaa-ghavv-ree-9732eee0-df3e-11f1-b997-73983f00b6b5.jpg",
    "cert": "UA13+",
@@ -15257,7 +15357,7 @@
     "District": "https://www.district.in/movies/eetha-movie-tickets-in-mumbai-MV224797"
    },
    "rank": {
-    "BookMyShow": 7,
+    "BookMyShow": 1,
     "District": 24
    },
    "cert": "UA16+",
@@ -15318,13 +15418,16 @@
    "key": "omoperationmole",
    "title": "O.M: Operation Mole",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/o-m-operation-mole-movie-tickets-in-mumbai-MV225928"
+    "District": "https://www.district.in/movies/o-m-operation-mole-movie-tickets-in-mumbai-MV225928",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/om-operation-mole/ET00504901"
    },
    "rank": {
-    "District": 26
+    "District": 26,
+    "BookMyShow": 9
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/OM--aa4a17e0-e03f-11f1-9a38-cbf7efe34ad4.jpg",
    "cert": "UA16+",
@@ -15343,7 +15446,8 @@
    "trailer": "6ov8KjUENv0",
    "lang": [
     "Hindi",
-    "Tamil"
+    "Tamil",
+    "Telugu"
    ],
    "seen": "2026-12-02"
   },
@@ -15454,11 +15558,9 @@
    "key": "godzillaminuszero",
    "title": "Godzilla Minus Zero",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/godzilla-minus-zero/ET00524518",
     "District": "https://www.district.in/movies/godzilla-minus-zero-movie-tickets-in-mumbai-MV219297"
    },
    "rank": {
@@ -15494,11 +15596,9 @@
    "key": "victorianpsycho",
    "title": "Victorian Psycho",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/victorian-psycho/ET00526426",
     "District": "https://www.district.in/movies/victorian-psycho-movie-tickets-in-mumbai-MV227321"
    },
    "rank": {
@@ -15564,13 +15664,16 @@
    "key": "kaalikheti",
    "title": "Kaali Kheti",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/kaali-kheti-movie-tickets-in-mumbai-MV235145"
+    "District": "https://www.district.in/movies/kaali-kheti-movie-tickets-in-mumbai-MV235145",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/kaali-kheti/ET00519979"
    },
    "rank": {
-    "District": 33
+    "District": 33,
+    "BookMyShow": 11
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/kaali-khetli-a8921550-e379-11f1-8f95-31b4957cc327.png",
    "cert": "A",
@@ -15663,11 +15766,9 @@
    "key": "kingofsalangpur",
    "title": "King of Salangpur",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/king-of-salangpur/ET00519222",
     "District": "https://www.district.in/movies/king-of-salangpur-movie-tickets-in-mumbai-MV232791"
    },
    "rank": {
@@ -15707,7 +15808,7 @@
     "District": "https://www.district.in/movies/gondhal-2025-movie-tickets-in-mumbai-MV208861"
    },
    "rank": {
-    "BookMyShow": 12,
+    "BookMyShow": 10,
     "District": 37
    },
    "cert": "UA16+",
@@ -15740,13 +15841,16 @@
    "key": "pratap",
    "title": "Pratap",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/pratap-movie-tickets-in-mumbai-MV233676"
+    "District": "https://www.district.in/movies/pratap-movie-tickets-in-mumbai-MV233676",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/pratap/ET00524867"
    },
    "rank": {
-    "District": 38
+    "District": 38,
+    "BookMyShow": 14
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/partap-poster-bfb50820-d12a-11f1-bfc7-8d8f22105046.jpg",
    "cert": "UA16+",
@@ -15947,7 +16051,7 @@
     "District": "https://www.district.in/movies/aadi-anant-movie-tickets-in-mumbai-MV235370"
    },
    "rank": {
-    "BookMyShow": 14,
+    "BookMyShow": 6,
     "District": 44
    },
    "cert": "UA13+",
@@ -16011,11 +16115,9 @@
    "key": "wildwood",
    "title": "Wildwood",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/wildwood/ET00516584",
     "District": "https://www.district.in/movies/wildwood-movie-tickets-in-mumbai-MV225188"
    },
    "rank": {
@@ -16042,6 +16144,26 @@
    "release": "2026-11-13",
    "about": "When her baby brother is abducted by a murder of crows, teenager Prue McKeel ventures into a secret, forbidden forest. Alongside a classmate, she gets drawn into a war threatening a hidden, magical world.",
    "trailer": "wwvxi4T5y_A"
+  },
+  {
+   "id": "mumbai-rajinithejailer2",
+   "city": "Mumbai",
+   "key": "rajinithejailer2",
+   "title": "Rajini: The Jailer 2",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/rajini-the-jailer-2/ET00429213"
+   },
+   "rank": {
+    "BookMyShow": 15
+   },
+   "cert": "UA16+",
+   "lang": [
+    "Hindi"
+   ],
+   "seen": "2026-12-02"
   },
   {
    "id": "nagpur-omoperationmole",
@@ -16460,7 +16582,7 @@
     "District": "https://www.district.in/movies/ramayana-movie-tickets-in-pune-MV176276"
    },
    "rank": {
-    "BookMyShow": 1,
+    "BookMyShow": 12,
     "District": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/ramyana%20(1)%20(1)-795b1200-d45b-11f1-bcfc-6d9ff8f3eae0.jpg",
@@ -16504,7 +16626,7 @@
     "District": "https://www.district.in/movies/gunmaaster-g9-movie-tickets-in-pune-MV201788"
    },
    "rank": {
-    "BookMyShow": 5,
+    "BookMyShow": 15,
     "District": 1
    },
    "cert": "A",
@@ -16533,11 +16655,9 @@
    "key": "yehpremmolliya",
    "title": "Yeh Prem Mol Liya",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/pune/yeh-prem-mol-liya/ET00496261",
     "District": "https://www.district.in/movies/yeh-prem-mol-liya-movie-tickets-in-pune-MV223177"
    },
    "rank": {
@@ -16623,7 +16743,7 @@
     "District": "https://www.district.in/movies/hexed-movie-tickets-in-pune-MV213955"
    },
    "rank": {
-    "BookMyShow": 8,
+    "BookMyShow": 2,
     "District": 4
    },
    "cert": "UA13+",
@@ -16655,11 +16775,9 @@
    "key": "hailmary",
    "title": "Hail Mary",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/pune/hail-mary/ET00526356",
     "District": "https://www.district.in/movies/hail-mary-movie-tickets-in-pune-MV238848"
    },
    "rank": {
@@ -16699,7 +16817,7 @@
     "District": "https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-in-pune-MV201390"
    },
    "rank": {
-    "BookMyShow": 4,
+    "BookMyShow": 13,
     "District": 6
    },
    "cert": "UA16+",
@@ -16761,13 +16879,16 @@
    "key": "thehungergamessunriseonthereaping",
    "title": "The Hunger Games: Sunrise on the Reaping",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/the-hunger-games-sunrise-on-the-reaping-movie-tickets-in-pune-MV174475"
+    "District": "https://www.district.in/movies/the-hunger-games-sunrise-on-the-reaping-movie-tickets-in-pune-MV174475",
+    "BookMyShow": "https://in.bookmyshow.com/movies/pune/the-hunger-games-sunrise-on-the-reaping/ET00496180"
    },
    "rank": {
-    "District": 8
+    "District": 8,
+    "BookMyShow": 5
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/the-games--179b3ad0-b57b-11f1-8646-5371ba863b0f.jpg",
    "cert": "UA16+",
@@ -16796,11 +16917,9 @@
    "key": "aadianant",
    "title": "Aadi Anant",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/pune/aadi-anant/ET00521921",
     "District": "https://www.district.in/movies/aadi-anant-movie-tickets-in-pune-MV235370"
    },
    "rank": {
@@ -16840,7 +16959,7 @@
     "District": "https://www.district.in/movies/you-can-see-everything-movie-tickets-in-pune-MV239208"
    },
    "rank": {
-    "BookMyShow": 9,
+    "BookMyShow": 3,
     "District": 10
    },
    "cert": "A",
@@ -16868,13 +16987,16 @@
    "key": "iplayrocky",
    "title": "I Play Rocky",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/i-play-rocky-movie-tickets-in-pune-MV227343"
+    "District": "https://www.district.in/movies/i-play-rocky-movie-tickets-in-pune-MV227343",
+    "BookMyShow": "https://in.bookmyshow.com/movies/pune/i-play-rocky/ET00508520"
    },
    "rank": {
-    "District": 11
+    "District": 11,
+    "BookMyShow": 9
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/I-Play-Rocky-poster-59102a80-8104-11f1-9084-a5b498007722.jpg",
    "cert": "A",
@@ -16938,13 +17060,16 @@
    "key": "papertiger",
    "title": "Paper Tiger",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/paper-tiger-movie-tickets-in-pune-MV227340"
+    "District": "https://www.district.in/movies/paper-tiger-movie-tickets-in-pune-MV227340",
+    "BookMyShow": "https://in.bookmyshow.com/movies/pune/paper-tiger/ET00522380"
    },
    "rank": {
-    "District": 13
+    "District": 13,
+    "BookMyShow": 6
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/paper-tiger-5cbd0f50-c6f4-11f1-9f5a-31dc68fc4ade.jpg",
    "cert": "A",
@@ -16980,7 +17105,7 @@
     "District": "https://www.district.in/movies/gondhal-2025-movie-tickets-in-pune-MV208861"
    },
    "rank": {
-    "BookMyShow": 13,
+    "BookMyShow": 14,
     "District": 14
    },
    "cert": "UA16+",
@@ -17013,13 +17138,16 @@
    "key": "wildwood",
    "title": "Wildwood",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/wildwood-movie-tickets-in-pune-MV225188"
+    "District": "https://www.district.in/movies/wildwood-movie-tickets-in-pune-MV225188",
+    "BookMyShow": "https://in.bookmyshow.com/movies/pune/wildwood/ET00516584"
    },
    "rank": {
-    "District": 15
+    "District": 15,
+    "BookMyShow": 8
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/wildwood-poster-3bd812f0-ad3e-11f1-bfe6-f343db73dee9.jpg",
    "cert": "UA13+",
@@ -17080,11 +17208,9 @@
    "key": "omoperationmole",
    "title": "O.M: Operation Mole",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/pune/om-operation-mole/ET00504901",
     "District": "https://www.district.in/movies/o-m-operation-mole-movie-tickets-in-pune-MV225928"
    },
    "rank": {
@@ -17186,13 +17312,16 @@
    "key": "thecatinthehat",
    "title": "The Cat in the Hat",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/the-cat-in-the-hat-movie-tickets-in-pune-MV201083"
+    "District": "https://www.district.in/movies/the-cat-in-the-hat-movie-tickets-in-pune-MV201083",
+    "BookMyShow": "https://in.bookmyshow.com/movies/pune/the-cat-in-the-hat/ET00451881"
    },
    "rank": {
-    "District": 20
+    "District": 20,
+    "BookMyShow": 10
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/the-can't--in-the-hat-c50bfbb0-d1c7-11f1-81df-7353b6807132.jpg",
    "cert": "U",
@@ -17209,7 +17338,8 @@
    "about": "Meet the Cat in the Hat you don't know! Voiced by Bill Hader, this animated adventure sees Dr. Seuss’s beloved mischief-maker take on his biggest mission yet for the I.I.I.I. (Institute for the Institution of Imagination and Inspiration, LLC) to help Gabby and Sebastian, two siblings adjusting to life in a new town.",
    "trailer": "qADAfqaQxOA",
    "lang": [
-    "English"
+    "English",
+    "Hindi"
    ],
    "seen": "2026-12-02"
   },
@@ -17260,7 +17390,7 @@
     "District": "https://www.district.in/movies/dune-part-three-movie-tickets-in-pune-MV207332"
    },
    "rank": {
-    "BookMyShow": 6,
+    "BookMyShow": 1,
     "District": 22
    },
    "cert": "UA16+",
@@ -17293,13 +17423,16 @@
    "key": "victorianpsycho",
    "title": "Victorian Psycho",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/victorian-psycho-movie-tickets-in-pune-MV227321"
+    "District": "https://www.district.in/movies/victorian-psycho-movie-tickets-in-pune-MV227321",
+    "BookMyShow": "https://in.bookmyshow.com/movies/pune/victorian-psycho/ET00526426"
    },
    "rank": {
-    "District": 23
+    "District": 23,
+    "BookMyShow": 7
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/vicorian-phuycho%20(1)-b1aa7f80-b7e9-11f1-ae38-45e624928efa.jpg",
    "cert": "A",
@@ -17367,7 +17500,7 @@
     "District": "https://www.district.in/movies/focker-in-law-movie-tickets-in-pune-MV209243"
    },
    "rank": {
-    "BookMyShow": 10,
+    "BookMyShow": 4,
     "District": 25
    },
    "cert": "A",
@@ -17503,7 +17636,7 @@
     "District": "https://www.district.in/movies/eetha-movie-tickets-in-pune-MV224797"
    },
    "rank": {
-    "BookMyShow": 2,
+    "BookMyShow": 11,
     "District": 29
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/eetha-8a5e70b0-e7e8-11f1-b756-af9d8eac9fe6.jpg",
@@ -17588,48 +17721,6 @@
    "trailer": "c9BTK0tKeLM",
    "lang": [
     "Hindi"
-   ],
-   "seen": "2026-12-02"
-  },
-  {
-   "id": "pune-aotaakasamlookatara",
-   "city": "Pune",
-   "key": "aotaakasamlookatara",
-   "title": "AOT - Aakasamlo Oka Tara",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/pune/aot-aakasamlo-oka-tara/ET00482388"
-   },
-   "rank": {
-    "BookMyShow": 12
-   },
-   "cert": "UA13+",
-   "lang": [
-    "Telugu",
-    "Tamil",
-    "Malayalam"
-   ],
-   "seen": "2026-12-02"
-  },
-  {
-   "id": "pune-ganadhavre",
-   "city": "Pune",
-   "key": "ganadhavre",
-   "title": "Gana Dhav Re",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/pune/gana-dhav-re/ET00526274"
-   },
-   "rank": {
-    "BookMyShow": 15
-   },
-   "cert": "UA13+",
-   "lang": [
-    "Marathi"
    ],
    "seen": "2026-12-02"
   },
