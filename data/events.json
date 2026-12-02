@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T05:18:49Z",
+  "updated_at": "2026-12-02T08:01:07Z",
   "cities": [
     "Abu Dhabi",
     "Agra",
@@ -274,7 +274,7 @@
       "Other Indian languages"
     ]
   ],
-  "count": 2329,
+  "count": 2331,
   "events": [
     {
       "id": "680a650032dc",
@@ -836,31 +836,6 @@
       }
     },
     {
-      "id": "8f6804150979",
-      "title": "Soul Shot Firing Range",
-      "category": "sports",
-      "genres": [],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "Soul Shot Firing Range, Punjabi Bagh: Delhi",
-      "date": "2026-12-02",
-      "time": "10:30",
-      "price_from": 590,
-      "url": "https://in.bookmyshow.com/sports/soul-shot-firing-range/ET00314043",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-soul-shot-firing-range-0-2026-11-13-t-12-29-10.jpg",
-      "source": "BookMyShow Sports",
-      "about": "Soul Shot Firing Range is one of the finest shooting ranges in Delhi NCR. We are open from 9 am-9 pm on all 7 days. The range covers the Olympic criteria of 10m. Without any age barriers, you can explore the world of shooting. We provide professional training in both Rifle and Pistol shooting. We aim to make each player capable enough of reaching the national level. We provide an all-inclusive pack of extraordinary…",
-      "end": "2026-12-02T12:30",
-      "on_sale": "2023-07-30T00:00",
-      "sources": [
-        "BookMyShow Sports"
-      ],
-      "links": {
-        "BookMyShow Sports": "https://in.bookmyshow.com/sports/soul-shot-firing-range/ET00314043"
-      },
-      "first_seen": "2026-12-01"
-    },
-    {
       "id": "3a39a64e81ea",
       "title": "YELLOWSTONE INTERNATIONAL FILM FESTIVAL",
       "category": "music",
@@ -884,31 +859,6 @@
       "links": {
         "District": "https://www.district.in/events/yellowstone-international-film-festival-jan1-1970-buy-tickets"
       }
-    },
-    {
-      "id": "1e8500a68d11",
-      "title": "GET SET SHOOT",
-      "category": "sports",
-      "genres": [],
-      "lang": [],
-      "city": "Pune",
-      "venue": "Gun For Glory Shooting Academy: Aundh, Pune",
-      "date": "2026-12-02",
-      "time": "11:00",
-      "price_from": 750,
-      "url": "https://in.bookmyshow.com/sports/get-set-shoot/ET00464510",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-get-set-shoot-0-2025-9-26-t-5-38-11.jpg",
-      "source": "BookMyShow Sports",
-      "about": "Gun For Glory Shooting Academy Organising Fun Shooting Event Experience the thrill of precision and focus in our Fun Shooting Event! Each participant will get 30 rifle shots under expert guidance — perfect for beginners and enthusiasts looking for an exciting, hands-on introduction to shooting sports. Aim, shoot, and enjoy the challenge! Why Choose Gun For Glory Shooting Academy? Founded by Olympic medalist Gagan…",
-      "end": "2026-12-02T11:30",
-      "on_sale": "2025-09-26T09:56",
-      "sources": [
-        "BookMyShow Sports"
-      ],
-      "links": {
-        "BookMyShow Sports": "https://in.bookmyshow.com/sports/get-set-shoot/ET00464510"
-      },
-      "first_seen": "2026-12-01"
     },
     {
       "id": "de6846ed292c",
@@ -1017,31 +967,6 @@
       }
     },
     {
-      "id": "f981d5cddbd9",
-      "title": "ISKATE by Roseate",
-      "category": "sports",
-      "genres": [],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "ISKATE by Roseate: Gurgaon",
-      "date": "2026-12-02",
-      "time": "12:00",
-      "price_from": 1000,
-      "url": "https://in.bookmyshow.com/sports/ice-skating/ET00318499",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-ice-skating-0-2022-10-8-t-6-36-37.jpg",
-      "source": "BookMyShow Sports",
-      "about": "India’s largest indoor ice skating rink, ISKATE by Roseate is located on the 6th floor of Ambience Mall, Gurugram. Spread over a sprawling 15,000 sq. ft. it gives one the opportunity to experience skating on real ice. With a capacity of up to 150 skaters at any given point of time, the amenities at ISKATE by Roseate include Roasted By Roseate, a luxe co-working space, ISKATE school, and a snow room.",
-      "end": "2026-12-02T12:45",
-      "on_sale": "2024-10-02T00:00",
-      "sources": [
-        "BookMyShow Sports"
-      ],
-      "links": {
-        "BookMyShow Sports": "https://in.bookmyshow.com/sports/ice-skating/ET00318499"
-      },
-      "first_seen": "2026-12-02"
-    },
-    {
       "id": "3e3b7d65ae87",
       "title": "Experience Bowling at Club Fenicia",
       "category": "music",
@@ -1148,6 +1073,56 @@
       }
     },
     {
+      "id": "f981d5cddbd9",
+      "title": "ISKATE by Roseate",
+      "category": "sports",
+      "genres": [],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "ISKATE by Roseate: Gurgaon",
+      "date": "2026-12-02",
+      "time": "14:00",
+      "price_from": 1000,
+      "url": "https://in.bookmyshow.com/sports/ice-skating/ET00318499",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-ice-skating-0-2022-10-8-t-6-36-37.jpg",
+      "source": "BookMyShow Sports",
+      "about": "India’s largest indoor ice skating rink, ISKATE by Roseate is located on the 6th floor of Ambience Mall, Gurugram. Spread over a sprawling 15,000 sq. ft. it gives one the opportunity to experience skating on real ice. With a capacity of up to 150 skaters at any given point of time, the amenities at ISKATE by Roseate include Roasted By Roseate, a luxe co-working space, ISKATE school, and a snow room.",
+      "end": "2026-12-02T14:45",
+      "on_sale": "2024-10-02T00:00",
+      "sources": [
+        "BookMyShow Sports"
+      ],
+      "links": {
+        "BookMyShow Sports": "https://in.bookmyshow.com/sports/ice-skating/ET00318499"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
+      "id": "1e8500a68d11",
+      "title": "GET SET SHOOT",
+      "category": "sports",
+      "genres": [],
+      "lang": [],
+      "city": "Pune",
+      "venue": "Gun For Glory Shooting Academy: Aundh, Pune",
+      "date": "2026-12-02",
+      "time": "14:00",
+      "price_from": 750,
+      "url": "https://in.bookmyshow.com/sports/get-set-shoot/ET00464510",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-get-set-shoot-0-2025-9-26-t-5-38-11.jpg",
+      "source": "BookMyShow Sports",
+      "about": "Gun For Glory Shooting Academy Organising Fun Shooting Event Experience the thrill of precision and focus in our Fun Shooting Event! Each participant will get 30 rifle shots under expert guidance — perfect for beginners and enthusiasts looking for an exciting, hands-on introduction to shooting sports. Aim, shoot, and enjoy the challenge! Why Choose Gun For Glory Shooting Academy? Founded by Olympic medalist Gagan…",
+      "end": "2026-12-02T14:30",
+      "on_sale": "2025-09-26T09:56",
+      "sources": [
+        "BookMyShow Sports"
+      ],
+      "links": {
+        "BookMyShow Sports": "https://in.bookmyshow.com/sports/get-set-shoot/ET00464510"
+      },
+      "first_seen": "2026-12-01"
+    },
+    {
       "id": "7dc47a9afa34",
       "title": "Horse Riding at Calcutta Polo Club",
       "category": "sports",
@@ -1171,6 +1146,35 @@
         "BookMyShow Sports": "https://in.bookmyshow.com/sports/horse-riding-at-calcutta-polo-club/ET00307005"
       },
       "first_seen": "2026-12-01"
+    },
+    {
+      "id": "7713b6f2c4ec",
+      "title": "Match Me Please!",
+      "category": "comedy",
+      "genres": [
+        "comedy-regional"
+      ],
+      "lang": [
+        "other"
+      ],
+      "city": "Bengaluru",
+      "venue": "Tealogy Cafe (Neo): Bengaluru",
+      "date": "2026-12-02",
+      "time": "15:00",
+      "price_from": 599,
+      "url": "https://in.bookmyshow.com/plays/match-me-please/ET00403378",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-match-me-please-0-2024-7-2-t-14-18-20.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Join us for an evening of laughter, socializing, and potential connections at our unique comedy matchmaking event, Match Me Please! Whether you`re looking for love or just want to have a great time, our host will charm the crowd with hilarious crowd play and interactive games designed to bring out the best in everyone. Event Highlights: Comedy & Crowd Play: Our talented host will entertain and engage the audience…",
+      "end": "2026-12-02T16:00",
+      "on_sale": "2024-07-02T13:07",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/match-me-please/ET00403378"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "8f57e2641456",
@@ -1782,14 +1786,11 @@
       "end": "2026-12-02T21:30",
       "on_sale": "2026-11-18T21:52",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/two-of-a-kind-comedy-show-ft-trisha-ansh/etc256vb23",
-        "District": "https://www.district.in/events/two-of-a-kind-comedy-show-ft-trisha-ansh-dec2-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/two-of-a-kind-comedy-show-ft-trisha-ansh/etc256vb23"
       },
-      "organizer": "Rajeshwari Realty Private Limited (Delhi - 1)",
       "first_seen": "2026-12-02"
     },
     {
@@ -2522,23 +2523,21 @@
       "end": "2026-12-03T00:05",
       "on_sale": "2024-12-31T12:58",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/all-highs-stand-up-comedy-show/ET00427388",
-        "District": "https://www.district.in/events/fry-fenchie-adult-stand-up-comedy-show-mar26-2025-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/all-highs-stand-up-comedy-show/ET00427388"
       },
       "first_seen": "2026-12-02"
     },
     {
-      "id": "6eb3362f74e5",
+      "id": "41fb8c35a5ea",
       "title": "Kisi ko Batana mat ft. Anubhav Singh Bassi",
       "category": "comedy",
       "genres": [],
       "lang": [],
-      "city": "Bengaluru",
-      "venue": "Koramangala Indoor Stadium: Bengaluru",
+      "city": "Delhi",
+      "venue": "KD Jadhav Indoor Hall: Delhi",
       "date": "2026-12-03",
       "time": "",
       "price_from": null,
@@ -2803,6 +2802,31 @@
       "first_seen": "2026-11-24"
     },
     {
+      "id": "542514e8d20f",
+      "title": "Soul Shot Firing Range",
+      "category": "sports",
+      "genres": [],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "Soul Shot Firing Range, Punjabi Bagh: Delhi",
+      "date": "2026-12-03",
+      "time": "10:30",
+      "price_from": 590,
+      "url": "https://in.bookmyshow.com/sports/soul-shot-firing-range/ET00314043",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-soul-shot-firing-range-0-2026-11-13-t-12-29-10.jpg",
+      "source": "BookMyShow Sports",
+      "about": "Soul Shot Firing Range is one of the finest shooting ranges in Delhi NCR. We are open from 9 am-9 pm on all 7 days. The range covers the Olympic criteria of 10m. Without any age barriers, you can explore the world of shooting. We provide professional training in both Rifle and Pistol shooting. We aim to make each player capable enough of reaching the national level. We provide an all-inclusive pack of extraordinary…",
+      "end": "2026-12-03T12:30",
+      "on_sale": "2023-07-30T00:00",
+      "sources": [
+        "BookMyShow Sports"
+      ],
+      "links": {
+        "BookMyShow Sports": "https://in.bookmyshow.com/sports/soul-shot-firing-range/ET00314043"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
       "id": "597322aabd72",
       "title": "Punha Nakki Bhetu",
       "category": "theatre",
@@ -2993,12 +3017,10 @@
       "end": "2026-12-03T19:30",
       "on_sale": "2026-11-20T00:00",
       "sources": [
-        "BookMyShow",
-        "NMACC"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/story-jam-room-indian-horror-stories/ettr6r2yo6",
-        "NMACC": "https://www.nmacc.com/performing-arts/story-jam-room-indian-horror-stories/"
+        "BookMyShow": "https://in.bookmyshow.com/events/story-jam-room-indian-horror-stories/ettr6r2yo6"
       },
       "first_seen": "2026-12-02"
     },
@@ -3178,12 +3200,10 @@
       "end": "2026-12-03T22:00",
       "on_sale": "2026-11-21T17:14",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/jazz-evening-by-rouge/et300ha342",
-        "District": "https://www.district.in/events/jazz-evening-by-rouge-dec3-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/jazz-evening-by-rouge/et300ha342"
       },
       "first_seen": "2026-12-02"
     },
@@ -4330,6 +4350,36 @@
       "first_seen": "2026-11-30"
     },
     {
+      "id": "538be669ca13",
+      "title": "Kamyab Zindagi : Storytelling show by Ranmal Jain",
+      "category": "theatre",
+      "genres": [
+        "storytelling",
+        "theatre-english"
+      ],
+      "lang": [
+        "english"
+      ],
+      "city": "Bhopal",
+      "venue": "Venue To Be Announced: Bhopal",
+      "date": "2026-12-04",
+      "time": "18:00",
+      "price_from": 499,
+      "url": "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-kamyab-zindagi-storytelling-show-by-ranmal-jain-0-2026-10-23-t-18-20-59.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Kamyab Zindagi : Storytelling show by Ranmal Jain in Delhi-NCR on BookMyShow which is a English classic play",
+      "end": "2026-12-04T19:20",
+      "on_sale": "2026-10-19T11:17",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
       "id": "3676fa4fd922",
       "title": "BHAJAN JAMMING 1.0",
       "category": "music",
@@ -4502,14 +4552,11 @@
       "end": "2026-12-04T21:00",
       "on_sale": "2026-11-16T01:16",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/ghazal-tafreeh-festival/et53783opf",
-        "District": "https://www.district.in/events/ghazal-tafreeh-festival-dec4-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/ghazal-tafreeh-festival/et53783opf"
       },
-      "organizer": "SILLY SOULS FOUNDATION",
       "first_seen": "2026-12-02"
     },
     {
@@ -4555,12 +4602,10 @@
       "end": "2026-12-05T01:00",
       "on_sale": "2026-11-10T15:45",
       "sources": [
-        "BookMyShow",
-        "Skillbox"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/sopik-live-in-bengaluru/et4728zwd8",
-        "Skillbox": "https://www.skillboxes.com/events/sopik-live-in-bengaluru-sbucquru"
+        "BookMyShow": "https://in.bookmyshow.com/events/sopik-live-in-bengaluru/et4728zwd8"
       },
       "first_seen": "2026-12-02"
     },
@@ -5027,12 +5072,10 @@
       "end": "2026-12-05T00:00",
       "on_sale": "2026-11-18T01:45",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/sama-e-sufi-ft-shivaya-live/et9lw4db9t",
-        "District": "https://www.district.in/events/sama-e-sufi-ft-shivaya-live-dec4-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/sama-e-sufi-ft-shivaya-live/et9lw4db9t"
       },
       "first_seen": "2026-12-02"
     },
@@ -5737,12 +5780,10 @@
       "end": "2026-12-05T01:00",
       "on_sale": "2026-11-23T19:20",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/the-good-music-club-ft-siddharth/eth490h1kq",
-        "District": "https://www.district.in/events/the-good-music-club-ft-siddharth--dec4-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/the-good-music-club-ft-siddharth/eth490h1kq"
       },
       "first_seen": "2026-12-02"
     },
@@ -7017,29 +7058,31 @@
       }
     },
     {
-      "id": "710c84d0ff8c",
-      "title": "INTERNATIONAL RATED PUZZLE SOLVING CUP 2026",
-      "category": "sports",
+      "id": "cfef412914c9",
+      "title": "Intezaar",
+      "category": "theatre",
       "genres": [
-        "games"
+        "theatre-hindi"
       ],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "The Yatha: Delhi",
+      "lang": [
+        "hindi"
+      ],
+      "city": "Bengaluru",
+      "venue": "Vyoma ArtSpace and Studio Theatre: Bengaluru",
       "date": "2026-12-05",
       "time": "12:00",
-      "price_from": 299,
-      "url": "https://in.bookmyshow.com/sports/international-rated-puzzle-solving-cup-2026/et2f549m58",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-international-rated-puzzle-solving-cup-2026-0-2026-11-25-t-12-6-5.jpg",
-      "source": "BookMyShow Sports",
-      "about": "Book tickets online for INTERNATIONAL RATED PUZZLE SOLVING CUP 2026, a chess sport event happening in Delhi-NCR, on BookMyShow.",
-      "end": "2026-12-05T17:00",
-      "on_sale": "2026-11-24T23:21",
+      "price_from": 399,
+      "url": "https://in.bookmyshow.com/plays/intezaar/ety2277yyw",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-intezaar-0-2026-11-19-t-8-14-57.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Intezaar in Mumbai on BookMyShow which is a Hindi contemporary play",
+      "end": "2026-12-05T13:00",
+      "on_sale": "2026-11-18T22:21",
       "sources": [
-        "BookMyShow Sports"
+        "BookMyShow Plays"
       ],
       "links": {
-        "BookMyShow Sports": "https://in.bookmyshow.com/sports/international-rated-puzzle-solving-cup-2026/et2f549m58"
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/intezaar/ety2277yyw"
       },
       "first_seen": "2026-12-02"
     },
@@ -8376,12 +8419,10 @@
       "end": "2026-12-05T21:00",
       "on_sale": "2026-10-22T14:16",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/bhajan-jamming-shiva-concert/ET00523613",
-        "District": "https://www.district.in/events/bhajan-jamming-shiva-concert--dec5-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/bhajan-jamming-shiva-concert/ET00523613"
       },
       "first_seen": "2026-12-02"
     },
@@ -9133,6 +9174,36 @@
       "first_seen": "2026-12-01"
     },
     {
+      "id": "267ba510c9eb",
+      "title": "Kamyab Zindagi : Storytelling show by Ranmal Jain",
+      "category": "theatre",
+      "genres": [
+        "storytelling",
+        "theatre-english"
+      ],
+      "lang": [
+        "english"
+      ],
+      "city": "Indore",
+      "venue": "Venue To Be Announced: Indore",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "price_from": 499,
+      "url": "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-kamyab-zindagi-storytelling-show-by-ranmal-jain-0-2026-10-23-t-18-20-59.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Kamyab Zindagi : Storytelling show by Ranmal Jain in Delhi-NCR on BookMyShow which is a English classic play",
+      "end": "2026-12-05T19:20",
+      "on_sale": "2026-10-19T11:17",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
       "id": "689e294d07d6",
       "title": "Mirchi Neon Run 2026",
       "category": "sports",
@@ -9690,12 +9761,10 @@
       "end": "2026-12-05T20:30",
       "on_sale": "2026-06-24T11:44",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/sangam-a-bhajan-jamming-evening-by-safarnama/ET00504574",
-        "District": "https://www.district.in/events/sangam-a-bhajan-jamming-evening-by-safarnama-jul5-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/sangam-a-bhajan-jamming-evening-by-safarnama/ET00504574"
       },
       "first_seen": "2026-12-02"
     },
@@ -9825,6 +9894,35 @@
         "BookMyShow Plays": "https://in.bookmyshow.com/plays/ghost-encounters-connect-live-paranormal-event/ET00525719"
       },
       "first_seen": "2026-11-30"
+    },
+    {
+      "id": "b8257b3a90a1",
+      "title": "Door No.8",
+      "category": "comedy",
+      "genres": [
+        "comedy-regional"
+      ],
+      "lang": [
+        "other"
+      ],
+      "city": "Bengaluru",
+      "venue": "Suchitra Film Society",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "price_from": 150,
+      "url": "https://in.bookmyshow.com/plays/door-8/et0q8z042t",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-door-8-0-2026-11-19-t-17-10-36.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Door No.8 in Mumbai on BookMyShow which is a Kannada comedy play",
+      "end": "2026-12-05T20:15",
+      "on_sale": "2026-11-19T16:27",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/door-8/et0q8z042t"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "dcdb9c076f81",
@@ -10024,14 +10122,11 @@
       "end": "2026-12-05T20:15",
       "on_sale": "2025-11-24T15:18",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/rupali-tyagi-live/ET00472316",
-        "District": "https://www.district.in/events/rupali-tyagi-live-dec5-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/rupali-tyagi-live/ET00472316"
       },
-      "organizer": "Rupali Tyagi",
       "first_seen": "2026-12-02"
     },
     {
@@ -10057,14 +10152,11 @@
       "end": "2026-12-05T20:10",
       "on_sale": "2026-03-09T19:25",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788",
-        "District": "https://www.district.in/events/the-narcissist-standup-comedy-show-dec5-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788"
       },
-      "organizer": "Gigs Live Entertainment Private Limited",
       "first_seen": "2026-12-02"
     },
     {
@@ -10256,14 +10348,11 @@
       "end": "2026-12-05T20:00",
       "on_sale": "2026-11-24T20:35",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/pip-a-corporate-comedy-show/et702062a7",
-        "District": "https://www.district.in/events/pip-a-corporate-comedy-show-dec5-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/pip-a-corporate-comedy-show/et702062a7"
       },
-      "organizer": "Vidushi Swaroop",
       "first_seen": "2026-12-02"
     },
     {
@@ -11238,14 +11327,11 @@
       "source": "BookMyShow",
       "about": "",
       "sources": [
-        "BookMyShow",
-        "Skillbox"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/dj-sunny-leone-live-the-glam-night/et45wtm5l0",
-        "Skillbox": "https://www.skillboxes.com/events/dj-sunny-leone-live-the-glam-night-jaipur-sbbruhdr"
+        "BookMyShow": "https://in.bookmyshow.com/events/dj-sunny-leone-live-the-glam-night/et45wtm5l0"
       },
-      "end": "2026-12-05T23:59",
       "first_seen": "2026-12-02"
     },
     {
@@ -11276,6 +11362,36 @@
         "BookMyShow Plays": "https://in.bookmyshow.com/plays/all-the-best/ET00384424"
       },
       "first_seen": "2026-12-01"
+    },
+    {
+      "id": "ecb088ccea2a",
+      "title": "Kamyab Zindagi : Storytelling show by Ranmal Jain",
+      "category": "theatre",
+      "genres": [
+        "storytelling",
+        "theatre-english"
+      ],
+      "lang": [
+        "english"
+      ],
+      "city": "Ahmedabad",
+      "venue": "Venue To Be Announced: Ahmedabad",
+      "date": "2026-12-05",
+      "time": "20:00",
+      "price_from": 499,
+      "url": "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-kamyab-zindagi-storytelling-show-by-ranmal-jain-0-2026-10-23-t-18-20-59.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Kamyab Zindagi : Storytelling show by Ranmal Jain in Delhi-NCR on BookMyShow which is a English classic play",
+      "end": "2026-12-05T21:20",
+      "on_sale": "2026-10-19T11:17",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "921e967dd16c",
@@ -11587,12 +11703,10 @@
       "end": "2026-12-05T23:00",
       "on_sale": "2026-11-26T15:18",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/shailly-kapoor-live/et266i6845",
-        "District": "https://www.district.in/events/shailly-kapoor-live-dec5-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/shailly-kapoor-live/et266i6845"
       },
       "first_seen": "2026-12-02"
     },
@@ -12400,12 +12514,10 @@
       "end": "2026-12-05T22:30",
       "on_sale": "2026-11-23T23:08",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/unscripted-and-unfiltered-improv-comedy-show/etn86w0m3r",
-        "District": "https://www.district.in/events/unscripted-and-unfiltered-improv-comedy-show-dec5-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/unscripted-and-unfiltered-improv-comedy-show/etn86w0m3r"
       },
       "first_seen": "2026-12-02"
     },
@@ -14515,6 +14627,35 @@
       "first_seen": "2026-11-27"
     },
     {
+      "id": "4ba39da6c262",
+      "title": "Albattya Galbattya - Marathi Play",
+      "category": "comedy",
+      "genres": [
+        "comedy-regional"
+      ],
+      "lang": [
+        "marathi"
+      ],
+      "city": "Pune",
+      "venue": "Bal Gandharva Rang Mandir: Pune",
+      "date": "2026-12-06",
+      "time": "13:00",
+      "price_from": 400,
+      "url": "https://in.bookmyshow.com/plays/albattya-galbattya/ET00462051",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-albattya-galbattya-marathi-play-2-2026-7-2-t-8-42-36.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Albattya Galbattya - Marathi Play in Mumbai on BookMyShow which is a Marathi comedy play",
+      "end": "2026-12-06T15:00",
+      "on_sale": "2025-09-10T00:00",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/albattya-galbattya/ET00462051"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
       "id": "336db62f900d",
       "title": "Lunch Sessions with Parikshit",
       "category": "music",
@@ -16240,6 +16381,35 @@
       "first_seen": "2026-12-01"
     },
     {
+      "id": "a2ccdfb086df",
+      "title": "Intezaar",
+      "category": "theatre",
+      "genres": [
+        "theatre-hindi"
+      ],
+      "lang": [
+        "hindi"
+      ],
+      "city": "Mumbai",
+      "venue": "Veda Black Box By Veda Factory: Mumbai",
+      "date": "2026-12-06",
+      "time": "17:30",
+      "price_from": 399,
+      "url": "https://in.bookmyshow.com/plays/intezaar/ety2277yyw",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-intezaar-0-2026-11-19-t-8-14-57.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Intezaar in Mumbai on BookMyShow which is a Hindi contemporary play",
+      "end": "2026-12-06T18:30",
+      "on_sale": "2026-11-18T22:21",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/intezaar/ety2277yyw"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
       "id": "87296b3ab6b4",
       "title": "Anirudh x Anjali Collective Live in Bangalore",
       "category": "music",
@@ -16394,31 +16564,6 @@
         "BookMyShow Sports": "https://in.bookmyshow.com/sports/chess-club/ET00521674"
       },
       "first_seen": "2026-11-29"
-    },
-    {
-      "id": "69c2e8f2ffa9",
-      "title": "UNO With Strangers",
-      "category": "sports",
-      "genres": [],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "Savour Sol: Delhi",
-      "date": "2026-12-06",
-      "time": "18:00",
-      "price_from": 499,
-      "url": "https://in.bookmyshow.com/sports/uno-with-strangers/ET00521672",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-uno-with-strangers-0-2026-10-9-t-16-58-1.jpg",
-      "source": "BookMyShow Sports",
-      "about": "Book tickets online for UNO With Strangers, a card-games sport event happening in Delhi-NCR, on BookMyShow.",
-      "end": "2026-12-06T19:15",
-      "on_sale": "2026-10-09T16:42",
-      "sources": [
-        "BookMyShow Sports"
-      ],
-      "links": {
-        "BookMyShow Sports": "https://in.bookmyshow.com/sports/uno-with-strangers/ET00521672"
-      },
-      "first_seen": "2026-12-01"
     },
     {
       "id": "46a3d6902eb3",
@@ -16624,14 +16769,11 @@
       "end": "2026-12-06T21:00",
       "on_sale": "2026-11-18T16:43",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/bhajan-jamming-the-grand-edition/et2a9jna80",
-        "District": "https://www.district.in/events/bhajan-jamming-the-grand-edition-dec6-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/bhajan-jamming-the-grand-edition/et2a9jna80"
       },
-      "organizer": "BHUPEN BHAGWANDAS LALWANI",
       "first_seen": "2026-12-01"
     },
     {
@@ -17623,6 +17765,36 @@
       }
     },
     {
+      "id": "a2ebe3acfab2",
+      "title": "Marham Poetry And Music",
+      "category": "theatre",
+      "genres": [
+        "storytelling",
+        "theatre-hindi"
+      ],
+      "lang": [
+        "hindi"
+      ],
+      "city": "Hyderabad",
+      "venue": "Cess Auditorium: Hyderabad",
+      "date": "2026-12-06",
+      "time": "19:00",
+      "price_from": 1199,
+      "url": "https://in.bookmyshow.com/plays/marham-poetry-and-music/ET00526193",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-marham-poetry-and-music-0-2026-11-12-t-11-25-15.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Marham Poetry And Music in Hyderabad on BookMyShow which is a Hindi musical play",
+      "end": "2026-12-06T21:00",
+      "on_sale": "2026-11-12T10:51",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/marham-poetry-and-music/ET00526193"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
       "id": "14603512a9b9",
       "title": "Akshay Srivastava Live Standup Comedy",
       "category": "comedy",
@@ -17819,14 +17991,11 @@
       "end": "2026-12-06T21:00",
       "on_sale": "2026-11-15T23:52",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/india-music-collective-tafreeh-festival/etxr4yx8o2",
-        "District": "https://www.district.in/events/india-music-collective-tafreeh-festival-dec6-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/india-music-collective-tafreeh-festival/etxr4yx8o2"
       },
-      "organizer": "SILLY SOULS FOUNDATION",
       "first_seen": "2026-12-02"
     },
     {
@@ -17872,14 +18041,11 @@
       "end": "2026-12-06T20:30",
       "on_sale": "2026-11-24T18:51",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/sukoon-a-musical-baithak-with-meera/etz97n72v5",
-        "District": "https://www.district.in/events/sukoon-a-musical-baithak-with-meera-dec6-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/sukoon-a-musical-baithak-with-meera/etz97n72v5"
       },
-      "organizer": "Rajeshwari Realty Private Limited (Delhi - 1)",
       "first_seen": "2026-12-02"
     },
     {
@@ -18037,36 +18203,6 @@
         "BookMyShow Sports": "https://in.bookmyshow.com/sports/airborne-gymnastic-workshop/ET00424601"
       },
       "first_seen": "2026-11-30"
-    },
-    {
-      "id": "31748adb230e",
-      "title": "Radheya",
-      "category": "theatre",
-      "genres": [
-        "drama",
-        "theatre-regional"
-      ],
-      "lang": [
-        "other"
-      ],
-      "city": "Bengaluru",
-      "venue": "Shankaraa Foundation: Bengaluru",
-      "date": "2026-12-06",
-      "time": "19:15",
-      "price_from": 250,
-      "url": "https://in.bookmyshow.com/plays/radheya/ET00521736",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-radheya-0-2026-10-21-t-10-25-21.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Radheya in Bengaluru on BookMyShow which is a Kannada drama play",
-      "end": "2026-12-06T21:00",
-      "on_sale": "2026-10-09T19:25",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/radheya/ET00521736"
-      },
-      "first_seen": "2026-12-01"
     },
     {
       "id": "c8161a78dd32",
@@ -18255,36 +18391,6 @@
       "links": {
         "Skillbox": "https://www.skillboxes.com/events/rock-and-brews-sbthdnri"
       }
-    },
-    {
-      "id": "6b8f53ed8986",
-      "title": "Main Ab Bhi Wahin Hun",
-      "category": "theatre",
-      "genres": [
-        "comedy-play",
-        "theatre-hindi"
-      ],
-      "lang": [
-        "hindi"
-      ],
-      "city": "Hyderabad",
-      "venue": "The Comedy Theatre: Hyderabad.",
-      "date": "2026-12-06",
-      "time": "20:00",
-      "price_from": 299,
-      "url": "https://in.bookmyshow.com/plays/mai-ab-bhi-wahin-hun/ET00519227",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-mai-ab-bhi-wahin-hun-0-2026-10-17-t-19-36-29.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Main Ab Bhi Wahin Hun in Hyderabad on BookMyShow which is a Hindi classic play",
-      "end": "2026-12-06T21:30",
-      "on_sale": "2026-09-25T16:53",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/mai-ab-bhi-wahin-hun/ET00519227"
-      },
-      "first_seen": "2026-11-29"
     },
     {
       "id": "627c02194a00",
@@ -19069,35 +19175,6 @@
       "links": {
         "Skillbox": "https://www.skillboxes.com/events/henge-sbnjpddm"
       }
-    },
-    {
-      "id": "179834df60d5",
-      "title": "Albattya Galbattya - Marathi Play",
-      "category": "comedy",
-      "genres": [
-        "comedy-regional"
-      ],
-      "lang": [
-        "marathi"
-      ],
-      "city": "Pune",
-      "venue": "Vithal Tupe Sabhagruh: Pune",
-      "date": "2026-12-06",
-      "time": "21:30",
-      "price_from": 400,
-      "url": "https://in.bookmyshow.com/plays/albattya-galbattya/ET00462051",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-albattya-galbattya-marathi-play-2-2026-7-2-t-8-42-36.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Albattya Galbattya - Marathi Play in Mumbai on BookMyShow which is a Marathi comedy play",
-      "end": "2026-12-06T23:30",
-      "on_sale": "2025-09-10T00:00",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/albattya-galbattya/ET00462051"
-      },
-      "first_seen": "2026-12-02"
     },
     {
       "id": "2337401e7705",
@@ -20079,37 +20156,6 @@
       "first_seen": "2026-11-30"
     },
     {
-      "id": "6e0cbbe783c5",
-      "title": "Shuffled",
-      "category": "theatre",
-      "genres": [
-        "theatre-english",
-        "theatre-hindi"
-      ],
-      "lang": [
-        "english",
-        "hindi"
-      ],
-      "city": "Bengaluru",
-      "venue": "Attakkalari Ctr For Movement Arts: Bengaluru",
-      "date": "2026-12-08",
-      "time": "18:00",
-      "price_from": 350,
-      "url": "https://in.bookmyshow.com/plays/shuffled/et41az4d25",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-shuffled-0-2026-11-26-t-19-14-11.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Shuffled in Bengaluru on BookMyShow which is a English Hindi contemporary play",
-      "end": "2026-12-08T19:30",
-      "on_sale": "2026-11-23T12:53",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/shuffled/et41az4d25"
-      },
-      "first_seen": "2026-12-02"
-    },
-    {
       "id": "49ca8fafa5a6",
       "title": "Gokulam FC VS Real Kashmir FC – 8th Dec 2026",
       "category": "sports",
@@ -20157,37 +20203,6 @@
       ],
       "links": {
         "BookMyShow": "https://in.bookmyshow.com/events/artie-s-festival-india-mostly-beethoven-day-2/etv2541oz1"
-      },
-      "first_seen": "2026-12-02"
-    },
-    {
-      "id": "3ef9689e0386",
-      "title": "Tuesdays with the Bard features Mayukh Baid",
-      "category": "theatre",
-      "genres": [
-        "theatre-english",
-        "theatre-hindi"
-      ],
-      "lang": [
-        "english",
-        "hindi"
-      ],
-      "city": "Bengaluru",
-      "venue": "Urban Solace Cafe: Bengaluru",
-      "date": "2026-12-08",
-      "time": "19:30",
-      "price_from": 300,
-      "url": "https://in.bookmyshow.com/plays/tuesdays-with-the-bard-features-mayukh-baid/etw7awkfjx",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-tuesdays-with-the-bard-features-mayukh-baid-0-2026-11-21-t-13-36-7.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Tuesdays with the Bard features Mayukh Baid in Bengaluru on BookMyShow which is a English Hindi contemporary play",
-      "end": "2026-12-08T21:00",
-      "on_sale": "2026-11-21T11:49",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/tuesdays-with-the-bard-features-mayukh-baid/etw7awkfjx"
       },
       "first_seen": "2026-12-02"
     },
@@ -21284,36 +21299,6 @@
       }
     },
     {
-      "id": "78de29d98618",
-      "title": "Aamne Saamne - Marathi Play",
-      "category": "theatre",
-      "genres": [
-        "drama",
-        "theatre-marathi"
-      ],
-      "lang": [
-        "marathi"
-      ],
-      "city": "Pune",
-      "venue": "Bal Gandharva Rang Mandir: Pune",
-      "date": "2026-12-10",
-      "time": "12:30",
-      "price_from": 400,
-      "url": "https://in.bookmyshow.com/plays/aamne-saamne-marathi-play/ET00482074",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-aamne-saamne-marathi-play-1-2026-10-19-t-16-28-33.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Aamne Saamne - Marathi Play in Mumbai on BookMyShow which is a Marathi drama play",
-      "end": "2026-12-10T15:00",
-      "on_sale": "2026-01-16T00:00",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/aamne-saamne-marathi-play/ET00482074"
-      },
-      "first_seen": "2026-12-02"
-    },
-    {
       "id": "6bca6af2cc7e",
       "title": "Lunch Sessions with Gus",
       "category": "music",
@@ -21525,12 +21510,10 @@
       "end": "2026-12-10T20:30",
       "on_sale": "2026-10-12T15:55",
       "sources": [
-        "BookMyShow Plays",
-        "District"
+        "BookMyShow Plays"
       ],
       "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/with-love-aap-ki-saiyaara/ET00522092",
-        "District": "https://www.district.in/events/with-love-aap-ki-saiyaara-dec10-2026-buy-tickets"
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/with-love-aap-ki-saiyaara/ET00522092"
       },
       "first_seen": "2026-12-02"
     },
@@ -21942,6 +21925,36 @@
       "links": {
         "thumpN": "https://thumpn.com/event/YZC83J/ode-to-bruno-mars"
       }
+    },
+    {
+      "id": "311d4530f44a",
+      "title": "Aamne Saamne - Marathi Play",
+      "category": "theatre",
+      "genres": [
+        "drama",
+        "theatre-marathi"
+      ],
+      "lang": [
+        "marathi"
+      ],
+      "city": "Pune",
+      "venue": "Yashwantrao Chavan Natyagruha: Pune",
+      "date": "2026-12-10",
+      "time": "21:30",
+      "price_from": 400,
+      "url": "https://in.bookmyshow.com/plays/aamne-saamne-marathi-play/ET00482074",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-aamne-saamne-marathi-play-1-2026-10-19-t-16-28-33.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Aamne Saamne - Marathi Play in Mumbai on BookMyShow which is a Marathi drama play",
+      "end": "2026-12-11T00:00",
+      "on_sale": "2026-01-16T00:00",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/aamne-saamne-marathi-play/ET00482074"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "9aa16ee2d9ce",
@@ -22582,12 +22595,10 @@
       "end": "2026-12-11T22:00",
       "on_sale": "2026-10-09T15:09",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/sacred-roots-and-mehfil-e-qawwali/ET00521616",
-        "District": "https://www.district.in/events/sacred-roots-and-mehfileqawwali-dec11-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/sacred-roots-and-mehfil-e-qawwali/ET00521616"
       },
       "first_seen": "2026-12-02"
     },
@@ -22800,12 +22811,10 @@
       "end": "2026-12-11T22:30",
       "on_sale": "2026-10-06T13:48",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/shisha-international-jazz-fest-2026/ET00520979",
-        "District": "https://www.district.in/events/shisha-annual-jazz-fest-2026-day-2-dec12-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/shisha-international-jazz-fest-2026/ET00520979"
       },
       "first_seen": "2026-12-02"
     },
@@ -22920,6 +22929,36 @@
       "links": {
         "District": "https://www.district.in/events/the-philosophy-of-resonance-satinder-sartaaj-live-in-gurdaspur-2026-buy-tickets"
       }
+    },
+    {
+      "id": "15f415d0a826",
+      "title": "Andha Yuga",
+      "category": "theatre",
+      "genres": [
+        "drama",
+        "theatre-regional"
+      ],
+      "lang": [
+        "other"
+      ],
+      "city": "Bengaluru",
+      "venue": "Ranga Shankara: Bengaluru",
+      "date": "2026-12-11",
+      "time": "19:30",
+      "price_from": 200,
+      "url": "https://in.bookmyshow.com/plays/andha-yuga/etx5091227",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-andha-yuga-0-2026-11-15-t-12-38-20.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Andha Yuga in Bengaluru on BookMyShow which is a Kannada drama play",
+      "end": "2026-12-11T21:30",
+      "on_sale": "2026-11-15T12:20",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/andha-yuga/etx5091227"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "286c4bfe529a",
@@ -24360,33 +24399,6 @@
       }
     },
     {
-      "id": "0fdc47ec3248",
-      "title": "5th Beerbal Chess",
-      "category": "sports",
-      "genres": [
-        "games"
-      ],
-      "lang": [],
-      "city": "Bengaluru",
-      "venue": "33&Brew Brewery: Bengaluru",
-      "date": "2026-12-12",
-      "time": "14:00",
-      "price_from": 1500,
-      "url": "https://in.bookmyshow.com/sports/5th-beerbal-chess/et426932ln",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-5th-beerbal-chess-0-2026-11-13-t-13-23-52.jpg",
-      "source": "BookMyShow Sports",
-      "about": "Book tickets online for 5th Beerbal Chess, a chess sport event happening in Bengaluru, on BookMyShow.",
-      "end": "2026-12-12T19:00",
-      "on_sale": "2026-11-12T16:17",
-      "sources": [
-        "BookMyShow Sports"
-      ],
-      "links": {
-        "BookMyShow Sports": "https://in.bookmyshow.com/sports/5th-beerbal-chess/et426932ln"
-      },
-      "first_seen": "2026-11-30"
-    },
-    {
       "id": "b573df56241b",
       "title": "Hahakaar - A FilterCopy Comedy Festival",
       "category": "comedy",
@@ -24686,36 +24698,6 @@
         "BookMyShow Plays": "https://in.bookmyshow.com/plays/albattya-galbattya/ET00462051"
       },
       "first_seen": "2026-12-01"
-    },
-    {
-      "id": "27b5202c1ac3",
-      "title": "Farewell: An Entropy of Separation",
-      "category": "theatre",
-      "genres": [
-        "drama",
-        "theatre-hindi"
-      ],
-      "lang": [
-        "hindi"
-      ],
-      "city": "Kolkata",
-      "venue": "Science City Mini Auditorium: Kolkata",
-      "date": "2026-12-12",
-      "time": "16:00",
-      "price_from": 499,
-      "url": "https://in.bookmyshow.com/plays/farewell-an-entropy-of-separation/ethdbtp689",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-farewell-an-entropy-of-separation-0-2026-10-3-t-17-46-34.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Farewell: An Entropy of Separation in Delhi-NCR on BookMyShow which is a Hindi drama play",
-      "end": "2026-12-12T18:30",
-      "on_sale": "2026-10-01T00:00",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/farewell-an-entropy-of-separation/ethdbtp689"
-      },
-      "first_seen": "2026-11-28"
     },
     {
       "id": "2705c1aa8781",
@@ -25423,12 +25405,10 @@
       "end": "2026-12-12T20:30",
       "on_sale": "2026-10-07T14:56",
       "sources": [
-        "BookMyShow",
-        "Skillbox"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/litjam-bengaluru-the-sufi-jam/ET00521251",
-        "Skillbox": "https://www.skillboxes.com/events/litjam-the-sufi-jam-bengaluru-sbsgwudm"
+        "BookMyShow": "https://in.bookmyshow.com/events/litjam-bengaluru-the-sufi-jam/ET00521251"
       },
       "first_seen": "2026-12-02"
     },
@@ -25777,37 +25757,6 @@
       "links": {
         "District": "https://www.district.in/events/theatre-shraddha-presents-ongum-viral-dec12-2026-buy-tickets"
       }
-    },
-    {
-      "id": "fb20385f5d0f",
-      "title": "The Horror Circle",
-      "category": "theatre",
-      "genres": [
-        "theatre-english",
-        "theatre-hindi"
-      ],
-      "lang": [
-        "english",
-        "hindi"
-      ],
-      "city": "Bengaluru",
-      "venue": "Bloom Creative Zone - Sarjapura: Bengaluru",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "price_from": 199,
-      "url": "https://in.bookmyshow.com/plays/the-horror-circle/et5zs5kxlx",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-the-horror-circle-0-2026-12-1-t-13-12-15.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for The Horror Circle in Bengaluru on BookMyShow which is a English Hindi horror play",
-      "end": "2026-12-12T21:00",
-      "on_sale": "2026-12-01T10:55",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/the-horror-circle/et5zs5kxlx"
-      },
-      "first_seen": "2026-12-02"
     },
     {
       "id": "d4050446b993",
@@ -26327,12 +26276,10 @@
       "end": "2026-12-12T20:30",
       "on_sale": "2026-10-08T13:09",
       "sources": [
-        "BookMyShow Plays",
-        "District"
+        "BookMyShow Plays"
       ],
       "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/kahanibaaz-by-ashish-vidyarthi/ET00521426",
-        "District": "https://www.district.in/events/kahanibaaz-by-ashish-vidyarthi-jaipur-dec12-2026-buy-tickets"
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/kahanibaaz-by-ashish-vidyarthi/ET00521426"
       },
       "first_seen": "2026-12-02"
     },
@@ -26354,12 +26301,10 @@
       "end": "2026-12-12T21:30",
       "on_sale": "2026-11-16T00:00",
       "sources": [
-        "BookMyShow",
-        "NMACC"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/margazhi-festival-kiran-and-nivi/et1143r654",
-        "NMACC": "https://www.nmacc.com/performing-arts/margazhi-festival-kiran-and-nivi/"
+        "BookMyShow": "https://in.bookmyshow.com/events/margazhi-festival-kiran-and-nivi/et1143r654"
       },
       "first_seen": "2026-12-02"
     },
@@ -26461,6 +26406,36 @@
         "BookMyShow": "https://in.bookmyshow.com/events/best-of-ahmedabad/etotw22830"
       },
       "first_seen": "2026-11-30"
+    },
+    {
+      "id": "d78cfd6b12a0",
+      "title": "Kamyab Zindagi : Storytelling show by Ranmal Jain",
+      "category": "theatre",
+      "genres": [
+        "storytelling",
+        "theatre-english"
+      ],
+      "lang": [
+        "english"
+      ],
+      "city": "Bengaluru",
+      "venue": "The Underground Comedy Club: Bengaluru",
+      "date": "2026-12-12",
+      "time": "20:00",
+      "price_from": 499,
+      "url": "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-kamyab-zindagi-storytelling-show-by-ranmal-jain-0-2026-10-23-t-18-20-59.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Kamyab Zindagi : Storytelling show by Ranmal Jain in Delhi-NCR on BookMyShow which is a English classic play",
+      "end": "2026-12-12T21:20",
+      "on_sale": "2026-10-19T11:17",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "ebd8b3e1be0f",
@@ -26573,12 +26548,10 @@
       "end": "2026-12-13T01:00",
       "on_sale": "2026-11-02T23:03",
       "sources": [
-        "BookMyShow",
-        "Skillbox"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/geetha-madhuri-telugu-live-concert/ET00525092",
-        "Skillbox": "https://www.skillboxes.com/events/geetha-madhuri-telugu-live-concert-sbjgjfsl"
+        "BookMyShow": "https://in.bookmyshow.com/events/geetha-madhuri-telugu-live-concert/ET00525092"
       },
       "first_seen": "2026-12-02"
     },
@@ -28065,6 +28038,35 @@
       }
     },
     {
+      "id": "36cea995d280",
+      "title": "Crabbby",
+      "category": "theatre",
+      "genres": [
+        "theatre-english"
+      ],
+      "lang": [
+        "english"
+      ],
+      "city": "Bengaluru",
+      "venue": "Ranga Shankara: Bengaluru",
+      "date": "2026-12-13",
+      "time": "11:00",
+      "price_from": 250,
+      "url": "https://in.bookmyshow.com/plays/crabbby/ET00401782",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-crabbby-0-2026-11-11-t-16-31-56.jpg",
+      "source": "BookMyShow Plays",
+      "about": "This story is all about how Crabbby and Storky, enemies turned friends, come together to rescue their pond. Remember, Crabbby is intelligent. Very very intelligent. Because he always thinks differently. And that is how he comes up with a brilliant idea to save the pond from the townspeople who would keep throwing garbage in it. Along with being interactive, this story-telling-play is all about working together for a…",
+      "end": "2026-12-13T11:40",
+      "on_sale": "2024-06-17T11:48",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/crabbby/ET00401782"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
       "id": "8eee6aa7fefc",
       "title": "Layatharanga - Live In Concert",
       "category": "music",
@@ -28366,35 +28368,6 @@
       ],
       "links": {
         "BookMyShow Plays": "https://in.bookmyshow.com/plays/punha-nakki-bhetu/etx529s304"
-      },
-      "first_seen": "2026-12-02"
-    },
-    {
-      "id": "83ad2905b76f",
-      "title": "Lagna Panchami",
-      "category": "comedy",
-      "genres": [
-        "comedy-regional"
-      ],
-      "lang": [
-        "marathi"
-      ],
-      "city": "Pune",
-      "venue": "Bal Gandharva Rang Mandir: Pune",
-      "date": "2026-12-13",
-      "time": "12:30",
-      "price_from": 400,
-      "url": "https://in.bookmyshow.com/plays/lagna-panchami/ET00476942",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-lagna-panchami-0-2026-9-23-t-17-26-43.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Lagna Panchami in Mumbai on BookMyShow which is a Marathi comedy play",
-      "end": "2026-12-13T14:30",
-      "on_sale": "2025-12-18T00:00",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/lagna-panchami/ET00476942"
       },
       "first_seen": "2026-12-02"
     },
@@ -29068,14 +29041,11 @@
       "end": "2026-12-13T18:00",
       "on_sale": "2025-11-06T18:07",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/ek-saanjh-a-live-poetry-musical-show/ET00469895",
-        "District": "https://www.district.in/events/ek-saanjh-a-live-poetry-musical-show-bengaluru-dec13-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/ek-saanjh-a-live-poetry-musical-show/ET00469895"
       },
-      "organizer": "Kenkare Prakash Vishwas",
       "first_seen": "2026-12-02"
     },
     {
@@ -29350,13 +29320,13 @@
       "first_seen": "2026-11-29"
     },
     {
-      "id": "ebda1f73d7de",
+      "id": "5bb31d64d6b9",
       "title": "The Duo ft. Swati Sachdeva & Gurleen Pannu",
       "category": "comedy",
       "genres": [],
       "lang": [],
-      "city": "Delhi",
-      "venue": "Aiwan-E-Ghalib Auditorium: Delhi",
+      "city": "Bengaluru",
+      "venue": "MLR Convention Centre: JP Nagar",
       "date": "2026-12-13",
       "time": "17:00",
       "price_from": null,
@@ -29508,14 +29478,11 @@
       "end": "2026-12-13T18:30",
       "on_sale": "2024-07-10T14:54",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/anirban-dasgupta-live/ET00404295",
-        "District": "https://www.district.in/events/cry-daddy-by-anirban-dasgupta-dec13-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/anirban-dasgupta-live/ET00404295"
       },
-      "organizer": "FOLLOW SPOT PRODUCTIONS PRIVATE LIMITED",
       "first_seen": "2026-12-02"
     },
     {
@@ -30249,12 +30216,10 @@
       "end": "2026-12-13T19:45",
       "on_sale": "2026-11-06T00:00",
       "sources": [
-        "BookMyShow",
-        "NMACC"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/margazhi-festival-sikkil-mala-chandrasekhar/etecw89691",
-        "NMACC": "https://www.nmacc.com/performing-arts/margazhi-festival-sikkil-mala-chandrasekhar/"
+        "BookMyShow": "https://in.bookmyshow.com/events/margazhi-festival-sikkil-mala-chandrasekhar/etecw89691"
       },
       "first_seen": "2026-12-02"
     },
@@ -30308,35 +30273,6 @@
       "links": {
         "Skillbox": "https://www.skillboxes.com/events/bollywood-baithak-sbjpmmvd"
       }
-    },
-    {
-      "id": "851fda2c72f1",
-      "title": "Kathik",
-      "category": "comedy",
-      "genres": [
-        "comedy-hindi"
-      ],
-      "lang": [
-        "hindi"
-      ],
-      "city": "Kolkata",
-      "venue": "Padatik Little Theatre: Kolkata",
-      "date": "2026-12-13",
-      "time": "19:00",
-      "price_from": 400,
-      "url": "https://in.bookmyshow.com/plays/kathik/etg34wsj05",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-kathik-0-2026-11-20-t-15-43-33.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Kathik in Kolkata on BookMyShow which is a Hindi comedy play",
-      "end": "2026-12-13T20:00",
-      "on_sale": "2026-11-19T22:05",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/kathik/etg34wsj05"
-      },
-      "first_seen": "2026-12-02"
     },
     {
       "id": "a8a82f9bbb8b",
@@ -30449,12 +30385,10 @@
       "end": "2026-12-13T20:30",
       "on_sale": "2026-10-23T00:00",
       "sources": [
-        "BookMyShow",
-        "NCPA"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/tis-the-season-soi-chamber-orchestra/et9wuq55cc",
-        "NCPA": "https://www.ncpamumbai.com/event/tis-the-season/"
+        "BookMyShow": "https://in.bookmyshow.com/events/tis-the-season-soi-chamber-orchestra/et9wuq55cc"
       },
       "first_seen": "2026-12-02"
     },
@@ -30476,12 +30410,10 @@
       "end": "2026-12-13T21:30",
       "on_sale": "2026-11-12T00:00",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/vinod-rathod-live-concert/etww08wy07",
-        "District": "https://www.district.in/events/vinod-rathod-live-concert-nagpur-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/vinod-rathod-live-concert/etww08wy07"
       },
       "first_seen": "2026-12-02"
     },
@@ -30535,12 +30467,10 @@
       "end": "2026-12-13T20:30",
       "on_sale": "2026-11-16T00:00",
       "sources": [
-        "BookMyShow",
-        "NMACC"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/margazhi-festival-abhishek-raghuram/et25vnzq26",
-        "NMACC": "https://www.nmacc.com/performing-arts/margazhi-festival-abhishek-raghuram/"
+        "BookMyShow": "https://in.bookmyshow.com/events/margazhi-festival-abhishek-raghuram/et25vnzq26"
       },
       "first_seen": "2026-12-02"
     },
@@ -30700,36 +30630,6 @@
       "links": {
         "Skillbox": "https://www.skillboxes.com/events/not-in-my-houze-x-still-loud-at-indiranagar-social-sbsaicgn"
       }
-    },
-    {
-      "id": "255dfdc1df7d",
-      "title": "Ek Shaam Rumaani",
-      "category": "theatre",
-      "genres": [
-        "musical",
-        "theatre-hindi"
-      ],
-      "lang": [
-        "hindi"
-      ],
-      "city": "Delhi",
-      "venue": "The Stein Auditorium, India Habitat Centre: Delhi",
-      "date": "2026-12-13",
-      "time": "19:30",
-      "price_from": 200,
-      "url": "https://in.bookmyshow.com/plays/ek-shaam-rumaani/etil95gdr8",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-ek-shaam-rumaani-0-2026-11-18-t-16-5-30.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Ek Shaam Rumaani in Delhi-NCR on BookMyShow which is a Hindi musical play",
-      "end": "2026-12-13T20:50",
-      "on_sale": "2026-11-18T00:00",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/ek-shaam-rumaani/etil95gdr8"
-      },
-      "first_seen": "2026-12-01"
     },
     {
       "id": "9f296233f80c",
@@ -31394,6 +31294,35 @@
       }
     },
     {
+      "id": "4227626e7471",
+      "title": "Lagna Panchami",
+      "category": "comedy",
+      "genres": [
+        "comedy-regional"
+      ],
+      "lang": [
+        "marathi"
+      ],
+      "city": "Pune",
+      "venue": "Yashwantrao Chavan Natyagruha: Pune",
+      "date": "2026-12-13",
+      "time": "21:30",
+      "price_from": 400,
+      "url": "https://in.bookmyshow.com/plays/lagna-panchami/ET00476942",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-lagna-panchami-0-2026-9-23-t-17-26-43.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Lagna Panchami in Mumbai on BookMyShow which is a Marathi comedy play",
+      "end": "2026-12-13T23:30",
+      "on_sale": "2025-12-18T00:00",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/lagna-panchami/ET00476942"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
       "id": "0b8c99efa17f",
       "title": "1 Million Club",
       "category": "theatre",
@@ -31731,36 +31660,6 @@
         "BookMyShow Plays": "https://in.bookmyshow.com/plays/tmc-black-box-theatre-festival-2026/ET00525007"
       },
       "first_seen": "2026-12-02"
-    },
-    {
-      "id": "fbb315d433d4",
-      "title": "Farewell: An Entropy of Separation",
-      "category": "theatre",
-      "genres": [
-        "drama",
-        "theatre-hindi"
-      ],
-      "lang": [
-        "hindi"
-      ],
-      "city": "Delhi",
-      "venue": "Little Theatre Group (LTG) Auditorium: Delhi",
-      "date": "2026-12-15",
-      "time": "15:00",
-      "price_from": 299,
-      "url": "https://in.bookmyshow.com/plays/farewell-an-entropy-of-separation/ethdbtp689",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-farewell-an-entropy-of-separation-0-2026-10-3-t-17-46-34.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Farewell: An Entropy of Separation in Delhi-NCR on BookMyShow which is a Hindi drama play",
-      "end": "2026-12-15T17:30",
-      "on_sale": "2026-10-01T00:00",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/farewell-an-entropy-of-separation/ethdbtp689"
-      },
-      "first_seen": "2026-11-29"
     },
     {
       "id": "e16a85756df5",
@@ -32269,35 +32168,6 @@
       "first_seen": "2026-12-01"
     },
     {
-      "id": "e806d282df3f",
-      "title": "Kahanibaaz By Ashish Vidyarthi",
-      "category": "comedy",
-      "genres": [
-        "comedy-hindi"
-      ],
-      "lang": [
-        "hindi"
-      ],
-      "city": "Bengaluru",
-      "venue": "The Laugh Junction: Bengaluru",
-      "date": "2026-12-16",
-      "time": "19:00",
-      "price_from": 499,
-      "url": "https://in.bookmyshow.com/plays/kahanibaaz-by-ashish-vidyarthi/etzini6i06",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-kahanibaaz-by-ashish-vidyarthi-0-2026-11-30-t-19-19-21.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Kahanibaaz By Ashish Vidyarthi in Bengaluru on BookMyShow which is a Hindi comedy play",
-      "end": "2026-12-16T20:00",
-      "on_sale": "2026-11-30T18:32",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/kahanibaaz-by-ashish-vidyarthi/etzini6i06"
-      },
-      "first_seen": "2026-12-02"
-    },
-    {
       "id": "27fb9f497340",
       "title": "Jeff Tain Watts Quartet Live at the NCPA",
       "category": "music",
@@ -32315,12 +32185,10 @@
       "end": "2026-12-16T20:30",
       "on_sale": "2026-09-22T00:00",
       "sources": [
-        "BookMyShow",
-        "NCPA"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/jeff-tain-watts-quartet-live-at-the-ncpa/etxe99te96",
-        "NCPA": "https://www.ncpamumbai.com/event/jeff-tain-watts-quartet-live-at-the-ncpa/"
+        "BookMyShow": "https://in.bookmyshow.com/events/jeff-tain-watts-quartet-live-at-the-ncpa/etxe99te96"
       },
       "first_seen": "2026-12-02"
     },
@@ -32806,34 +32674,34 @@
       "first_seen": "2026-12-01"
     },
     {
-      "id": "9035569cce44",
-      "title": "KANTA MATTU KANTA",
+      "id": "62ed446d2c4e",
+      "title": "Kamyab Zindagi : Storytelling show by Ranmal Jain",
       "category": "theatre",
       "genres": [
-        "drama",
-        "theatre-regional"
+        "storytelling",
+        "theatre-english"
       ],
       "lang": [
-        "other"
+        "english"
       ],
-      "city": "Bengaluru",
-      "venue": "Ranga Shankara: Bengaluru",
+      "city": "Ahmedabad",
+      "venue": "Peace Over Coffee: Bhilwara",
       "date": "2026-12-17",
       "time": "19:30",
-      "price_from": 250,
-      "url": "https://in.bookmyshow.com/plays/kanta-mattu-kanta/et231mw791",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-kanta-mattu-kanta-0-2026-10-31-t-11-11-28.jpg",
+      "price_from": 499,
+      "url": "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-kamyab-zindagi-storytelling-show-by-ranmal-jain-0-2026-10-23-t-18-20-59.jpg",
       "source": "BookMyShow Plays",
-      "about": "Book tickets online for KANTA MATTU KANTA in Bengaluru on BookMyShow which is a Kannada drama play",
-      "end": "2026-12-17T21:00",
-      "on_sale": "2026-10-02T00:00",
+      "about": "Book tickets online for Kamyab Zindagi : Storytelling show by Ranmal Jain in Delhi-NCR on BookMyShow which is a English classic play",
+      "end": "2026-12-17T20:50",
+      "on_sale": "2026-10-19T11:17",
       "sources": [
         "BookMyShow Plays"
       ],
       "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/kanta-mattu-kanta/et231mw791"
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095"
       },
-      "first_seen": "2026-12-01"
+      "first_seen": "2026-12-02"
     },
     {
       "id": "dd3c7db62eb2",
@@ -32853,12 +32721,10 @@
       "end": "2026-12-17T21:00",
       "on_sale": "2026-11-06T00:00",
       "sources": [
-        "BookMyShow",
-        "NMACC"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/aahista-devzart-live/etvboue4o9",
-        "NMACC": "https://www.nmacc.com/performing-arts/aahista-devzart-live/"
+        "BookMyShow": "https://in.bookmyshow.com/events/aahista-devzart-live/etvboue4o9"
       },
       "first_seen": "2026-12-02"
     },
@@ -32937,14 +32803,11 @@
       "end": "2026-12-17T21:30",
       "on_sale": "2026-11-18T21:57",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/two-much-fun-comedy-show-ft-rohit-preet/etom3u282k",
-        "District": "https://www.district.in/events/two-much-fun-comedy-show-ft-rohit-preet-dec17-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/two-much-fun-comedy-show-ft-rohit-preet/etom3u282k"
       },
-      "organizer": "Rajeshwari Realty Private Limited (Delhi - 1)",
       "first_seen": "2026-12-02"
     },
     {
@@ -33442,37 +33305,6 @@
       }
     },
     {
-      "id": "b3ece17061e9",
-      "title": "FAMAGUSTA - An Artists' Amateur Guild Production",
-      "category": "theatre",
-      "genres": [
-        "theatre-english",
-        "theatre-hindi"
-      ],
-      "lang": [
-        "english",
-        "hindi"
-      ],
-      "city": "Bengaluru",
-      "venue": "Sabha Blr: Bengaluru",
-      "date": "2026-12-18",
-      "time": "17:00",
-      "price_from": 500,
-      "url": "https://in.bookmyshow.com/plays/famagusta-an-artists-amateur-guild-production/ET00443914",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-famagusta-an-artists-amateur-guild-production-0-2025-4-29-t-9-30-36.jpg",
-      "source": "BookMyShow Plays",
-      "about": "An Artists` Amateur Guild Production, Famagusta is a play about the lines that we see all around but pay no attention to. It is the story of the lines that separate us and the lines that bind us. It is the story of two army men from across borders, and of borders formed overnight. Of their union and of their divide. Written by Aditya Sondhi, this one-act play is set in the living room of the Siddiquis in Lahore…",
-      "end": "2026-12-18T19:00",
-      "on_sale": "2025-04-28T16:30",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/famagusta-an-artists-amateur-guild-production/ET00443914"
-      },
-      "first_seen": "2026-12-02"
-    },
-    {
       "id": "b520e18c5105",
       "title": "Mahol (Comedy) at Repertwahr Festival",
       "category": "comedy",
@@ -33629,6 +33461,36 @@
       "links": {
         "Skillbox": "https://www.skillboxes.com/events/rock-in-shilpgram-sbncqtil"
       }
+    },
+    {
+      "id": "53fc58d54ecc",
+      "title": "Kamyab Zindagi : Storytelling show by Ranmal Jain",
+      "category": "theatre",
+      "genres": [
+        "storytelling",
+        "theatre-english"
+      ],
+      "lang": [
+        "english"
+      ],
+      "city": "Udaipur",
+      "venue": "Venue To Be Announced: Udaipur",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "price_from": 499,
+      "url": "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-kamyab-zindagi-storytelling-show-by-ranmal-jain-0-2026-10-23-t-18-20-59.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Kamyab Zindagi : Storytelling show by Ranmal Jain in Delhi-NCR on BookMyShow which is a English classic play",
+      "end": "2026-12-18T19:20",
+      "on_sale": "2026-10-19T11:17",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "acd9dbbb0002",
@@ -33808,12 +33670,10 @@
       "end": "2026-12-18T20:30",
       "on_sale": "2026-10-09T14:52",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/kaushiki-chakraborty-live/ET00521617",
-        "District": "https://www.district.in/events/kaushiki-chakraborty-live-oct18-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/kaushiki-chakraborty-live/ET00521617"
       },
       "first_seen": "2026-12-02"
     },
@@ -33868,6 +33728,35 @@
       "links": {
         "District": "https://www.district.in/events/the-tapi-project-dec18-2026-buy-tickets"
       }
+    },
+    {
+      "id": "655878c330bf",
+      "title": "SEEGE HALLI PREMA PRASANGA",
+      "category": "comedy",
+      "genres": [
+        "comedy-regional"
+      ],
+      "lang": [
+        "other"
+      ],
+      "city": "Bengaluru",
+      "venue": "Dr.C Ashwath Kala Bhavana: Bengaluru",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "price_from": 150,
+      "url": "https://in.bookmyshow.com/plays/seege-halli-prema-prasanga/et76g8udvn",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-seege-halli-prema-prasanga-0-2026-11-19-t-16-4-13.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for SEEGE HALLI PREMA PRASANGA in Mumbai on BookMyShow which is a Kannada comedy play",
+      "end": "2026-12-18T20:30",
+      "on_sale": "2026-11-19T10:34",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/seege-halli-prema-prasanga/et76g8udvn"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "53746cdb1bb2",
@@ -34006,37 +33895,6 @@
       "first_seen": "2026-11-28"
     },
     {
-      "id": "b3924c6c5b26",
-      "title": "The Conversation Club",
-      "category": "comedy",
-      "genres": [
-        "comedy-english",
-        "comedy-hindi"
-      ],
-      "lang": [
-        "english",
-        "hindi"
-      ],
-      "city": "Ahmedabad",
-      "venue": "Crazy Plant Lady Cafe - Plant Store: Ahmedabad",
-      "date": "2026-12-18",
-      "time": "19:30",
-      "price_from": 470,
-      "url": "https://in.bookmyshow.com/plays/the-conversation-club/et6t35r85k",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-the-conversation-club-0-2026-11-28-t-19-8-35.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for The Conversation Club in Ahmedabad on BookMyShow which is a English Hindi comedy play",
-      "end": "2026-12-18T20:30",
-      "on_sale": "2026-11-19T17:01",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/the-conversation-club/et6t35r85k"
-      },
-      "first_seen": "2026-12-01"
-    },
-    {
       "id": "72e74682767b",
       "title": "Bajabies Candle Light Musical Evening",
       "category": "music",
@@ -34060,68 +33918,6 @@
         "BookMyShow": "https://in.bookmyshow.com/events/bajabies-candle-light-musical-evening/ET00469035"
       },
       "first_seen": "2026-11-29"
-    },
-    {
-      "id": "7bcb35e9a43e",
-      "title": "27 Seconds - Bengaluru Theatre Festival",
-      "category": "theatre",
-      "genres": [
-        "drama",
-        "theatre-english"
-      ],
-      "lang": [
-        "english"
-      ],
-      "city": "Bengaluru",
-      "venue": "Prestige Centre for Performing Arts: Bengaluru",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "price_from": 1000,
-      "url": "https://in.bookmyshow.com/specials/one-on-one-dhamaal-bengaluru-theatre-festival/et73l0bkie",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-27-seconds-bengaluru-theatre-festival-0-2026-11-16-t-10-46-44.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for 27 Seconds - Bengaluru Theatre Festival in Bengaluru on BookMyShow which is a English drama play",
-      "end": "2026-12-18T21:40",
-      "on_sale": "2026-10-13T00:00",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/specials/one-on-one-dhamaal-bengaluru-theatre-festival/et73l0bkie"
-      },
-      "first_seen": "2026-12-02"
-    },
-    {
-      "id": "06ca3a811105",
-      "title": "The Thing with Feathers-Bengaluru Theatre Festival",
-      "category": "theatre",
-      "genres": [
-        "drama",
-        "theatre-english",
-        "theatre-hindi"
-      ],
-      "lang": [
-        "english",
-        "hindi"
-      ],
-      "city": "Bengaluru",
-      "venue": "Jnana Jyoti Auditorium: Bengaluru",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "price_from": 750,
-      "url": "https://in.bookmyshow.com/specials/one-on-one-dhamaal-bengaluru-theatre-festival/et73l0bkie",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-the-thing-with-feathers-bengaluru-theatre-festival-0-2026-11-16-t-10-24-41.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for The Thing with Feathers-Bengaluru Theatre Festival in Bengaluru on BookMyShow which is a English Hindi drama play",
-      "end": "2026-12-18T21:40",
-      "on_sale": "2026-10-13T00:00",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/specials/one-on-one-dhamaal-bengaluru-theatre-festival/et73l0bkie"
-      },
-      "first_seen": "2026-12-02"
     },
     {
       "id": "4c74bcefab1c",
@@ -34198,12 +33994,10 @@
       "end": "2026-12-18T21:30",
       "on_sale": "2026-11-19T11:39",
       "sources": [
-        "BookMyShow",
-        "Skillbox"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/amritha-thankachy-live/etkq33w0d3",
-        "Skillbox": "https://www.skillboxes.com/events/amritha-thankachy-live-sbzxvlyy"
+        "BookMyShow": "https://in.bookmyshow.com/events/amritha-thankachy-live/etkq33w0d3"
       },
       "first_seen": "2026-12-02"
     },
@@ -34384,6 +34178,36 @@
       "links": {
         "Skillbox": "https://www.skillboxes.com/events/shots-fired-indore-sbybmxnn"
       }
+    },
+    {
+      "id": "a4071e622849",
+      "title": "NIYAM V ATI LAGU",
+      "category": "theatre",
+      "genres": [
+        "drama",
+        "theatre-marathi"
+      ],
+      "lang": [
+        "marathi"
+      ],
+      "city": "Aurangabad",
+      "venue": "Sant Eknath Rang Mandir: Aurangabad",
+      "date": "2026-12-18",
+      "time": "20:30",
+      "price_from": 300,
+      "url": "https://in.bookmyshow.com/plays/niyam-v-ati-lagu/ET00353823",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-niyam-v-ati-lagu-0-2025-5-17-t-14-11-54.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Shaadi Ka Laddu .. Who eats it, regrets it .. Who doesn't eat it also regrets it... Every married couple has differences, differences of opinion among themselves. Their natures are different. Whether it is a love marriage or a marriage made on Kande-Pohe refreshment. This contradiction of nature between the couples is a problem and equally the fun of life. But in all, family life is like a running theatrical drama…",
+      "end": "2026-12-18T23:00",
+      "on_sale": "2024-02-29T00:00",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/niyam-v-ati-lagu/ET00353823"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "e7e726f5df7a",
@@ -35336,35 +35160,6 @@
       }
     },
     {
-      "id": "8fd6e655f012",
-      "title": "Kannada Play Aadaddella Olithe 100th & 101st shows",
-      "category": "comedy",
-      "genres": [
-        "comedy-regional"
-      ],
-      "lang": [
-        "other"
-      ],
-      "city": "Bengaluru",
-      "venue": "Ranga Shankara: Bengaluru",
-      "date": "2026-12-19",
-      "time": "15:30",
-      "price_from": 200,
-      "url": "https://in.bookmyshow.com/plays/kannada-play-aadaddella-olithe-100th-101st-shows/etxoreh6d7",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-aadaddella-olithe-0-2026-11-21-t-10-45-11.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Kannada Play Aadaddella Olithe 100th & 101st shows in Bengaluru on BookMyShow which is a Kannada comedy play",
-      "end": "2026-12-19T17:00",
-      "on_sale": "2026-11-21T00:00",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/kannada-play-aadaddella-olithe-100th-101st-shows/etxoreh6d7"
-      },
-      "first_seen": "2026-12-01"
-    },
-    {
       "id": "786f59777eaf",
       "title": "Tujha Majha Pataya",
       "category": "comedy",
@@ -35570,14 +35365,11 @@
       "end": "2026-12-19T21:00",
       "on_sale": "2026-09-28T22:03",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/sooraj-santhosh-live-in-bangalore-neram-19/ET00519921",
-        "District": "https://www.district.in/events/sooraj-santhosh-live-in-bangalore-neram-19-dec19-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/sooraj-santhosh-live-in-bangalore-neram-19/ET00519921"
       },
-      "organizer": "AFSAL ALTHAF (Kerala - 1)",
       "first_seen": "2026-12-01"
     },
     {
@@ -35713,34 +35505,32 @@
       }
     },
     {
-      "id": "e602795bc2b3",
-      "title": "FAMAGUSTA - An Artists' Amateur Guild Production",
+      "id": "31f12becc23a",
+      "title": "Kamyab Zindagi : Storytelling show by Ranmal Jain",
       "category": "theatre",
       "genres": [
-        "dance",
-        "theatre-english",
-        "theatre-hindi"
+        "storytelling",
+        "theatre-english"
       ],
       "lang": [
-        "english",
-        "hindi"
+        "english"
       ],
-      "city": "Bengaluru",
-      "venue": "Natya Institute of Kathak & Choreography:Bengaluru",
+      "city": "Jodhpur",
+      "venue": "Venue To Be Announced: Jodhpur",
       "date": "2026-12-19",
       "time": "18:00",
-      "price_from": 500,
-      "url": "https://in.bookmyshow.com/plays/famagusta-an-artists-amateur-guild-production/ET00443914",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-famagusta-an-artists-amateur-guild-production-0-2025-4-29-t-9-30-36.jpg",
+      "price_from": 499,
+      "url": "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-kamyab-zindagi-storytelling-show-by-ranmal-jain-0-2026-10-23-t-18-20-59.jpg",
       "source": "BookMyShow Plays",
-      "about": "An Artists` Amateur Guild Production, Famagusta is a play about the lines that we see all around but pay no attention to. It is the story of the lines that separate us and the lines that bind us. It is the story of two army men from across borders, and of borders formed overnight. Of their union and of their divide. Written by Aditya Sondhi, this one-act play is set in the living room of the Siddiquis in Lahore…",
-      "end": "2026-12-19T20:00",
-      "on_sale": "2025-04-28T16:30",
+      "about": "Book tickets online for Kamyab Zindagi : Storytelling show by Ranmal Jain in Delhi-NCR on BookMyShow which is a English classic play",
+      "end": "2026-12-19T19:20",
+      "on_sale": "2026-10-19T11:17",
       "sources": [
         "BookMyShow Plays"
       ],
       "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/famagusta-an-artists-amateur-guild-production/ET00443914"
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095"
       },
       "first_seen": "2026-12-02"
     },
@@ -36041,6 +35831,36 @@
       "first_seen": "2026-12-02"
     },
     {
+      "id": "14dd8fd939eb",
+      "title": "Untagged Mandi Matthu Saddu Gaddala",
+      "category": "theatre",
+      "genres": [
+        "musical",
+        "theatre-regional"
+      ],
+      "lang": [
+        "other"
+      ],
+      "city": "Bengaluru",
+      "venue": "Rangoli Metro Art Centre: Bengaluru",
+      "date": "2026-12-19",
+      "time": "18:30",
+      "price_from": 200,
+      "url": "https://in.bookmyshow.com/plays/untagged-mandi-matthu-saddu-gaddala/ET00525700",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-untagged-mandi-matthu-saddu-gaddala-0-2026-11-7-t-9-55-31.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Untagged Mandi Matthu Saddu Gaddala in Bengaluru on BookMyShow which is a Kannada musical play",
+      "end": "2026-12-19T20:00",
+      "on_sale": "2026-11-07T00:21",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/untagged-mandi-matthu-saddu-gaddala/ET00525700"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
       "id": "88b2937849f6",
       "title": "My Name Is Jaan - Kolkata",
       "category": "theatre",
@@ -36282,6 +36102,36 @@
         "BookMyShow Plays": "https://in.bookmyshow.com/plays/pudhchya-shukrawari-saat-waajtaa/ET00494281"
       },
       "first_seen": "2026-12-01"
+    },
+    {
+      "id": "7dcc0ab3d154",
+      "title": "Ithu Nyayama Sir",
+      "category": "theatre",
+      "genres": [
+        "drama",
+        "theatre-regional"
+      ],
+      "lang": [
+        "other"
+      ],
+      "city": "Chennai",
+      "venue": "Dr MGR Janaki College Auditorium. A/c Satya Studio",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "price_from": 300,
+      "url": "https://in.bookmyshow.com/plays/ithu-nyayama-sir/etkig1z8el",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-ithu-nyayama-sir-0-2026-12-1-t-11-44-4.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Ithu Nyayama Sir in Chennai on BookMyShow which is a Tamil thriller play",
+      "end": "2026-12-19T21:00",
+      "on_sale": "2026-12-01T00:00",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/ithu-nyayama-sir/etkig1z8el"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "6488996923a1",
@@ -36864,36 +36714,6 @@
       }
     },
     {
-      "id": "5095418136c4",
-      "title": "Vhay, I am Savitribai Phule!",
-      "category": "theatre",
-      "genres": [
-        "drama",
-        "theatre-english"
-      ],
-      "lang": [
-        "english"
-      ],
-      "city": "Ahmedabad",
-      "venue": "Scrapyard - The Theatre: Ahmedabad",
-      "date": "2026-12-19",
-      "time": "20:00",
-      "price_from": 250,
-      "url": "https://in.bookmyshow.com/plays/vhay-i-am-savitribai-phule/ET00509580",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-vhay-i-am-savitribai-phule-0-2026-7-30-t-22-56-29.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Vhay, I am Savitribai Phule! in Mumbai on BookMyShow which is a English drama play",
-      "end": "2026-12-19T22:00",
-      "on_sale": "2026-07-28T23:11",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/vhay-i-am-savitribai-phule/ET00509580"
-      },
-      "first_seen": "2026-12-02"
-    },
-    {
       "id": "1b5055cf07cf",
       "title": "Halki Halki Fati? By Vikas Kush Sharma",
       "category": "comedy",
@@ -37094,12 +36914,10 @@
       "end": "2026-12-19T21:30",
       "on_sale": "2026-11-06T00:00",
       "sources": [
-        "BookMyShow",
-        "NMACC"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/raga-and-symphony/et1e96v6ga",
-        "NMACC": "https://www.nmacc.com/performing-arts/raga-and-symphony/"
+        "BookMyShow": "https://in.bookmyshow.com/events/raga-and-symphony/et1e96v6ga"
       },
       "first_seen": "2026-12-02"
     },
@@ -37150,14 +36968,11 @@
       "end": "2026-12-19T21:30",
       "on_sale": "2026-11-24T16:21",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/papa-don-t-preach-a-standup-show-by-atul-khatri/et20zis47k",
-        "District": "https://www.district.in/events/papa-dont-preach-by-atul-khatri-dec19-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/papa-don-t-preach-a-standup-show-by-atul-khatri/et20zis47k"
       },
-      "organizer": "SAREGAMA INDIA LTD",
       "first_seen": "2026-12-02"
     },
     {
@@ -37601,14 +37416,11 @@
       "end": "2026-12-20T00:30",
       "on_sale": "2023-11-26T20:46",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/soulful-friday-ft-usool-performing-live/ET00377267",
-        "District": "https://www.district.in/events/studio-xo-presents-usool-live-nov28-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/soulful-friday-ft-usool-performing-live/ET00377267"
       },
-      "organizer": "Massive Events LLP",
       "first_seen": "2026-12-01"
     },
     {
@@ -38616,6 +38428,40 @@
       "first_seen": "2026-12-01"
     },
     {
+      "id": "37f3a0057dfb",
+      "title": "Mahabharata Dialogues - Storytelling",
+      "category": "theatre",
+      "genres": [
+        "storytelling",
+        "theatre-english",
+        "theatre-hindi",
+        "theatre-regional"
+      ],
+      "lang": [
+        "english",
+        "hindi",
+        "other"
+      ],
+      "city": "Bengaluru",
+      "venue": "Dialogues Cafe, Koramangala: Bengaluru",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "price_from": 299,
+      "url": "https://in.bookmyshow.com/plays/mahabharatha-dialogues-koramangala/ET00357289",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-mahabharatha-dialogues-koramangala-0-2023-4-12-t-13-20-23.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Embark on a captivating journey into the legendary stories of the Mahabharata. Join us for a series of live storytelling sessions that will transport you into the fascinating world of the greatest epic ever written. Immerse yourself in that world and discover the heroic deeds, complex relationships, and moral dilemmas that have enthralled audiences for centuries. Host : Abhilash Purohit is an entrepreneur and a…",
+      "end": "2026-12-20T18:00",
+      "on_sale": "2023-04-11T18:37",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/mahabharatha-dialogues-koramangala/ET00357289"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
       "id": "5cb4026fae70",
       "title": "Lagna Panchami",
       "category": "comedy",
@@ -38898,6 +38744,35 @@
       "first_seen": "2026-12-02"
     },
     {
+      "id": "f39b9be97fcc",
+      "title": "Once Upon a Sunday with Aparna Jaishankar",
+      "category": "theatre",
+      "genres": [
+        "theatre-english"
+      ],
+      "lang": [
+        "english"
+      ],
+      "city": "Bengaluru",
+      "venue": "Prestige Centre for Performing Arts: Bengaluru",
+      "date": "2026-12-20",
+      "time": "16:30",
+      "price_from": 150,
+      "url": "https://in.bookmyshow.com/plays/once-upon-a-sunday/ET00526067",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-once-upon-a-sunday-with-aparna-jaishankar-0-2026-11-18-t-15-55-26.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Once Upon a Sunday with Aparna Jaishankar in Bengaluru on BookMyShow which is a English mythological play",
+      "end": "2026-12-20T17:30",
+      "on_sale": "2026-11-11T12:31",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/once-upon-a-sunday/ET00526067"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
       "id": "c67219292f95",
       "title": "Eka Lagnachi Pudhchi Gosht",
       "category": "theatre",
@@ -39005,14 +38880,11 @@
       "end": "2026-12-20T19:00",
       "on_sale": "2026-11-18T11:45",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/lets-jam-193-with-ojas-joshi/et137a1ox6",
-        "District": "https://www.district.in/events/lets-jam-193-with-ojas-joshi-dec20-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/lets-jam-193-with-ojas-joshi/et137a1ox6"
       },
-      "organizer": "M/s Music Jammin",
       "first_seen": "2026-12-02"
     },
     {
@@ -39288,12 +39160,10 @@
       "end": "2026-12-20T20:30",
       "on_sale": "2026-11-19T14:23",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/bhajan-concert/etz47z094p",
-        "District": "https://www.district.in/events/bhajan-concert-dec20-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/bhajan-concert/etz47z094p"
       },
       "first_seen": "2026-12-02"
     },
@@ -39728,33 +39598,6 @@
         "BookMyShow": "https://in.bookmyshow.com/events/discomania-a-bappi-lahiri-musical-evening/etcuau1m10"
       },
       "first_seen": "2026-12-01"
-    },
-    {
-      "id": "e45259d88178",
-      "title": "Stand up with D Girls",
-      "category": "comedy",
-      "genres": [
-        "standup"
-      ],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "Unicorn Actor`s Space: Delhi",
-      "date": "2026-12-20",
-      "time": "18:30",
-      "price_from": 300,
-      "url": "https://in.bookmyshow.com/plays/stand-up-with-d-girls/etl0yp6i33",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-stand-up-with-d-girls-0-2026-11-21-t-10-17-23.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Stand up with D Girls in Delhi-NCR on BookMyShow which is a drama play",
-      "end": "2026-12-20T19:40",
-      "on_sale": "2026-11-20T11:06",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/stand-up-with-d-girls/etl0yp6i33"
-      },
-      "first_seen": "2026-11-30"
     },
     {
       "id": "a5a8894ca6a7",
@@ -40542,37 +40385,6 @@
       }
     },
     {
-      "id": "6bdec50d76d9",
-      "title": "One On One Dhamaal - Bengaluru Theatre Festival",
-      "category": "comedy",
-      "genres": [
-        "comedy-english",
-        "comedy-hindi"
-      ],
-      "lang": [
-        "english",
-        "hindi"
-      ],
-      "city": "Bengaluru",
-      "venue": "Jnana Jyoti Auditorium: Bengaluru",
-      "date": "2026-12-20",
-      "time": "20:00",
-      "price_from": 750,
-      "url": "https://in.bookmyshow.com/plays/one-on-one-dhamaal-bengaluru-theatre-festival/et73l0bkie",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-one-on-one-dhamaal-bengaluru-theatre-festival-0-2026-11-16-t-10-34-9.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for One On One Dhamaal - Bengaluru Theatre Festival in Bengaluru on BookMyShow which is a English Hindi comedy play",
-      "end": "2026-12-20T22:00",
-      "on_sale": "2026-10-13T00:00",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/one-on-one-dhamaal-bengaluru-theatre-festival/et73l0bkie"
-      },
-      "first_seen": "2026-12-02"
-    },
-    {
       "id": "c20d6e50e884",
       "title": "Gujarati Ane...? by Amit Khuva : Standup Comedy",
       "category": "comedy",
@@ -40595,12 +40407,10 @@
       "end": "2026-12-20T21:30",
       "on_sale": "2026-10-17T12:40",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/gujarati-ane-by-amit-khuva-standup-comedy/ET00522904",
-        "District": "https://www.district.in/events/gujarati-ane-by-amit-khuva-standup-comedy-surat-dec20-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/gujarati-ane-by-amit-khuva-standup-comedy/ET00522904"
       },
       "first_seen": "2026-12-02"
     },
@@ -41085,36 +40895,6 @@
       "first_seen": "2026-12-01"
     },
     {
-      "id": "a32cc8ef6f27",
-      "title": "Veerangane Chinthadevi",
-      "category": "theatre",
-      "genres": [
-        "drama",
-        "theatre-regional"
-      ],
-      "lang": [
-        "other"
-      ],
-      "city": "Bengaluru",
-      "venue": "Kalagrama: Bengaluru",
-      "date": "2026-12-21",
-      "time": "19:30",
-      "price_from": 150,
-      "url": "https://in.bookmyshow.com/plays/veerangane-chinthadevi/et9786skpf",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-veerangane-chinthadevi-0-2026-11-29-t-8-12-54.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Veerangane Chinthadevi in Bengaluru on BookMyShow which is a Kannada drama play",
-      "end": "2026-12-21T21:00",
-      "on_sale": "2026-11-26T14:00",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/veerangane-chinthadevi/et9786skpf"
-      },
-      "first_seen": "2026-12-01"
-    },
-    {
       "id": "9b4e29c05f31",
       "title": "Jeremy Zucker Live in Mumbai – Debut India Tour 2026",
       "category": "theatre",
@@ -41224,35 +41004,6 @@
       ],
       "links": {
         "BookMyShow Plays": "https://in.bookmyshow.com/plays/alibaba-mathu-40-kallaru/et71t1y797"
-      },
-      "first_seen": "2026-12-01"
-    },
-    {
-      "id": "8bf77feceb41",
-      "title": "Adige Bhatta",
-      "category": "comedy",
-      "genres": [
-        "comedy-regional"
-      ],
-      "lang": [
-        "other"
-      ],
-      "city": "Bengaluru",
-      "venue": "Kalagrama: Bengaluru",
-      "date": "2026-12-22",
-      "time": "19:30",
-      "price_from": 150,
-      "url": "https://in.bookmyshow.com/plays/adige-bhatta/ety9701ry5",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-adige-bhatta-0-2026-11-30-t-16-15-45.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Adige Bhatta in Bengaluru on BookMyShow which is a Kannada comedy play",
-      "end": "2026-12-22T21:00",
-      "on_sale": "2026-11-26T14:10",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/adige-bhatta/ety9701ry5"
       },
       "first_seen": "2026-12-01"
     },
@@ -41587,6 +41338,35 @@
       }
     },
     {
+      "id": "2ef2122aa315",
+      "title": "Aamchya Pidhichi Goshtach Vegali",
+      "category": "comedy",
+      "genres": [
+        "comedy-regional"
+      ],
+      "lang": [
+        "marathi"
+      ],
+      "city": "Pune",
+      "venue": "Yashwantrao Chavan Natyagruha: Pune",
+      "date": "2026-12-24",
+      "time": "17:00",
+      "price_from": 400,
+      "url": "https://in.bookmyshow.com/plays/aamchya-pidhichi-goshtach-vegali/ET00496230",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-aamchya-pidhichi-goshtach-vegali-1-2026-10-9-t-20-37-43.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Aamchya Pidhichi Goshtach Vegali in Mumbai on BookMyShow which is a Marathi comedy play",
+      "end": "2026-12-24T19:20",
+      "on_sale": "2026-04-21T00:00",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/aamchya-pidhichi-goshtach-vegali/ET00496230"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
       "id": "0959b607ab06",
       "title": "The Boibhob Show",
       "category": "comedy",
@@ -41610,12 +41390,10 @@
       "end": "2026-12-24T18:30",
       "on_sale": "2023-08-09T04:19",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/vaibhav-sethia-live/ET00366663",
-        "District": "https://www.district.in/events/the-boibhob-show-dec24-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/vaibhav-sethia-live/ET00366663"
       },
       "first_seen": "2026-12-02"
     },
@@ -41722,6 +41500,36 @@
       "links": {
         "District": "https://www.district.in/events/kangra-valley-karnival-2026-buy-tickets"
       }
+    },
+    {
+      "id": "6d8914f60372",
+      "title": "Meghnad Badh Kavya by Michael Madhusudan Dutt",
+      "category": "theatre",
+      "genres": [
+        "drama",
+        "theatre-regional"
+      ],
+      "lang": [
+        "other"
+      ],
+      "city": "Kolkata",
+      "venue": "Kala Mandir Auditorium: Kolkata",
+      "date": "2026-12-24",
+      "time": "18:30",
+      "price_from": 599,
+      "url": "https://in.bookmyshow.com/plays/meghnad-badh-kavya-by-michael-madhusudan-dutt/ET00511946",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-meghnad-badh-kavya-by-michael-madhusudan-dutt-0-2026-8-17-t-0-54-1.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Meghnad Badh Kavya by Michael Madhusudan Dutt in Kolkata on BookMyShow which is a Bengali drama play",
+      "end": "2026-12-24T21:15",
+      "on_sale": "2026-08-11T00:00",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/meghnad-badh-kavya-by-michael-madhusudan-dutt/ET00511946"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "c2d0332ed3e1",
@@ -41927,12 +41735,10 @@
       "end": "2026-12-24T22:15",
       "on_sale": "2026-11-03T15:25",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/secret-santas-regrets-christmas-comedy-show/ET00525209",
-        "District": "https://www.district.in/events/secret-santas-regrets-christmas-comedy-show-dec24-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/secret-santas-regrets-christmas-comedy-show/ET00525209"
       },
       "first_seen": "2026-12-02"
     },
@@ -42085,12 +41891,10 @@
       "end": "2026-12-25T13:30",
       "on_sale": "2026-11-16T10:24",
       "sources": [
-        "BookMyShow Plays",
-        "District"
+        "BookMyShow Plays"
       ],
       "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/nadi-pyasi-thi/et75ly1qb9",
-        "District": "https://www.district.in/events/nadi-pyasi-thi-dec25-2026-buy-tickets"
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/nadi-pyasi-thi/et75ly1qb9"
       },
       "first_seen": "2026-12-02"
     },
@@ -43306,14 +43110,11 @@
       "end": "2026-12-26T01:00",
       "on_sale": "2026-11-20T13:01",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/ministry-of-sound-presents-techno-wali-qawwali/et5zz2w75z",
-        "District": "https://www.district.in/events/-ministry-of-sound-presents-techno-wali-qawwali--dec25-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/ministry-of-sound-presents-techno-wali-qawwali/et5zz2w75z"
       },
-      "organizer": "Vinnys Restaurant Private Limited",
       "first_seen": "2026-12-02"
     },
     {
@@ -43639,7 +43440,7 @@
       "time": "",
       "price_from": null,
       "url": "https://in.bookmyshow.com/events/hahakaar-a-filtercopy-comedy-festival/etg98xy0al",
-      "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-1440,h-288,bg-CCCCCC/etg98xy0al-svalpuhtpv-landscape.jpg",
+      "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-1440,h-288,bg-CCCCCC/etg98xy0al-zjevqflkdg-landscape.jpg",
       "source": "BookMyShow",
       "about": "",
       "sources": [
@@ -43963,6 +43764,35 @@
       "links": {
         "District": "https://www.district.in/events/bacardi-experiences-presents-mandala-music-festival-2026-siliguri-dec26-2026-buy-tickets"
       }
+    },
+    {
+      "id": "5a2a921d3481",
+      "title": "Agatha Christie's Witness for the Prosecution",
+      "category": "theatre",
+      "genres": [
+        "theatre-english"
+      ],
+      "lang": [
+        "english"
+      ],
+      "city": "Bengaluru",
+      "venue": "The Koramangala Club: Bengaluru",
+      "date": "2026-12-26",
+      "time": "15:30",
+      "price_from": 500,
+      "url": "https://in.bookmyshow.com/plays/agatha-christie-s-witness-for-the-prosecution/ET00512180",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-agatha-christie-s-witness-for-the-prosecution-0-2026-8-14-t-14-19-52.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Agatha Christie's Witness for the Prosecution in Bengaluru on BookMyShow which is a English classic play",
+      "end": "2026-12-26T17:30",
+      "on_sale": "2026-08-08T16:18",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/agatha-christie-s-witness-for-the-prosecution/ET00512180"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "775cd35f6339",
@@ -44398,14 +44228,11 @@
       "end": "2026-12-26T23:00",
       "on_sale": "2026-10-09T00:00",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/koti-50-the-biggest-live-concert-in-hyderabad/et6c076i10",
-        "District": "https://www.district.in/events/koti50-kotis-the-biggest-live-concert-in-hyderabad-dec26-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/koti-50-the-biggest-live-concert-in-hyderabad/et6c076i10"
       },
-      "organizer": "MANATO ENTERTAINMENTS",
       "first_seen": "2026-12-02"
     },
     {
@@ -44549,14 +44376,11 @@
       "end": "2026-12-26T21:00",
       "on_sale": "2026-11-28T20:50",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/litjam-bengaluru-year-end-special-jam/et8yrux045",
-        "District": "https://www.district.in/events/litjam-bengaluru-year-end-special-jam-dec26-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/litjam-bengaluru-year-end-special-jam/et8yrux045"
       },
-      "organizer": "Kenkare Prakash Vishwas",
       "first_seen": "2026-12-02"
     },
     {
@@ -45533,12 +45357,10 @@
       "end": "2026-12-26T22:30",
       "on_sale": "2026-10-17T12:40",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/gujarati-ane-by-amit-khuva-standup-comedy/ET00522904",
-        "District": "https://www.district.in/events/gujarati-ane-by-amit-khuva-standup-comedy-vadodarad-dec26-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/gujarati-ane-by-amit-khuva-standup-comedy/ET00522904"
       },
       "first_seen": "2026-12-02"
     },
@@ -45705,6 +45527,34 @@
         "BookMyShow": "https://in.bookmyshow.com/events/tissue-paper-an-english-stand-up-show/ET00522888"
       },
       "first_seen": "2026-12-01"
+    },
+    {
+      "id": "ea88f204a01b",
+      "title": "Tissue Paper - An English Stand Up Show",
+      "category": "comedy",
+      "genres": [
+        "standup",
+        "comedy-english"
+      ],
+      "lang": [
+        "english"
+      ],
+      "city": "Mysuru",
+      "venue": "Kalpa Kshetra: Mysuru",
+      "date": "2026-12-27",
+      "time": "",
+      "price_from": null,
+      "url": "https://in.bookmyshow.com/events/tissue-paper-an-english-stand-up-show/ET00522888",
+      "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-1440,h-288,bg-CCCCCC/et00522888-lphgbwcbwf-landscape.jpg",
+      "source": "BookMyShow",
+      "about": "",
+      "sources": [
+        "BookMyShow"
+      ],
+      "links": {
+        "BookMyShow": "https://in.bookmyshow.com/events/tissue-paper-an-english-stand-up-show/ET00522888"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "1a6803aea38e",
@@ -46786,12 +46636,10 @@
       "end": "2026-12-27T19:15",
       "on_sale": "2025-11-24T15:18",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/rupali-tyagi-live/ET00472316",
-        "District": "https://www.district.in/events/rupali-tyagi-live-dec27-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/rupali-tyagi-live/ET00472316"
       },
       "first_seen": "2026-12-02"
     },
@@ -46851,14 +46699,11 @@
       "end": "2026-12-27T19:30",
       "on_sale": "2023-08-09T04:19",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/vaibhav-sethia-live/ET00366663",
-        "District": "https://www.district.in/events/the-boibhob-show-dec27-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/vaibhav-sethia-live/ET00366663"
       },
-      "organizer": "FOLLOW SPOT PRODUCTIONS PRIVATE LIMITED",
       "first_seen": "2026-12-02"
     },
     {
@@ -46995,6 +46840,35 @@
       "links": {
         "District": "https://www.district.in/events/vivek-kapruwan-live-show-jun21-2026-buy-tickets"
       }
+    },
+    {
+      "id": "728610290974",
+      "title": "SEEGE HALLI PREMA PRASANGA",
+      "category": "comedy",
+      "genres": [
+        "comedy-regional"
+      ],
+      "lang": [
+        "other"
+      ],
+      "city": "Bengaluru",
+      "venue": "Kalagrama (Backside Bangalore University)",
+      "date": "2026-12-27",
+      "time": "18:30",
+      "price_from": 150,
+      "url": "https://in.bookmyshow.com/plays/seege-halli-prema-prasanga/et76g8udvn",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-seege-halli-prema-prasanga-0-2026-11-19-t-16-4-13.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for SEEGE HALLI PREMA PRASANGA in Mumbai on BookMyShow which is a Kannada comedy play",
+      "end": "2026-12-27T20:00",
+      "on_sale": "2026-11-19T10:34",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/seege-halli-prema-prasanga/et76g8udvn"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "f6a7ab223d5e",
@@ -49405,21 +49279,17 @@
       "venue": "Laugh and Vibe Club, Koregaon Park: Pune",
       "date": "2026-12-31",
       "time": "20:45",
-      "price_from": 199,
+      "price_from": null,
       "url": "https://in.bookmyshow.com/events/no-plans-club-new-year-new-me-nah/ET00525444",
       "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-1440,h-288,bg-CCCCCC/et00525444-jsyytlaegc-landscape.jpg",
       "source": "BookMyShow",
       "about": "",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/no-plans-club-new-year-new-me-nah/ET00525444",
-        "District": "https://www.district.in/events/no-plans-club-new-year-new-me-nah-dec31-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/no-plans-club-new-year-new-me-nah/ET00525444"
       },
-      "end": "2026-12-31T22:15",
-      "organizer": "Metazen Digital Private Limited",
       "first_seen": "2026-12-02"
     },
     {
@@ -50051,29 +49921,6 @@
       }
     },
     {
-      "id": "0ee40bab0c27",
-      "title": "ANDHA PYAAR Ft Vivek Samtani & Kaustubh Aggarwal",
-      "category": "comedy",
-      "genres": [],
-      "lang": [],
-      "city": "Ahmedabad",
-      "venue": "HK Hall: Ahmedabad",
-      "date": "2027-01-02",
-      "time": "16:00",
-      "price_from": null,
-      "url": "https://in.bookmyshow.com/events/andha-pyaar-ft-vivek-samtani-kaustubh-aggarwal/ET00522510",
-      "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-1440,h-288,bg-CCCCCC/et00522510-ttudxvjwuu-landscape.jpg",
-      "source": "BookMyShow",
-      "about": "",
-      "sources": [
-        "BookMyShow"
-      ],
-      "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/andha-pyaar-ft-vivek-samtani-kaustubh-aggarwal/ET00522510"
-      },
-      "first_seen": "2026-12-01"
-    },
-    {
       "id": "19703027cdd9",
       "title": "ANDHA PYAAR Ft Vivek Samtani & Kaustubh Aggarwal",
       "category": "comedy",
@@ -50202,35 +50049,6 @@
       }
     },
     {
-      "id": "5a0b9c93bc82",
-      "title": "CHAPTER TWO",
-      "category": "theatre",
-      "genres": [
-        "theatre-english"
-      ],
-      "lang": [
-        "english"
-      ],
-      "city": "Kolkata",
-      "venue": "Kala Mandir Auditorium: Kolkata",
-      "date": "2027-01-02",
-      "time": "18:30",
-      "price_from": 700,
-      "url": "https://in.bookmyshow.com/plays/chapter-two/ET00522301",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-chapter-two-0-2026-10-21-t-16-36-59.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for CHAPTER TWO in Kolkata on BookMyShow which is a English regional play",
-      "end": "2027-01-02T20:30",
-      "on_sale": "2026-10-13T20:07",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/chapter-two/ET00522301"
-      },
-      "first_seen": "2026-12-01"
-    },
-    {
       "id": "c87e60fa062b",
       "title": "ELLAMAE THAMASH THAN",
       "category": "theatre",
@@ -50349,8 +50167,7 @@
       ],
       "lang": [
         "english",
-        "hindi",
-        "hinglish"
+        "hindi"
       ],
       "city": "Mumbai",
       "venue": "Khar Comedy Club: Mumbai",
@@ -50364,12 +50181,10 @@
       "end": "2027-01-02T21:30",
       "on_sale": "2023-08-09T04:19",
       "sources": [
-        "BookMyShow",
-        "Khar Comedy Club"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/vaibhav-sethia-live/ET00366663",
-        "Khar Comedy Club": "https://www.kharcomedyclub.com/#/booking"
+        "BookMyShow": "https://in.bookmyshow.com/events/vaibhav-sethia-live/ET00366663"
       },
       "first_seen": "2026-12-02"
     },
@@ -50988,12 +50803,10 @@
       "end": "2027-01-05T21:30",
       "on_sale": "2026-10-08T14:34",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/english-karaoke-nights/ET00521614",
-        "District": "https://www.district.in/events/english-karaoke-nights-nov2-2026-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/english-karaoke-nights/ET00521614"
       },
       "first_seen": "2026-12-02"
     },
@@ -51069,7 +50882,7 @@
       "venue": "Auda Auditorium: Shela Ahmedabad",
       "date": "2027-01-06",
       "time": "19:00",
-      "price_from": 1299,
+      "price_from": 999,
       "url": "https://in.bookmyshow.com/plays/rajadhiraaj-yatra-krishna-leela-aapke-dwar/ET00473116",
       "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-rajadhiraaj-yatra-krishna-leela-aapke-dwar-0-2026-11-16-t-19-5-1.jpg",
       "source": "BookMyShow Plays",
@@ -51296,6 +51109,36 @@
         "BookMyShow": "https://in.bookmyshow.com/events/daru-badnaam-a-comedy-show-by-inder-sahani/ET00484118"
       },
       "first_seen": "2026-12-01"
+    },
+    {
+      "id": "d829a34fec70",
+      "title": "Naduratriya Pulaka",
+      "category": "theatre",
+      "genres": [
+        "drama",
+        "theatre-regional"
+      ],
+      "lang": [
+        "other"
+      ],
+      "city": "Bengaluru",
+      "venue": "Ranga Shankara: Bengaluru",
+      "date": "2027-01-08",
+      "time": "19:30",
+      "price_from": 250,
+      "url": "https://in.bookmyshow.com/plays/naduratriya-pulaka/ET00490361",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-naduratriya-pulaka-0-2026-3-6-t-5-55-12.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Naduratriya Pulaka in Bengaluru on BookMyShow which is a Kannada drama play",
+      "end": "2027-01-08T21:30",
+      "on_sale": "2026-03-06T00:00",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/naduratriya-pulaka/ET00490361"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "c3fd2991e84f",
@@ -51765,6 +51608,35 @@
         "BookMyShow": "https://in.bookmyshow.com/events/deva-s-musical-tribute-gaana-habba/etin71nr27"
       },
       "first_seen": "2026-12-01"
+    },
+    {
+      "id": "207bfd534465",
+      "title": "Door No.8",
+      "category": "comedy",
+      "genres": [
+        "comedy-regional"
+      ],
+      "lang": [
+        "other"
+      ],
+      "city": "Bengaluru",
+      "venue": "Dr.C Ashwath Kala Bhavana: Bengaluru",
+      "date": "2027-01-09",
+      "time": "19:00",
+      "price_from": 150,
+      "url": "https://in.bookmyshow.com/plays/door-8/et0q8z042t",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-door-8-0-2026-11-19-t-17-10-36.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Door No.8 in Mumbai on BookMyShow which is a Kannada comedy play",
+      "end": "2027-01-09T20:15",
+      "on_sale": "2026-11-19T16:27",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/door-8/et0q8z042t"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "b1e7f931185a",
@@ -53572,6 +53444,29 @@
       "first_seen": "2026-12-01"
     },
     {
+      "id": "8424f64378eb",
+      "title": "Gotilo India Tour ft. Aditya Gadhvi",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Hyderabad",
+      "venue": "Shilpakala Vedika: Hyderabad",
+      "date": "2027-01-16",
+      "time": "",
+      "price_from": null,
+      "url": "https://in.bookmyshow.com/events/gotilo-india-tour-ft-aditya-gadhvi/et44lh41l4",
+      "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-1440,h-288,bg-CCCCCC/et44lh41l4-dctxwdempt-landscape.jpg",
+      "source": "BookMyShow",
+      "about": "",
+      "sources": [
+        "BookMyShow"
+      ],
+      "links": {
+        "BookMyShow": "https://in.bookmyshow.com/events/gotilo-india-tour-ft-aditya-gadhvi/et44lh41l4"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
       "id": "aff36c5b492f",
       "title": "Bismil ki Mehfil - Ahmedabad",
       "category": "music",
@@ -53883,14 +53778,11 @@
       "end": "2027-01-16T19:10",
       "on_sale": "2026-03-09T19:25",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788",
-        "District": "https://www.district.in/events/the-narcissist-standup-comedy-show-jan16-2027-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788"
       },
-      "organizer": "Gigs Live Entertainment Private Limited",
       "first_seen": "2026-12-02"
     },
     {
@@ -54053,14 +53945,11 @@
       "end": "2027-01-16T22:00",
       "on_sale": "2026-08-18T00:00",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/yohani-live-in-concert/ET00513018",
-        "District": "https://www.district.in/events/yohani-live-in-concert-jan16-2027-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/yohani-live-in-concert/ET00513018"
       },
-      "organizer": "VALARINA MARIA ROGERS",
       "first_seen": "2026-12-02"
     },
     {
@@ -54239,12 +54128,10 @@
       "end": "2027-01-16T21:55",
       "on_sale": "2026-08-14T00:00",
       "sources": [
-        "BookMyShow",
-        "NMACC"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/gulaab-ghazals-by-shilpa-rao/ethib55e3j",
-        "NMACC": "https://www.nmacc.com/performing-arts/gulaab-ghazals-by-shilpa-rao/"
+        "BookMyShow": "https://in.bookmyshow.com/events/gulaab-ghazals-by-shilpa-rao/ethib55e3j"
       },
       "first_seen": "2026-12-02"
     },
@@ -54616,12 +54503,10 @@
       "end": "2027-01-17T09:30",
       "on_sale": "2026-09-04T18:03",
       "sources": [
-        "BookMyShow Sports",
-        "District"
+        "BookMyShow Sports"
       ],
       "links": {
-        "BookMyShow Sports": "https://in.bookmyshow.com/sports/india-republic-half-marathon/ET00515736",
-        "District": "https://www.district.in/events/india-republic-half-marathon-jan17-2027-buy-tickets"
+        "BookMyShow Sports": "https://in.bookmyshow.com/sports/india-republic-half-marathon/ET00515736"
       },
       "first_seen": "2026-12-02"
     },
@@ -54814,12 +54699,10 @@
       "end": "2027-01-17T19:10",
       "on_sale": "2026-03-09T19:25",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788",
-        "District": "https://www.district.in/events/the-narcissist-standup-comedy-show-jan17-2027-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788"
       },
       "first_seen": "2026-12-01"
     },
@@ -54852,6 +54735,36 @@
         "BookMyShow": "https://in.bookmyshow.com/events/massive-mohapatra-odia-stand-up-show/ets13mm2l5"
       },
       "first_seen": "2026-12-01"
+    },
+    {
+      "id": "c417a711df9d",
+      "title": "Abanchito Sobdoguchho by Nandikar",
+      "category": "theatre",
+      "genres": [
+        "drama",
+        "theatre-regional"
+      ],
+      "lang": [
+        "other"
+      ],
+      "city": "Kolkata",
+      "venue": "Kala Mandir Auditorium: Kolkata",
+      "date": "2027-01-17",
+      "time": "18:30",
+      "price_from": 299,
+      "url": "https://in.bookmyshow.com/plays/obanchito-golpoguchcho-by-nandikar/ET00509459",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-obanchito-golpoguchcho-by-nandikar-0-2026-8-5-t-12-46-13.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Book tickets online for Abanchito Sobdoguchho by Nandikar in Kolkata on BookMyShow which is a Bengali drama play",
+      "end": "2027-01-17T21:00",
+      "on_sale": "2026-07-28T00:00",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/obanchito-golpoguchcho-by-nandikar/ET00509459"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "508b3c1366fa",
@@ -55843,14 +55756,11 @@
       "end": "2027-01-23T21:10",
       "on_sale": "2026-03-09T19:25",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788",
-        "District": "https://www.district.in/events/the-narcissist-standup-comedy-show-jan23-2027-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788"
       },
-      "organizer": "Gigs Live Entertainment Private Limited",
       "first_seen": "2026-12-02"
     },
     {
@@ -56189,14 +56099,11 @@
       "end": "2027-01-24T19:10",
       "on_sale": "2026-03-09T19:25",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788",
-        "District": "https://www.district.in/events/the-narcissist-standup-comedy-show-jan24-2027-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788"
       },
-      "organizer": "Gigs Live Entertainment Private Limited",
       "first_seen": "2026-12-01"
     },
     {
@@ -57054,14 +56961,11 @@
       "end": "2027-01-30T19:10",
       "on_sale": "2026-03-09T19:25",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788",
-        "District": "https://www.district.in/events/the-narcissist-standup-comedy-show-jan30-2027-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788"
       },
-      "organizer": "Gigs Live Entertainment Private Limited",
       "first_seen": "2026-12-02"
     },
     {
@@ -57149,36 +57053,6 @@
         "BookMyShow": "https://in.bookmyshow.com/events/madhubanti-bagchi-india-tour-this-is-who-we-are/ET00515965"
       },
       "first_seen": "2026-12-01"
-    },
-    {
-      "id": "9424721c292e",
-      "title": "Farewell: An Entropy of Separation",
-      "category": "theatre",
-      "genres": [
-        "drama",
-        "theatre-hindi"
-      ],
-      "lang": [
-        "hindi"
-      ],
-      "city": "Pune",
-      "venue": "Jawaharlal Nehru Memorial Hall: Pune",
-      "date": "2027-01-30",
-      "time": "19:00",
-      "price_from": 499,
-      "url": "https://in.bookmyshow.com/plays/farewell-an-entropy-of-separation/ethdbtp689",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-farewell-an-entropy-of-separation-0-2026-10-3-t-17-46-34.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Farewell: An Entropy of Separation in Delhi-NCR on BookMyShow which is a Hindi drama play",
-      "end": "2027-01-30T21:30",
-      "on_sale": "2026-10-01T00:00",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/farewell-an-entropy-of-separation/ethdbtp689"
-      },
-      "first_seen": "2026-11-27"
     },
     {
       "id": "cc09745bb03b",
@@ -57639,6 +57513,33 @@
       "links": {
         "District": "https://www.district.in/events/the-unity-ultra-run-jan31-2027-buy-tickets"
       }
+    },
+    {
+      "id": "070241191723",
+      "title": "NAMMA CHENNAI JUNIORTHON 5TH EDTION 2027",
+      "category": "sports",
+      "genres": [
+        "running"
+      ],
+      "lang": [],
+      "city": "Chennai",
+      "venue": "SDAT Ground Chetpet: Chennai",
+      "date": "2027-01-31",
+      "time": "08:30",
+      "price_from": 599,
+      "url": "https://in.bookmyshow.com/sports/namma-chennai-juniorthon-5th-edtion-2027/ET00525195",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-namma-chennai-juniorthon-5th-edtion-2027-0-2026-11-3-t-14-55-29.jpg",
+      "source": "BookMyShow Sports",
+      "about": "Book tickets online for NAMMA CHENNAI JUNIORTHON 5TH EDTION 2027, a running sport event happening in Chennai, on BookMyShow.",
+      "end": "2027-01-31T10:30",
+      "on_sale": "2026-11-03T13:16",
+      "sources": [
+        "BookMyShow Sports"
+      ],
+      "links": {
+        "BookMyShow Sports": "https://in.bookmyshow.com/sports/namma-chennai-juniorthon-5th-edtion-2027/ET00525195"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "dde819ed240b",
@@ -58502,14 +58403,11 @@
       "end": "2027-02-06T19:10",
       "on_sale": "2026-03-09T19:25",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788",
-        "District": "https://www.district.in/events/the-narcissist-standup-comedy-show-feb2-2027-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788"
       },
-      "organizer": "Gigs Live Entertainment Private Limited",
       "first_seen": "2026-12-02"
     },
     {
@@ -58663,6 +58561,33 @@
       "links": {
         "District": "https://www.district.in/events/healthon-half-marathon-patna-jan31-2027-buy-tickets"
       }
+    },
+    {
+      "id": "f8ba1fb27cb6",
+      "title": "HARE KRISHNA RUN 2027 - 2nd Edition",
+      "category": "sports",
+      "genres": [
+        "running"
+      ],
+      "lang": [],
+      "city": "Hyderabad",
+      "venue": "Sanjeevaiah Park: Hyderabad",
+      "date": "2027-02-07",
+      "time": "05:00",
+      "price_from": 699,
+      "url": "https://in.bookmyshow.com/sports/hare-krishna-run-2027-2nd-edition/ET00511332",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-hare-krishna-run-2027-2nd-edition-0-2026-8-7-t-10-46-38.jpg",
+      "source": "BookMyShow Sports",
+      "about": "Book tickets online for HARE KRISHNA RUN 2027 - 2nd Edition, a running sport event happening in Hyderabad, on BookMyShow.",
+      "end": "2027-02-07T09:00",
+      "on_sale": "2026-08-07T10:33",
+      "sources": [
+        "BookMyShow Sports"
+      ],
+      "links": {
+        "BookMyShow Sports": "https://in.bookmyshow.com/sports/hare-krishna-run-2027-2nd-edition/ET00511332"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "e39bd54304db",
@@ -58934,12 +58859,10 @@
       "end": "2027-02-07T21:30",
       "on_sale": "2026-10-17T12:40",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/gujarati-ane-by-amit-khuva-standup-comedy/ET00522904",
-        "District": "https://www.district.in/events/gujarati-ane-by-amit-khuva-standup-comedy-ahmedabad-feb7-2027-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/gujarati-ane-by-amit-khuva-standup-comedy/ET00522904"
       },
       "first_seen": "2026-12-02"
     },
@@ -58990,6 +58913,36 @@
       "links": {
         "NMACC": "https://www.nmacc.com/performing-arts/darcy-oake-illusionist/"
       }
+    },
+    {
+      "id": "a1ed10be8a9d",
+      "title": "Noti Binodini's Binodini Opera",
+      "category": "theatre",
+      "genres": [
+        "musical",
+        "theatre-regional"
+      ],
+      "lang": [
+        "other"
+      ],
+      "city": "Kolkata",
+      "venue": "GD Birla Sabhaghar: Kolkata",
+      "date": "2027-02-12",
+      "time": "18:30",
+      "price_from": 299,
+      "url": "https://in.bookmyshow.com/plays/noti-binodinis-binodini-opera/ET00396723",
+      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-noti-binodini-s-binodini-opera-0-2026-5-19-t-11-24-43.jpg",
+      "source": "BookMyShow Plays",
+      "about": "Aparajito presents the Grand Musical Binodini Opera starring Sudipta Chakraborty, the life story of Nati Binodini Das, who ruled the Bengali Theatres in the 18th Century. With actors like Sujan Neel Mukhopadhyay as Gurmukh Rai, Sudipta Chakraborty as Noti Binodini, Padmanabha Dasgupta Kumar Bahadur, Tathagata Choudhury as Amritalal Basu, Abhijit Guja as Girish Chandra to name a few, directed by Abanti Chakraborty…",
+      "end": "2027-02-12T21:00",
+      "on_sale": "2024-11-21T00:00",
+      "sources": [
+        "BookMyShow Plays"
+      ],
+      "links": {
+        "BookMyShow Plays": "https://in.bookmyshow.com/plays/noti-binodinis-binodini-opera/ET00396723"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "e5636e756eef",
@@ -59318,12 +59271,10 @@
       "end": "2027-02-13T20:10",
       "on_sale": "2026-03-09T19:25",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788",
-        "District": "https://www.district.in/events/the-narcissist-standup-comedy-show-feb13-2027-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/standup-comedy/ET00490788"
       },
       "first_seen": "2026-12-02"
     },
@@ -59699,14 +59650,11 @@
       "end": "2027-02-14T17:30",
       "on_sale": "2026-11-13T09:47",
       "sources": [
-        "BookMyShow",
-        "District"
+        "BookMyShow"
       ],
       "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/sabka-katega-valentine-s-special-comedy-show/et9dy69xx4",
-        "District": "https://www.district.in/events/sabka-katega-valentines-special-comedy-show-feb14-2027-buy-tickets"
+        "BookMyShow": "https://in.bookmyshow.com/events/sabka-katega-valentine-s-special-comedy-show/et9dy69xx4"
       },
-      "organizer": "Metazen Digital Private Limited",
       "first_seen": "2026-12-02"
     },
     {
@@ -61035,35 +60983,6 @@
       }
     },
     {
-      "id": "56cfb424ef7e",
-      "title": "Kahaniyan Sunaata Hun",
-      "category": "theatre",
-      "genres": [
-        "theatre-hindi"
-      ],
-      "lang": [
-        "hindi"
-      ],
-      "city": "Jaipur",
-      "venue": "Maharana Pratap Auditorium: Jaipur",
-      "date": "2027-03-06",
-      "time": "19:00",
-      "price_from": 499,
-      "url": "https://in.bookmyshow.com/plays/kahaniyan-sunaata-hun/ET00523421",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-kahaniyan-sunaata-hun-0-2026-10-21-t-19-16-11.jpg",
-      "source": "BookMyShow Plays",
-      "about": "Book tickets online for Kahaniyan Sunaata Hun in Jaipur on BookMyShow which is a Hindi classic play",
-      "end": "2027-03-06T21:00",
-      "on_sale": "2026-10-21T15:27",
-      "sources": [
-        "BookMyShow Plays"
-      ],
-      "links": {
-        "BookMyShow Plays": "https://in.bookmyshow.com/plays/kahaniyan-sunaata-hun/ET00523421"
-      },
-      "first_seen": "2026-11-28"
-    },
-    {
       "id": "238103fe1697",
       "title": "Gautham Govindan Live",
       "category": "comedy",
@@ -61911,36 +61830,6 @@
       "links": {
         "District": "https://www.district.in/events/syed-nadeem-mar6-2027-buy-tickets"
       }
-    },
-    {
-      "id": "afbde7933fb5",
-      "title": "World Women's Day Run - Namma Chennai 2027",
-      "category": "sports",
-      "genres": [
-        "running"
-      ],
-      "lang": [],
-      "city": "Chennai",
-      "venue": "Besant Nagar Beach: Chennai",
-      "date": "2027-03-21",
-      "time": "05:30",
-      "price_from": 599,
-      "url": "https://in.bookmyshow.com/sports/world-women-s-day-run-namma-chennai-2027/ET00517583",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-world-women-s-day-run-namma-chennai-2027-0-2026-9-16-t-14-6-17.jpg",
-      "source": "BookMyShow Sports",
-      "about": "Book tickets online for World Women's Day Run - Namma Chennai 2027, a running sport event happening in Chennai, on BookMyShow.",
-      "end": "2027-03-21T07:30",
-      "on_sale": "2026-09-16T13:20",
-      "sources": [
-        "BookMyShow Sports",
-        "District"
-      ],
-      "links": {
-        "BookMyShow Sports": "https://in.bookmyshow.com/sports/world-women-s-day-run-namma-chennai-2027/ET00517583",
-        "District": "https://www.district.in/events/world-womens-day-run-namma-chennai-2027-mar20-2027-buy-tickets"
-      },
-      "organizer": "Balaji Ramkumar",
-      "first_seen": "2026-12-02"
     },
     {
       "id": "77c791129d33",
