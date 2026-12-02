@@ -81,3 +81,27 @@ def test_movie_pages_for_google():
     assert 'href="/movies/pune/ramayana/"' in ram  # also showing in Pune
     assert "Releasing Fri 4 Dec 2026" in pages["movies/mumbai/eetha/index.html"]
     assert "Coming soon" in pages["movies/mumbai/index.html"]
+
+
+def test_a_film_with_a_subtitle_on_one_platform_is_still_one_film():
+    d = [{"key": "bala369atajanikaanche", "title": "Bala 369: Atajani Kaanche", "lang": ["Telugu"], "url": "d"},
+         {"key": "ramayanathelegendofprincerama", "title": "Ramayana: The Legend of Prince Rama", "lang": ["English"], "url": "d2"}]
+    b = [{"key": "bala369", "title": "Bala 369", "lang": ["Telugu"], "url": "b"},
+         {"key": "ramayana", "title": "Ramayana", "lang": ["Hindi"], "url": "b2"}]
+    out, _ = movies.apply({"movies": []}, {"District": {"Bengaluru": d}})
+    out, _ = movies.apply(out, {"BookMyShow": {"Bengaluru": b}})
+    titles = sorted(m["title"] for m in out["movies"])
+    assert titles == ["Bala 369: Atajani Kaanche", "Ramayana", "Ramayana: The Legend of Prince Rama"]  # a different language is a different film
+    bala = next(m for m in out["movies"] if m["title"].startswith("Bala"))
+    assert set(bala["links"]) == {"District", "BookMyShow"}
+
+
+def test_an_earlier_separate_listing_is_folded_in():
+    d = [{"key": "bala369atajanikaanche", "title": "Bala 369: Atajani Kaanche", "lang": ["Telugu"], "url": "d"}]
+    b = [{"key": "bala369", "title": "Bala 369", "lang": ["Telugu"], "url": "b"}]
+    two = {"movies": [dict(id="x", city="Pune", key="bala369atajanikaanche", title="Bala 369: Atajani Kaanche", lang=["Telugu"],
+                           sources=["District"], links={"District": "d"}, rank={"District": 0}),
+                      dict(id="y", city="Pune", key="bala369", title="Bala 369", lang=["Telugu"],
+                           sources=["BookMyShow"], links={"BookMyShow": "b"}, rank={"BookMyShow": 0})]}
+    out, _ = movies.apply(two, {"BookMyShow": {"Pune": b}})
+    assert [m["title"] for m in out["movies"]] == ["Bala 369: Atajani Kaanche"] and set(out["movies"][0]["links"]) == {"District", "BookMyShow"}

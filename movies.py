@@ -139,6 +139,24 @@ def load():
         return {"movies": []}
 
 
+def _same_film(movies, city, f, source):
+    """The film under a longer or shorter name on the other platform: BookMyShow's "Bala 369" is District's
+    "Bala 369: Atajani Kaanche". Matched only when one title is the other's opening words followed by a subtitle
+    (":", " - "), they share a language where both state one, and the existing entry isn't on this platform yet."""
+    t = (f.get("title") or "").lower()
+    for (c, key), m in movies.items():
+        if c != city or source in m["sources"] or key == f["key"]:
+            continue
+        o = (m.get("title") or "").lower()
+        short, long_ = (t, o) if len(t) < len(o) else (o, t)
+        if len(short) < 4 or not re.match(re.escape(short) + r"\s*(?::|-|–)\s*\S", long_):
+            continue
+        if f.get("lang") and m.get("lang") and not set(f["lang"]) & set(m["lang"]):
+            continue
+        return m
+    return None
+
+
 def apply(current, reads, today=None):
     """Fold this run's reads into the published list. reads: {source: {city: [films]}} for each city read."""
     today = today or date.today().isoformat()
@@ -156,12 +174,17 @@ def apply(current, reads, today=None):
                         m["links"].pop(source, None)
             for rank, f in enumerate(films):
                 m = movies.get((city, f["key"]))
+                alt = _same_film(movies, city, f, source)
+                if alt and (m is None or m["sources"] == [source]):
+                    if m is not None:  # an earlier run listed it separately: fold it in
+                        movies.pop((city, f["key"]))
+                    m = alt
                 if m is None:
                     m = movies[(city, f["key"])] = {
                         "id": f"{slug(city)}-{f['key']}", "city": city, "key": f["key"], "title": f["title"],
                         "sources": [], "links": {}, "rank": {}}
                 if source == "District" or not m.get("image"):
-                    for k in ("title", "image", "cert"):
+                    for k in ("image", "cert") if source != "District" and "District" in m["sources"] else ("title", "image", "cert"):
                         if f.get(k):
                             m[k] = f[k]
                 for k in RICH:
