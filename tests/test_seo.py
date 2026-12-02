@@ -394,3 +394,11 @@ def test_artist_pages_answer_city_questions_and_show_pages_name_the_performer(tm
     show = next(p for p in (tmp_path / "shows").iterdir() if p.name.startswith("darshan-raval-live-in-mumbai"))
     assert '"performer": {"@type": "Person", "name": "Darshan Raval", "url": "https://gigsnshows.com/artists/darshan-raval/"}' in (show / "index.html").read_text()
     assert seo.performer_ld("The Yellow Diary")["@type"] == "PerformingGroup"
+
+
+def test_ended_pages_are_kept_out_of_search():
+    page = '<html lang="en-IN">\n<head>\n<meta charset="utf-8">\n<title>Khalid Live Tickets in Delhi NCR, Sun 13 Dec | gigsnshows</title>\n</head><body><div class="cta"><a class="btn">Get tickets</a></div></body></html>'
+    ended = seo.ended_page(page, "2026-12-14")
+    assert '<meta name="robots" content="noindex, follow">' in ended and ended.count("noindex") == 1
+    assert seo.noindex(ended) == ended  # once only
+    assert "noindex" not in page

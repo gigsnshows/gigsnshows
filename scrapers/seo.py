@@ -44,7 +44,10 @@ SITE = "https://gigsnshows.com"
 SAME_AS = ["https://github.com/gigsnshows/gigsnshows"]  # add the Instagram / LinkedIn pages here once they exist
 MANIFEST = "seo-manifest.json"
 ENDED = "seo-ended.json"  # show page path -> date the show ended; kept for ENDED_KEEP_DAYS
-ENDED_KEEP_DAYS = 90
+# An ended page stays for people who follow an old link, but is kept out of Google ("noindex"): thousands of pages saying
+# "this event has ended" read as thin, low-value pages, and Google judges a site by its pages as a whole.
+NOINDEX = '<meta name="robots" content="noindex, follow">'
+ENDED_KEEP_DAYS = 30
 LASTMOD = "seo-lastmod.json"  # path -> [content hash, date it last really changed]
 CATEGORIES = {  # key -> (url slug, page heading, short label)
     "music": ("music", "Live music", "music"),
@@ -1378,6 +1381,13 @@ def real_lastmod(root, pages, today):
     return out
 
 
+def noindex(html_):
+    """Keep a page out of search results (links on it are still followed)."""
+    if NOINDEX in html_ or "<head>" not in html_:
+        return html_
+    return html_.replace("<head>", "<head>\n" + NOINDEX, 1)
+
+
 def ended_page(html_, today):
     """Turn a show page whose show has gone into an "ended" page: same URL and content, ticket buttons removed, with
     links on to what is on now. The URL keeps the ranking and links it earned instead of becoming a 404."""
@@ -1409,7 +1419,7 @@ def ended_page(html_, today):
         for d in data if isinstance(data, list) else [data]:
             d.pop("offers", None)
         return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
-    return re.sub(r'<script type="application/ld\+json">(.*?)</script>', fix_ld, html_, flags=re.S)
+    return noindex(re.sub(r'<script type="application/ld\+json">(.*?)</script>', fix_ld, html_, flags=re.S))
 
 
 def drop_event_markup(html_):
@@ -1445,11 +1455,11 @@ def keep_ended_pages(root, old, written, live_ids, today):
         page_ = Path(root) / rel
         page_.write_text(ended_page(page_.read_text(), today))
         ended[rel] = today
-    for rel in ended:  # pages ended before Event markup was dropped from them
+    for rel in ended:  # pages ended before Event markup was dropped from them, or before they were kept out of search
         page_ = Path(root) / rel
         if page_.exists():
             text = page_.read_text()
-            cleaned = drop_event_markup(text)
+            cleaned = noindex(drop_event_markup(text))
             if cleaned != text:
                 page_.write_text(cleaned)
     f.write_text(json.dumps(ended, sort_keys=True, indent=0) + "\n")

@@ -1154,6 +1154,8 @@
 
   function track(name, params = {}) {
     if (ANALYTICS_ON) gtag("event", name, params);
+    // ticket clicks also go to our own cookie-free daily totals, by seller, so they're counted for everyone
+    if (name === "ticket_click" && params.platform) count({ e: "ticket:" + String(params.platform).toLowerCase().replace(/[^a-z0-9]+/g, "-") });
   }
   // Our own head-count, for people who decline analytics cookies: no cookie, nothing stored on the device, no address kept
   // (see the privacy page). It is skipped when the browser says Do Not Track / Global Privacy Control, and for the demo mode.
