@@ -586,7 +586,7 @@ def event_ld(show, e):
     if show.image:
         ld["image"] = [show.image]
     if SUMMARY.get(show.id) or show.about:
-        ld["description"] = SUMMARY.get(show.id) or about_excerpt(show.about)
+        ld["description"] = SUMMARY.get(show.id) or about_excerpt(show.about)  # ours whenever a page was written
     if link:
         offer = {"@type": "Offer", "url": link, "priceCurrency": "INR", "availability": "https://schema.org/InStock"}
         if e.get("price_from"):
@@ -643,6 +643,9 @@ def show_summary(show, ctx):
     return " ".join(out)
 
 
+BOILERPLATE = re.compile(r"^Book (?:online )?tickets (?:online )?for .{0,200}? on BookMyShow\b", re.I)  # says nothing about the show
+
+
 def about_excerpt(text, limit=ABOUT_SHOWN):
     """The start of the ticketing site's description, cut at a sentence (or word) end."""
     text = re.sub(r"\s+", " ", text or "").strip()
@@ -679,7 +682,7 @@ def show_page(show, related, hubs="", ctx=None):
 <div class="tags">{tags}</div>
 {hubs}
 <p class="lead">{esc(summary)}</p>
-{f'<p class="src">From the {esc(platform)} listing: {esc(about_excerpt(show.about))}{f""" <a href="{esc(link)}" target="_blank" rel="noopener nofollow">Full details on {esc(platform)}</a>""" if len(show.about) > ABOUT_SHOWN else ""}</p>' if show.about else ''}
+{f'<p class="src">From the {esc(platform)} listing: {esc(about_excerpt(show.about))}{f""" <a href="{esc(link)}" target="_blank" rel="noopener nofollow">Full details on {esc(platform)}</a>""" if len(show.about) > ABOUT_SHOWN else ""}</p>' if show.about and not BOILERPLATE.match(show.about) else ''}
 {f'<p class="upd">Also searched as: {esc(", ".join(aliases))}</p>' if aliases else ''}
 <h2>{'Dates and venues' if len(show.events) > 1 else 'Date and venue'}</h2>
 <ul class="dates">{dates}</ul>

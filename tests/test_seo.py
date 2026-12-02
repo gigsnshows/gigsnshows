@@ -418,3 +418,11 @@ def test_show_page_leads_with_our_own_summary_and_only_an_excerpt_of_the_sellers
     assert long_about.strip() not in h  # only an excerpt of the seller's own copy
     assert "From the BookMyShow listing: A night of songs." in h and "Full details on BookMyShow" in h
     assert '"description": "Kushal Bhanushali performs live' in h  # event data carries our summary
+
+
+def test_a_sellers_boilerplate_is_not_shown():
+    ev = {"id": "e1", "title": "Some Show", "category": "comedy", "city": "Mumbai", "date": "2099-12-27", "venue": "X",
+          "source": "BookMyShow", "url": "https://in.bookmyshow.com/x",
+          "about": "Book online tickets for Some Show in Mumbai on BookMyShow which is a comedy-shows event"}
+    h = seo.show_page(seo.Show("Mumbai", "someshow", [ev]), [], "", {})
+    assert "From the BookMyShow listing" not in h and '<p class="lead">Some Show is a stand-up comedy show in Mumbai' in h
