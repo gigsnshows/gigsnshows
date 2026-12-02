@@ -205,14 +205,23 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
             for url in entry["urls"]:
                 print(f"  {city or '-':10} {cat or 'all':8} {url}")
                 html = get_html(url, src.get("render", False), src.get("wait_ms", 2500),
-                                delay=src.get("crawl_delay", 0))
-                if not html:
-                    continue
+                                delay=src.get("crawl_delay", 0), lean=src.get("lean_listing", False))
                 try:
-                    evs = parser(html, url, src, entry)
+                    evs = parser(html, url, src, entry) if html else []
                 except Exception as exc:  # noqa: BLE001
                     print(f"  ! parser error: {exc}")
                     evs = []
+                if not evs and src.get("render") and src.get("parser", "jsonld") == "jsonld":
+                    # a rendered listing that came back empty is usually a slow or half-loaded page: one more look, waiting longer
+                    print("      nothing on the page; looking again, waiting longer")
+                    html = get_html(url, True, src.get("wait_ms", 2500) * 3, delay=src.get("crawl_delay", 0))
+                    try:
+                        evs = parser(html, url, src, entry) if html else []
+                    except Exception as exc:  # noqa: BLE001
+                        print(f"  ! parser error: {exc}")
+                        evs = []
+                if not html:
+                    continue
                 print(f"      -> {len(evs)} events")
                 if evs:
                     break

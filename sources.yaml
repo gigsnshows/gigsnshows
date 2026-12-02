@@ -104,6 +104,7 @@
   proxy: BMS_PROXY         # on the server's proxied collector, read through the proxy account named by this setting
   parser: jsonld
   render: true
+  lean_listing: true       # through the proxy, try the page without its scripts first: its JSON-LD carries the shows
   url: https://in.bookmyshow.com/explore/{category}-{city}
   # Browser-rendered sources are slow, so they cover the biggest cities only.
   cities: &bms_cities {Mumbai: mumbai, Delhi: national-capital-region-ncr, Bengaluru: bengaluru, Pune: pune,
@@ -127,6 +128,7 @@
   render_details: true
   link_pattern: /plays/
   default_category: theatre
+  detail_days: 3           # a show's page read in the last 3 days isn't read again (saves proxy data and time)
   url: https://in.bookmyshow.com/explore/plays-{city}
   cities: *bms_cities
 
@@ -140,6 +142,7 @@
   render_details: true
   link_pattern: /sports/
   default_category: sports
+  detail_days: 3           # a show's page read in the last 3 days isn't read again (saves proxy data and time)
   url: https://in.bookmyshow.com/explore/sports-{city}
   cities: *bms_cities
 
@@ -191,6 +194,7 @@
   parser: bms_movies
   runs_on: [mac]            # refuses cloud servers, like BookMyShow's other pages
   proxy: BMS_PROXY
+  proxy_every_hours: 20     # through the paid proxy, once a day is enough for films
   render: true              # the page adds more films as it scrolls
   crawl_delay: 10
   url: https://in.bookmyshow.com/explore/movies-{city}

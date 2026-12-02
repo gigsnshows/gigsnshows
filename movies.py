@@ -196,6 +196,10 @@ def read_sources(sources, where, get_html, only=None, set_proxy=None):
             proxy = os.environ.get(src["proxy"])
             if not proxy:
                 continue
+            every = src.get("proxy_every_hours")  # films change slowly: through the paid proxy, read them less often
+            if every and not only and not _due(src["name"], every):
+                print(f"\n{src['name']}  (read through the proxy at most every {every} hours; not due yet)")
+                continue
         elif not only and where not in runs_on:
             print(f"\n{src['name']}  (skipped here on {where}; read on {' and '.join(runs_on)})")
             continue
@@ -216,6 +220,25 @@ def read_sources(sources, where, get_html, only=None, set_proxy=None):
             if set_proxy:
                 set_proxy(None)
     return reads
+
+
+LAST_READ = Path.home() / ".gns-last-read.json"  # when this machine last read each source (for proxy_every_hours)
+
+
+def _due(name, hours, now=None):
+    now = now or datetime.now(timezone.utc)
+    try:
+        last = json.loads(LAST_READ.read_text())
+    except (OSError, ValueError):
+        last = {}
+    if name in last and (now - datetime.fromisoformat(last[name])).total_seconds() < hours * 3600 - 1800:
+        return False
+    last[name] = now.isoformat(timespec="seconds")
+    try:
+        LAST_READ.write_text(json.dumps(last))
+    except OSError:
+        pass
+    return True
 
 
 def run(sources, where, get_html, dry_run=False, remerge=False, only=None, set_proxy=None):

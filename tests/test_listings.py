@@ -425,3 +425,32 @@ def test_a_short_read_keeps_the_earlier_shows(monkeypatch):
     assert run.short_reads(collected, ["BookMyShow", "Tiny"]) == {"BookMyShow": (219, 805.0)}
     collected = [{"source": "BookMyShow"}] * 700
     assert run.short_reads(collected, ["BookMyShow"]) == {}
+
+
+def test_a_show_page_read_recently_is_reused_not_read_again(monkeypatch, tmp_path):
+    from scrapers import parsers
+    monkeypatch.setattr(parsers, "BMS_PAGES", tmp_path / "pages.json")
+    monkeypatch.setattr(parsers, "_visited", set())
+    page = """<html><head><script type="application/ld+json">{"@context":"https://schema.org","@type":"TheaterEvent","name":"Hamlet",
+    "startDate":"2099-01-05T19:30","location":{"@type":"Place","name":"NCPA","address":{"addressLocality":"Mumbai"}},
+    "url":"https://in.bookmyshow.com/plays/hamlet/ET00000001"}</script></head></html>"""
+    reads = []
+    monkeypatch.setattr(parsers, "get_html", lambda url, *a, **k: reads.append(url) or page)
+    listing = '<a href="https://in.bookmyshow.com/plays/hamlet/ET00000001">Hamlet</a>'
+    src = {"name": "BookMyShow Plays", "link_pattern": "/plays/", "detail_days": 3, "default_category": "theatre"}
+    entry = {"city": "Mumbai", "category": None}
+    first = parsers.parse_detail_pages(listing, "https://in.bookmyshow.com/explore/plays-mumbai", src, entry)
+    parsers._visited.clear()
+    again = parsers.parse_detail_pages(listing, "https://in.bookmyshow.com/explore/plays-mumbai", src, entry)
+    assert len(reads) == 1 and [e["title"] for e in first] == [e["title"] for e in again] == ["Hamlet"]
+    assert (tmp_path / "pages-details.json").exists()
+
+
+def test_films_through_the_proxy_at_most_once_a_day(monkeypatch, tmp_path):
+    import movies
+    from datetime import datetime, timedelta, timezone
+    monkeypatch.setattr(movies, "LAST_READ", tmp_path / "last.json")
+    t = datetime(2026, 12, 2, 7, tzinfo=timezone.utc)
+    assert movies._due("BookMyShow Movies", 20, t)
+    assert not movies._due("BookMyShow Movies", 20, t + timedelta(hours=8))
+    assert movies._due("BookMyShow Movies", 20, t + timedelta(hours=24))

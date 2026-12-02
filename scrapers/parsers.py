@@ -67,8 +67,19 @@ def parse_detail_pages(html, page_url, src, entry):
     limit = src.get("max_pages", 60)
     print(f"      {len(links)} new event links found" + (f", reading first {limit}" if len(links) > limit else ""))
     out = []
+    keep_days = src.get("detail_days", 0)  # a show's page read within this many days isn't read again; its shows are reused
+    memory = _detail_memory() if keep_days else {}
+    today = date.today()
+    reused = 0
     for link in links[:limit]:
         _visited.add(link)
+        seen = memory.get(link)
+        if seen and (today - date.fromisoformat(seen["t"])).days < keep_days:
+            evs = [e for e in seen["e"] if e.get("date", "") >= today.isoformat()]
+            _returned.update(i for i in (_page_id(e["url"]) for e in evs) if i)
+            out.extend(evs)
+            reused += 1
+            continue
         page = get_html(link, src.get("render_details", False), src.get("wait_ms", 2500), scroll=False,
                         delay=src.get("crawl_delay", 0), lean=True)
         if not page:
@@ -78,8 +89,36 @@ def parse_detail_pages(html, page_url, src, entry):
             ev = meta_event(page, src["name"], entry.get("city"), entry.get("category"), link,
                             default=src.get("default_category"))
             evs = [ev] if ev else []
+        if keep_days and evs:
+            memory[link] = {"t": today.isoformat(), "e": evs}
         out.extend(evs)
+    if keep_days:
+        if reused:
+            print(f"      {reused} of these read in the last {keep_days} days; their shows reused")
+        _save_detail_memory(memory)
     return out
+
+
+# Shows read off BookMyShow's event pages (plays, sports), kept next to the sitemap's memory: a page read in the last few days
+# (`detail_days` in sources.yaml) isn't read again, which saves most of the proxy data and time. Pages not read for two weeks go.
+def _detail_path():
+    return BMS_PAGES.with_name(BMS_PAGES.stem + "-details.json")
+
+
+def _detail_memory():
+    try:
+        return json.loads(_detail_path().read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def _save_detail_memory(memory):
+    cutoff = (date.today() - timedelta(days=14)).isoformat()
+    try:
+        _detail_path().write_text(json.dumps({u: v for u, v in memory.items() if v["t"] >= cutoff},
+                                             ensure_ascii=False, separators=(",", ":")))
+    except OSError as exc:
+        print(f"      ! couldn't save {_detail_path().name}: {exc}")
 
 
 # ---------------------------------------------------------------- district.in

@@ -170,9 +170,10 @@ def reset_browser():
 
 def render(url, wait_ms=2500, scroll=True, lean=False):
     """Load a page in headless Chromium and return the rendered HTML.
-    lean: a single event's own page, read only for its event data. Through the proxy, such a page is loaded without
-    its scripts first (a fraction of the data), and in full only if that lacks the event data. Listing pages always
-    load in full: BookMyShow adds most of a listing's shows with scripts as the page scrolls."""
+    lean: a page read only for the event data written into it (an event's own page, or a listing whose shows are all in
+    its JSON-LD). Through the proxy, such a page is loaded without its scripts first (a fraction of the data), and in
+    full only if that lacks the event data. Other listing pages load in full: BookMyShow adds their shows with scripts
+    as the page scrolls."""
     if PROXY and lean:
         html = _render(url, wait_ms, scroll, lean=True)
         if _has_event_data(html):
@@ -199,10 +200,15 @@ def _render(url, wait_ms=2500, scroll=True, lean=False):
         try:
             page.goto(url, wait_until="domcontentloaded", timeout=45000)
             page.wait_for_timeout(300 if lean else wait_ms)  # nothing to wait for when no scripts run
-            if scroll and not lean:  # trigger lazy-loaded rows on listing pages
-                for _ in range(4):
-                    page.mouse.wheel(0, 2000)
-                    page.wait_for_timeout(500)
+            if scroll and not lean:  # trigger lazy-loaded rows on listing pages: scroll to the end until nothing more appears
+                height = 0
+                for _ in range(10):
+                    page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                    page.wait_for_timeout(700)
+                    now = page.evaluate("document.body.scrollHeight")
+                    if now == height:
+                        break
+                    height = now
             return page.content()
         finally:
             context.close()
