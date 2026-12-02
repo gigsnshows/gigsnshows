@@ -158,6 +158,24 @@ def short_reads(collected, ran):
     return out
 
 
+REPORTS = ROOT / "data" / "collect-report"
+
+
+def write_report(report):
+    """What this machine read from BookMyShow on this run, city by city, and the proxy data it used, kept in the repo
+    (data/collect-report/<machine>.json) so the server's proxied trial can be compared with the Mac from anywhere,
+    without logging in to either. Counts only, no show data."""
+    REPORTS.mkdir(parents=True, exist_ok=True)
+    path = REPORTS / f"{WHERE}.json"
+    try:
+        old = json.loads(path.read_text())
+    except (OSError, ValueError):
+        old = {}
+    runs = ([{"at": now_iso(), "sources": report,
+              "proxy_mb": round(sum(r.get("proxy_mb", 0) for r in report.values()), 1)}] + old.get("runs", []))[:9]
+    path.write_text(json.dumps({"machine": WHERE, "runs": runs}, indent=1, ensure_ascii=False))
+
+
 def main(dry_run=False, only=None, remerge=False, refilter=False):
     sources = yaml.safe_load((ROOT / "sources.yaml").read_text())
     # While the proxied collector is on trial (no source lists "proxy" in its runs_on yet), it only reports what it
@@ -170,6 +188,10 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
         parsers.BMS_PAGES = Path.home() / ".gns-bms-pages-trial.json"
     today = date.today().isoformat()
     collected, failed, ran = [], {}, []  # failed: source -> cities whose pages all came back empty; ran: sources read
+    if remerge and dry_run:  # a trial run that lost the race to upload: its report went with the reset, and it has nothing to merge
+        print("Trial run: nothing to merge.")
+        return
+    report = {}  # BookMyShow sources: what this machine read, city by city, and the proxy data it took (see write_report)
     if remerge:
         fresh = json.loads(FRESH.read_text())
         collected, failed, ran = fresh["events"], {k: set(v) for k, v in fresh["failed"].items()}, fresh.get("ran", [])
@@ -226,6 +248,10 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
                 if evs:
                     break
             collected.extend(evs)
+            if src.get("proxy"):
+                r = report.setdefault(src["name"], {"total": 0, "cities": {}})
+                r["total"] += len(evs)
+                r["cities"][city or "-"] = r["cities"].get(city or "-", 0) + len(evs)
             tried.add(city)
             if evs:
                 ok.add(city)
@@ -234,9 +260,12 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
         base.set_proxy(None)
         if proxy:
             print(f"  proxy data used: {(base.PROXY_BYTES - used_before) / 1e6:.1f} MB")
+            report.setdefault(src["name"], {"total": 0, "cities": {}})["proxy_mb"] = round((base.PROXY_BYTES - used_before) / 1e6, 1)
         if "cities" in src and ok and tried - ok:
             failed[src["name"]] = tried - ok
             print(f"  (no results for {', '.join(sorted(tried - ok))}; keeping their earlier shows)")
+    if report and not remerge and not refilter and not only:
+        write_report(report)
     if not remerge and not refilter and not dry_run:
         FRESH.write_text(json.dumps({"events": collected, "failed": {k: sorted(v) for k, v in failed.items()}, "ran": ran},
                                     ensure_ascii=False))

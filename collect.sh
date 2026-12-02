@@ -63,10 +63,12 @@ for a in json.load(sys.stdin).get("Answer", []):
     # on the Mac) would be lost by the reset below, and the reader would start again from nothing next time.
     local MEMORY=data/district_pages.json; [ "$COLLECTOR" = mac ] && MEMORY="${GNS_BMS_PAGES:-data/bms_pages.json}"  # (outside the clone when GNS_BMS_PAGES is set)
     local KEEP; KEEP="$(mktemp)"; cp "$MEMORY" "$KEEP" 2>/dev/null || : > "$KEEP"
+    local REPORT=data/collect-report/$COLLECTOR.json KEEPR; KEEPR="$(mktemp)"; cp "$REPORT" "$KEEPR" 2>/dev/null || : > "$KEEPR"  # this run's BookMyShow counts
     net remote fetch main
     git reset --quiet --hard FETCH_HEAD
     git clean -fdq
     [ -s "$KEEP" ] && cp "$KEEP" "$MEMORY"; rm -f "$KEEP"
+    [ -s "$KEEPR" ] && mkdir -p data/collect-report && cp "$KEEPR" "$REPORT"; rm -f "$KEEPR"
     "$PYTHON" run.py --remerge
   done
   return 1

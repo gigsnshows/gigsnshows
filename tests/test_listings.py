@@ -454,3 +454,15 @@ def test_films_through_the_proxy_at_most_once_a_day(monkeypatch, tmp_path):
     assert movies._due("BookMyShow Movies", 20, t)
     assert not movies._due("BookMyShow Movies", 20, t + timedelta(hours=8))
     assert movies._due("BookMyShow Movies", 20, t + timedelta(hours=24))
+
+
+def test_each_machine_keeps_a_short_report_of_what_it_read_from_bookmyshow(monkeypatch, tmp_path):
+    import json
+    import run
+    monkeypatch.setattr(run, "REPORTS", tmp_path)
+    monkeypatch.setattr(run, "WHERE", "proxy")
+    for i in range(11):
+        run.write_report({"BookMyShow Plays": {"total": 200 + i, "cities": {"Mumbai": 80}, "proxy_mb": 12.5}})
+    r = json.loads((tmp_path / "proxy.json").read_text())
+    assert r["machine"] == "proxy" and len(r["runs"]) == 9  # the last nine runs, newest first
+    assert r["runs"][0]["sources"]["BookMyShow Plays"]["total"] == 210 and r["runs"][0]["proxy_mb"] == 12.5
