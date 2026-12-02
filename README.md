@@ -184,4 +184,8 @@ advance booking, with genres, languages, certificate, running time, release date
 `explore/movies-<city>` (read on the Mac) adds its link to the same films and any film District doesn't have. The same
 film on both is matched by title, ignoring case, punctuation and format notes. Each run replaces a platform's films
 for the cities it read; a short read only adds. The site shows them in the Movies tab (Now showing, Coming soon, by
-language) and an "In cinemas" row on the home page; they stay out of the dated rows (Tonight, This weekend).
+language) and an "In cinemas" row on the home page; they stay out of the dated rows (Tonight, This weekend). Search finds
+them by title, genre, language or city ("movie", "film" or "cinema" lists them all). For search engines,
+`scrapers/seo_movies.py` writes a page per film per city (`movies/<city>/<film>/`, with Movie markup, FAQs and a link to
+each platform), a page per city (`movies/<city>/`) and `movies/`, all in the sitemap; a film's page goes when no
+platform lists it in that city any more.

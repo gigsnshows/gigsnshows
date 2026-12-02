@@ -33,6 +33,11 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import quote, urlencode
 
+try:
+    from . import seo_movies
+except ImportError:  # run as a plain module
+    import seo_movies
+
 from .genres import catalog
 
 SITE = "https://gigsnshows.com"
@@ -1545,6 +1550,19 @@ def write(events, root, today=None):
     ins = insights_page(shows, venues, today_d)
     if ins:
         out["insights/index.html"] = ins
+
+    # films in cinemas (data/movies.json): a page per film per city, a page per city, and one for all of them
+    try:
+        film_list = json.loads((root / "data" / "movies.json").read_text()).get("movies", [])
+    except (OSError, ValueError):
+        film_list = []
+    out.update(seo_movies.write_pages(film_list, str(today)[:10], {
+        "page": page, "esc": esc, "slug": slug, "clip": clip, "img_tag": img_tag, "thumb": thumb, "faq_html": faq_html,
+        "faq_ld": faq_ld, "breadcrumb_ld": breadcrumb_ld, "SITE": SITE}))
+    for mcity in {m["city"] for m in film_list}:  # link each city's movies from its live-shows page
+        key = f"{slug(mcity)}/index.html"
+        if key in out and f"movies/{slug(mcity)}/index.html" in out:
+            out[key] = out[key].replace('<div class="cta">', f'<p class="upd"><a href="/movies/{slug(mcity)}/">Movies showing in {esc(mcity)}</a></p><div class="cta">', 1)
 
     lastmod = real_lastmod(root, out, str(today)[:10])
     urls = [("", "1.0"), ("cities/", "0.7"), ("about/", "0.5")] + [(p[:-len("index.html")], sitemap_priority(p)) for p in sorted(out) if not p.startswith(("cities/", "about/"))]

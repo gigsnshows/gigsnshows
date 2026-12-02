@@ -61,3 +61,23 @@ def test_a_short_read_only_adds():
     out, _ = movies.apply({"movies": []}, {"District": {"Mumbai": many}})
     out, report = movies.apply(out, {"District": {"Mumbai": many[:2]}})
     assert len(out["movies"]) == 10 and report[("District", "Mumbai")][2] is True
+
+
+def test_movie_pages_for_google():
+    from scrapers import seo
+    reads = {"District": {"Mumbai": movies.parse_district(district_page(), "mumbai"),
+                          "Pune": movies.parse_district(district_page(), "pune")[:1]},
+             "BookMyShow": {"Mumbai": movies.parse_bms(BMS_PAGE, "mumbai")}}
+    out, _ = movies.apply({"movies": []}, reads, today="2026-12-02")
+    pages = seo.seo_movies.write_pages(out["movies"], "2026-12-02", {
+        "page": seo.page, "esc": seo.esc, "slug": seo.slug, "clip": seo.clip, "img_tag": seo.img_tag, "thumb": seo.thumb,
+        "faq_html": seo.faq_html, "faq_ld": seo.faq_ld, "breadcrumb_ld": seo.breadcrumb_ld, "SITE": seo.SITE})
+    assert {"movies/index.html", "movies/mumbai/index.html", "movies/pune/index.html",
+            "movies/mumbai/ramayana/index.html", "movies/mumbai/eetha/index.html"} <= set(pages)
+    ram = pages["movies/mumbai/ramayana/index.html"]
+    assert "<title>Ramayana (Hindi) movie tickets in Mumbai | gigsnshows</title>" in ram
+    assert '"@type": "Movie"' in ram and '"duration": "PT3H15M"' in ram and '"contentRating": "U"' in ram
+    assert "Book on District" in ram and "Book on BookMyShow" in ram
+    assert 'href="/movies/pune/ramayana/"' in ram  # also showing in Pune
+    assert "Releasing Fri 4 Dec 2026" in pages["movies/mumbai/eetha/index.html"]
+    assert "Coming soon" in pages["movies/mumbai/index.html"]
