@@ -625,6 +625,7 @@ def show_summary(show, ctx):
     sellers = list(dict.fromkeys(link_for(e)[1] for e in show.events))
     out = []
     who = f"{artist} performs live in {show.city}" if artist and artist.lower() != show.title.lower() and artist.lower() in show.title.lower() else f"{title} is a {kind} in {show.city}"
+    genres = [g for g in genres if g.lower().rstrip("s") not in kind]  # not "a musical (Musicals)"
     if genres and not artist:
         who += f" ({human_list(genres)})"
     out.append(f"{who}, at {where}, on {human_days(show.events)}.")
