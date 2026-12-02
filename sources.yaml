@@ -99,7 +99,7 @@
     - {url: https://www.nmacc.com/sitemap.xml, city: Mumbai}
 
 - name: BookMyShow
-  runs_on: [mac]            # refuses cloud servers (GitHub and AWS alike)
+  runs_on: [proxy]          # refuses cloud servers (GitHub and AWS alike), so the server reads it through an Indian home-broadband proxy (BMS_PROXY); the Mac read it until 3 Dec 2026
   crawl_delay: 10          # BookMyShow's robots.txt asks for 10s between requests
   proxy: BMS_PROXY         # on the server's proxied collector, read through the proxy account named by this setting
   parser: jsonld
@@ -119,7 +119,7 @@
 # So these read the listing page for links, then pull the real event data
 # (a *TheaterEvent/SportsEvent node) off each individual event page instead.
 - name: BookMyShow Plays
-  runs_on: [mac]
+  runs_on: [proxy]
   warmup: https://in.bookmyshow.com/            # refuses cloud servers (GitHub and AWS alike)
   crawl_delay: 10          # BookMyShow's robots.txt asks for 10s between requests
   proxy: BMS_PROXY         # on the server's proxied collector, read through the proxy account named by this setting
@@ -133,7 +133,7 @@
   cities: *bms_cities
 
 - name: BookMyShow Sports
-  runs_on: [mac]
+  runs_on: [proxy]
   warmup: https://in.bookmyshow.com/            # refuses cloud servers (GitHub and AWS alike)
   crawl_delay: 10          # BookMyShow's robots.txt asks for 10s between requests
   proxy: BMS_PROXY         # on the server's proxied collector, read through the proxy account named by this setting
@@ -150,7 +150,7 @@
 # concert-like ones as well; see parse_bms_sitemap in scrapers/parsers.py. Same source name, so they're labelled BookMyShow.
 - name: BookMyShow
   parser: bms_sitemap
-  runs_on: [mac]
+  runs_on: [proxy]
   render: true
   render_details: true
   wait_ms: 3000
@@ -192,7 +192,7 @@
   movies: true
   platform: BookMyShow
   parser: bms_movies
-  runs_on: [mac]            # refuses cloud servers, like BookMyShow's other pages
+  runs_on: [proxy]          # refuses cloud servers, like BookMyShow's other pages: read through the proxy
   proxy: BMS_PROXY
   proxy_every_hours: 20     # through the paid proxy, once a day is enough for films
   render: true              # the page adds more films as it scrolls
