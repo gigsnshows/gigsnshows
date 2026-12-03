@@ -1,9 +1,9 @@
 {
  "coverage": {
   "BookMyShow": {
-   "at": "2026-12-02T11:17:50Z",
+   "at": "2026-12-03T03:54:13Z",
    "listed": 6197,
-   "unread": 0,
+   "unread": 42,
    "watched_unread": 0
   },
   "District": {
@@ -16,12 +16,11 @@
  "sources": {
   "BookMyShow": {
    "by": "mac",
-   "count": 827,
+   "count": 877,
    "failed_cities": [],
-   "last_ok": "2026-12-02T11:17:50Z",
-   "last_run": "2026-12-02T11:17:50Z",
+   "last_ok": "2026-12-03T03:54:13Z",
+   "last_run": "2026-12-03T03:54:13Z",
    "recent": [
-    1116,
     1092,
     914,
     956,
@@ -34,19 +33,24 @@
     809,
     803,
     803,
-    827
+    827,
+    877
    ]
   },
   "BookMyShow Plays": {
    "by": "mac",
-   "count": 269,
+   "count": 153,
    "failed_cities": [
-    "Goa"
+    "Bengaluru",
+    "Chandigarh",
+    "Delhi",
+    "Goa",
+    "Kolkata",
+    "Pune"
    ],
-   "last_ok": "2026-12-02T11:17:50Z",
-   "last_run": "2026-12-02T11:17:50Z",
+   "last_ok": "2026-12-03T03:54:13Z",
+   "last_run": "2026-12-03T03:54:13Z",
    "recent": [
-    108,
     226,
     110,
     210,
@@ -59,19 +63,23 @@
     258,
     254,
     257,
-    269
+    269,
+    153
    ]
   },
   "BookMyShow Sports": {
    "by": "mac",
-   "count": 107,
+   "count": 78,
    "failed_cities": [
-    "Goa"
+    "Ahmedabad",
+    "Chandigarh",
+    "Goa",
+    "Hyderabad",
+    "Jaipur"
    ],
-   "last_ok": "2026-12-02T11:17:50Z",
-   "last_run": "2026-12-02T11:17:50Z",
+   "last_ok": "2026-12-03T03:54:13Z",
+   "last_run": "2026-12-03T03:54:13Z",
    "recent": [
-    26,
     93,
     8,
     88,
@@ -84,7 +92,8 @@
     96,
     101,
     97,
-    107
+    107,
+    78
    ]
   },
   "District": {
@@ -300,10 +309,9 @@
   }
  },
  "total": {
-  "at": "2026-12-02T12:32:23Z",
-  "count": 2418,
+  "at": "2026-12-03T03:54:13Z",
+  "count": 2367,
   "recent": [
-   2363,
    2116,
    2110,
    2127,
@@ -322,8 +330,9 @@
    2331,
    2352,
    2395,
-   2418
+   2418,
+   2367
   ]
  },
- "updated_at": "2026-12-02T12:32:23Z"
+ "updated_at": "2026-12-03T03:54:13Z"
 }
