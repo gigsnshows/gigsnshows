@@ -4347,17 +4347,11 @@
     }
     const out = e.target.closest("a.art-link, a.body");
     if (out && out.closest(".tile.movie")) return;  // a film's tile is a plain link to its ticketing site
-    if (out) {
+    if (out) {  // one tap to book: a show's tile opens its ticket page, on phones and computers alike
       const tray = out.closest("[data-tray]");
-      const id = out.closest(".tile").dataset.id;
+      const ev = eventById(out.closest(".tile").dataset.id);
       track("open_show", { row: tray?.dataset.tray || "unknown" });
-      if (e.metaKey || e.ctrlKey || e.shiftKey) {  // opening the ticket page in a new tab on purpose
-        const ev = eventById(id);
-        if (ev) { track("ticket_click", { platform: (ev.sources || [ev.source])[0], item_name: ev.title }); remember(ev, WEIGHT.ticket); }
-        return;
-      }
-      e.preventDefault();
-      openViewer([...(tray || document).querySelectorAll(".tile")].map(t => t.dataset.id), id, tray?.dataset.tray || "card");
+      if (ev) { track("ticket_click", { platform: (ev.sources || [ev.source])[0], item_name: ev.title }); remember(ev, WEIGHT.ticket); }
       return;
     }
     if (e.target.closest("[data-swipe]")) {
