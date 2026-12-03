@@ -230,8 +230,10 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
                 print(f"  {city or '-':10} {cat or 'all':8} {url}")
                 html = get_html(url, src.get("render", False), src.get("wait_ms", 2500),
                                 delay=src.get("crawl_delay", 0), lean=src.get("lean_listing", False))
+                if not html and src.get("parser") == "bms_sitemap":  # one more try at BookMyShow's page index before falling back on memory
+                    html = get_html(url, src.get("render", False), src.get("wait_ms", 2500) * 2, delay=src.get("crawl_delay", 0))
                 try:
-                    evs = parser(html, url, src, entry) if html else []
+                    evs = parser(html, url, src, entry) if html or src.get("parser") == "bms_sitemap" else []
                 except Exception as exc:  # noqa: BLE001
                     print(f"  ! parser error: {exc}")
                     evs = []
@@ -244,7 +246,7 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
                     except Exception as exc:  # noqa: BLE001
                         print(f"  ! parser error: {exc}")
                         evs = []
-                if not html:
+                if not html and not evs:
                     continue
                 print(f"      -> {len(evs)} events")
                 if evs:

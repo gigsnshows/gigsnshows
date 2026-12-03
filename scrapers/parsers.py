@@ -336,6 +336,12 @@ def parse_bms_sitemap(html, page_url, src, entry):
         memory = {}
     today = date.today()
     others = set(_returned)  # pages the city listings already returned this run
+    if "<loc>" not in (html or ""):
+        # The index itself didn't load (the 3 Dec 07:00 run through the proxy got nothing back): read nothing new, change
+        # nothing remembered, and still return the shows already known, so they don't drop out of this run.
+        print("      the page index didn't load; using the shows already remembered")
+        return [{**e, "url": u} for u, v in memory.items() if _page_id(u) not in others
+                for e in v["e"] if e["date"] >= today.isoformat()]
     watch = [w.lower() for w in src.get("watch", [])]
     todo = []
     for url in re.findall(r"<loc>\s*(.*?)\s*</loc>", html):

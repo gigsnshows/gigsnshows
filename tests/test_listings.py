@@ -466,3 +466,16 @@ def test_each_machine_keeps_a_short_report_of_what_it_read_from_bookmyshow(monke
     r = json.loads((tmp_path / "proxy.json").read_text())
     assert r["machine"] == "proxy" and len(r["runs"]) == 9  # the last nine runs, newest first
     assert r["runs"][0]["sources"]["BookMyShow Plays"]["total"] == 210 and r["runs"][0]["proxy_mb"] == 12.5
+
+
+def test_bookmyshow_index_that_fails_to_load_still_gives_the_remembered_shows(monkeypatch, tmp_path):
+    import json
+    from scrapers import parsers
+    mem = tmp_path / "pages.json"
+    url = "https://in.bookmyshow.com/events/arijit-singh-live/ET00000009"
+    mem.write_text(json.dumps({url: {"t": "2099-01-01", "v": parsers.BMS_RULES,
+                                     "e": [{"title": "Arijit Singh Live", "date": "2099-02-01", "city": "Pune"}]}}))
+    monkeypatch.setattr(parsers, "BMS_PAGES", mem)
+    out = parsers.parse_bms_sitemap("", "https://in.bookmyshow.com/sitemap/events-synopsis.xml", {"name": "BookMyShow"}, {})
+    assert [e["title"] for e in out] == ["Arijit Singh Live"] and out[0]["url"] == url
+    assert url in json.loads(mem.read_text())  # nothing forgotten
