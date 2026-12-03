@@ -540,7 +540,7 @@ def page(title, desc, path, body, extra_head="", image=None, ld=None, noindex=Fa
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(url)}">
-{'<meta name="robots" content="noindex">' if noindex else ''}
+{'<meta name="robots" content="noindex">' if noindex else '<meta name="robots" content="max-image-preview:large">'}
 <meta property="og:site_name" content="gigsnshows">
 <meta property="og:locale" content="en_IN">
 <meta property="og:type" content="website">
@@ -567,13 +567,18 @@ def page(title, desc, path, body, extra_head="", image=None, ld=None, noindex=Fa
 
 
 SUMMARY = {}  # show id -> our own summary of it, set while its page is written (for its event data)
+ARTIST_PAGE = set()  # show ids whose performer has an artist page
 PERFORMER = {}  # show id -> artist name, set while a site is being written (from the artist pages' matching)
 GROUP_WORDS = re.compile(r"^the\b|\b(band|project|collective|orchestra|trio|quartet|ensemble|choir|crew|brothers|sisters)\b", re.I)
 
 
-def performer_ld(name):
-    """Who performs, for search engines and AI assistants: a person, or a group when the name says so."""
-    return {"@type": "PerformingGroup" if GROUP_WORDS.search(name) else "Person", "name": name, "url": f"{SITE}/{artist_path(name)}"}
+def performer_ld(name, page=True):
+    """Who performs, for search engines and AI assistants: a person, or a group when the name says so. Linked to their
+    artist page when they have one."""
+    ld = {"@type": "PerformingGroup" if GROUP_WORDS.search(name) else "Person", "name": name}
+    if page:
+        ld["url"] = f"{SITE}/{artist_path(name)}"
+    return ld
 
 
 def event_ld(show, e):
@@ -585,7 +590,7 @@ def event_ld(show, e):
                        "address": {"@type": "PostalAddress", "addressLocality": e["city"], "addressCountry": "IN"}},
           "url": f"{SITE}/{show.path}"}
     if show.id in PERFORMER:
-        ld["performer"] = performer_ld(PERFORMER[show.id])
+        ld["performer"] = performer_ld(PERFORMER[show.id], page=show.id in ARTIST_PAGE)
     if e.get("end") and e.get("time") and e["end"] > f"{e['date']}T{e['time']}":
         ld["endDate"] = e["end"] + ":00+05:30"  # only when the ticketing site states it
     if e.get("organizer") and e.get("organizer_url"):
@@ -1168,6 +1173,31 @@ def artist_groups(shows):
     return groups
 
 
+NAMED_BY = re.compile(r"(?:\bft\.?|\bfeat\.?|\bfeaturing|\bby)\s+(.+)$", re.I)
+
+
+def named_performers(shows, known):
+    """Performers of music and comedy shows with no artist page: only where the title names them after "ft.", "feat.",
+    "featuring" or "by" ("PRACTICE - A Standup Comedy Show by Manik Mahna"), as a person's full name of 2-4 words.
+    For search engines' event data; nothing is guessed from a bare title."""
+    out = {}
+    for s in shows:
+        if s.id in known or s.category not in ("music", "comedy") or NOT_THE_ARTIST.search(s.title):
+            continue
+        m = NAMED_BY.search(s.title)
+        if not m or re.search(r"&|,|\band\b", m.group(1), re.I):  # several performers: not one name to give
+            continue
+        tail = m.group(1)
+        names = [n for n in artist_candidates(s.title) if n.lower() in tail.lower()]
+        if len(names) != 1 or not 2 <= len(names[0].split()) <= 4 or names[0].lower().startswith("the ") or "'" in names[0] or " aka" in names[0].lower():
+            continue
+        after = tail[tail.lower().index(names[0].lower()) + len(names[0]):]
+        if re.match(r"\s+[a-z]", after):  # the name runs on ("Sonu Ishteyak khan"): not sure where it ends
+            continue
+        out[s.id] = names[0]
+    return out
+
+
 def artist_path(name):
     return f"artists/{slug(name)}/"
 
@@ -1479,10 +1509,29 @@ def real_lastmod(root, pages, today):
     return out
 
 
+THIN_HUB = 3  # a city, category or day page listing fewer shows than this is kept out of Google
+
+
+def thin_hubs(pages):
+    """City, category and day pages (mumbai/, mumbai/music/, jammu/this-weekend/) that list fewer than THIN_HUB shows:
+    near-empty pages that Google counts against the site as a whole. They stay on the site for anyone who browses to
+    them, kept out of search and the sitemap. Show, film, artist and venue pages have their own rules."""
+    out = set()
+    for path, html_ in pages.items():
+        if path.startswith(("shows/", "movies/", "artists/", "tour/", "cities/", "about/", "insights/")) or "/venue/" in path:
+            continue
+        if path.count("/") > 2 or path == "index.html":
+            continue
+        if len(set(re.findall(r'href="/shows/([^"/]+)/', html_))) < THIN_HUB:
+            out.add(path)
+    return out
+
+
 def noindex(html_):
     """Keep a page out of search results (links on it are still followed)."""
     if NOINDEX in html_ or "<head>" not in html_:
         return html_
+    html_ = html_.replace('<meta name="robots" content="max-image-preview:large">\n', "")
     return html_.replace("<head>", "<head>\n" + NOINDEX, 1)
 
 
@@ -1578,11 +1627,14 @@ def write(events, root, today=None):
     artists = artist_groups(shows)
     ARTISTS_LIVE = bool(artists)
     PERFORMER.clear()
+    ARTIST_PAGE.clear()
     artist_of = {}
     for aname, agroup in artists.items():
         for a_show in agroup:
             artist_of.setdefault(a_show.id, aname)
     PERFORMER.update(artist_of)
+    ARTIST_PAGE.update(artist_of)
+    PERFORMER.update(named_performers(shows, artist_of))
     for s in shows:
         related = [r for r in shows if r.city == s.city and r.category == s.category and r.id != s.id]
         related.sort(key=lambda r: abs((datetime.strptime(r.first["date"], "%Y-%m-%d") - datetime.strptime(s.first["date"], "%Y-%m-%d")).days))
@@ -1683,12 +1735,25 @@ def write(events, root, today=None):
         if key in out and f"movies/{slug(mcity)}/index.html" in out:
             out[key] = out[key].replace('<div class="cta">', f'<p class="upd"><a href="/movies/{slug(mcity)}/">Movies showing in {esc(mcity)}</a></p><div class="cta">', 1)
 
+    thin = thin_hubs(out)
+    for p_ in thin:
+        out[p_] = noindex(out[p_])
     lastmod = real_lastmod(root, out, str(today)[:10])
-    urls = [("", "1.0"), ("cities/", "0.7"), ("about/", "0.5")] + [(p[:-len("index.html")], sitemap_priority(p)) for p in sorted(out) if not p.startswith(("cities/", "about/"))]
+    urls = [("", "1.0"), ("cities/", "0.7"), ("about/", "0.5")] + [(p[:-len("index.html")], sitemap_priority(p)) for p in sorted(out)
+                                                                     if not p.startswith(("cities/", "about/")) and p not in thin]
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap += [f"<url><loc>{SITE}/{u}</loc><lastmod>{lastmod.get(u, today)}</lastmod><priority>{pr}</priority></url>" for u, pr in urls]
     sitemap.append("</urlset>")
-    out_files = {"sitemap.xml": "\n".join(sitemap) + "\n",
+    # The same URLs again, one file per kind of page, to submit to Search Console beside sitemap.xml: its report then
+    # says how many of each kind Google has indexed (shows, movies, artists, cities and the rest).
+    kinds = {"shows": ("shows/",), "movies": ("movies/",), "artists": ("artists/", "tour/")}
+    def kind_of(u):
+        return next((k for k, pre in kinds.items() if u.startswith(pre)), "pages")
+    by_kind = defaultdict(list)
+    for u, pr in urls:
+        by_kind[kind_of(u)].append(f"<url><loc>{SITE}/{u}</loc><lastmod>{lastmod.get(u, today)}</lastmod><priority>{pr}</priority></url>")
+    part_files = {f"sitemap-{k}.xml": "\n".join([sitemap[0], sitemap[1], *v, "</urlset>"]) + "\n" for k, v in by_kind.items()}
+    out_files = {"sitemap.xml": "\n".join(sitemap) + "\n", **part_files,
                  "robots.txt": robots_txt(), "llms.txt": llms_txt(events, shows, by_city, today_d, set(out))}
     inject_home_intro(root, len(shows), len(by_city) - ("Unknown" in by_city), seller_names(events), today_d)
 

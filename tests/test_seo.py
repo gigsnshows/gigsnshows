@@ -113,7 +113,8 @@ def test_lastmod_moves_only_when_a_page_really_changes(tmp_path):
     sm = (tmp_path / "sitemap.xml").read_text()
     show = [u for u in re.findall(r"<loc>([^<]*/shows/[^<]*)</loc><lastmod>([^<]*)", sm)]
     assert show and all(d == "2026-10-20" for _, d in show)
-    seo.write(evs + [ev(3, "Show Three", "2026-11-22", city="Delhi")], tmp_path, "2026-10-23")   # Delhi gains a show
+    delhi = [ev(3 + i, f"Delhi Gig {i}", f"2026-11-2{i}", city="Delhi") for i in range(3)]
+    seo.write(evs + delhi, tmp_path, "2026-10-23")   # Delhi gets its first shows
     sm = (tmp_path / "sitemap.xml").read_text()
     assert re.search(r"/delhi/</loc><lastmod>2026-10-23", sm)
     assert re.search(r"/shows/show-one-[0-9a-f]+/</loc><lastmod>2026-10-20", sm)
@@ -427,3 +428,13 @@ def test_a_sellers_boilerplate_is_not_shown():
           "about": "Book online tickets for Some Show in Mumbai on BookMyShow which is a comedy-shows event"}
     h = seo.show_page(seo.Show("Mumbai", "someshow", [ev]), [], "", {})
     assert "From the BookMyShow listing" not in h
+
+
+def test_city_and_category_pages_with_under_three_shows_stay_out_of_google(tmp_path):
+    evs = [ev(i, f"Gig {i}", f"2026-11-1{i}") for i in range(3)] + [ev(9, "Lone Gig", "2026-11-20", city="Jammu")]
+    seo.write(evs, tmp_path, "2026-10-23")
+    sm = (tmp_path / "sitemap.xml").read_text()
+    assert "/mumbai/</loc>" in sm and "/jammu/</loc>" not in sm
+    assert '<meta name="robots" content="noindex, follow">' in (tmp_path / "jammu" / "index.html").read_text()
+    m = (tmp_path / "mumbai" / "index.html").read_text()
+    assert "noindex" not in m and 'content="max-image-preview:large"' in m
