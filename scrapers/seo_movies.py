@@ -51,7 +51,12 @@ def langs_text(m):
 
 
 def platforms(m):
-    return [p for p in PLATFORM_ORDER if p in m.get("links", {})] + [p for p in m.get("links", {}) if p not in PLATFORM_ORDER]
+    """The sites selling a film, in an order that gives each half the films: neither is always first."""
+    links = m.get("links", {})
+    order = [p for p in PLATFORM_ORDER if p in links] + [p for p in links if p not in PLATFORM_ORDER]
+    if len(order) > 1 and sum(map(ord, m.get("key", ""))) % 2:
+        order = order[1:] + order[:1]
+    return order
 
 
 def film_faq(m, city, today):

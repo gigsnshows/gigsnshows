@@ -2119,20 +2119,28 @@
     const d = new Date(m.release + "T12:00:00");
     return `Releasing ${fmtDay.format(d)} ${fmtDate.format(d)}`;
   }
-  // Where a film's tile sends people when both sites sell it: District lists far more films in every city (it has
-  // 530 of the 570), so it's first; the BookMyShow button stays beside it.
-  const MOVIE_PREF = ["District", "BookMyShow"];
-  // "236 shows today · from ₹92", from District's own page for the film in this city (read once a day)
+  // When both sites sell a film, its tile sends people to one or the other, half and half: each visit gets a coin toss,
+  // and within the visit each film goes to the site its id and the toss pick. Both buttons always show.
+  const MOVIE_TOSS = Math.random() < 0.5 ? 0 : 1;
+  function movieOrder(m) {
+    const sources = (m.sources || []).slice();
+    if (sources.length < 2) return sources;
+    let h = 0;
+    for (const ch of String(m.id)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    const first = (h + MOVIE_TOSS) % 2 ? "BookMyShow" : "District";
+    return sources.sort((a, b) => (b === first) - (a === first));
+  }
+  // "District: 236 shows today · from ₹92", from District's own page for the film in this city (read once a day)
   function showtimesText(m) {
     const st = m.showtimes;
     if (!st || !st.shows || !st.date) return "";
     const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" });
     if (st.date < today) return "";
     const when = st.date === today ? "today" : `on ${fmtDay.format(new Date(st.date + "T12:00:00"))} ${fmtDate.format(new Date(st.date + "T12:00:00"))}`;
-    return `${st.shows} show${st.shows > 1 ? "s" : ""} ${when}` + (st.from ? ` · from ₹${Number(st.from).toLocaleString("en-IN")}` : "");
+    return `District: ${st.shows} show${st.shows > 1 ? "s" : ""} ${when}` + (st.from ? ` · from ₹${Number(st.from).toLocaleString("en-IN")}` : "");
   }
   function renderMovieTile(m) {
-    const sources = (m.sources || []).slice().sort((a, b) => MOVIE_PREF.indexOf(a) - MOVIE_PREF.indexOf(b));
+    const sources = movieOrder(m);
     const href = m.links[sources[0]] || "#";
     const pic = m.image ? `<picture>${m.cover ? `<source media="(min-width: 641px)" srcset="${esc(sized(m.cover, 480))}">` : ""}${imgTag(m.image, 400)}</picture>` : "";
     const langs = m.lang || [];
@@ -2177,7 +2185,13 @@
     const b = ev.target.closest("[data-movie-lang]");
     if (b) { movieLang = b.dataset.movieLang; renderMovies(); refreshArrows(); return; }
     const a = ev.target.closest(".tile.movie a");
-    if (a) track("movie_click", { platform: a.dataset.movieBook || "tile", city: state.city });
+    if (a) {
+      const tile = a.closest(".tile.movie");
+      const film = moviesData.find(m => m.id === tile.dataset.movie);
+      const platform = a.dataset.movieBook || (film ? movieOrder(film)[0] : "");
+      track("movie_click", { platform: platform || "tile", city: state.city });
+      if (platform) count({ e: "ticket:" + platform.toLowerCase() + "-movies" });  // our own totals: how clicks split between the sites
+    }
   });
 
   function renderTile(e) {

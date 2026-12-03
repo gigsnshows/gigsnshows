@@ -252,7 +252,8 @@ def read_sources(sources, where, get_html, only=None, set_proxy=None):
             if not proxy:
                 continue
             every = src.get("proxy_every_hours")  # films change slowly: through the paid proxy, read them less often
-            if every and not only and not _due(src["name"], every):
+            # (keyed ".live": the proxy's trial runs, which published nothing, had used up the daily slot of 3 Dec)
+            if every and not only and not _due(src["name"] + ".live", every):
                 print(f"\n{src['name']}  (read through the proxy at most every {every} hours; not due yet)")
                 continue
         elif not only and where not in runs_on:
