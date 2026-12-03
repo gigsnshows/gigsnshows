@@ -105,3 +105,33 @@ def test_an_earlier_separate_listing_is_folded_in():
                            sources=["BookMyShow"], links={"BookMyShow": "b"}, rank={"BookMyShow": 0})]}
     out, _ = movies.apply(two, {"BookMyShow": {"Pune": b}})
     assert [m["title"] for m in out["movies"]] == ["Bala 369: Atajani Kaanche"] and set(out["movies"][0]["links"]) == {"District", "BookMyShow"}
+
+
+def test_district_film_page_gives_todays_shows_cinemas_and_lowest_price():
+    sess = lambda t, p: {"showDate": "2026-12-03", "showTimeText": t, "areas": [{"price": p}, {"price": p + 100}]}  # noqa: E731
+    data = {"props": {"pageProps": {"data": {"serverState": {"movieSessions": {"x": {
+        "meta": {"selectedShowDate": "2026-12-03", "minTicketPrice": 92},
+        "arrangedSessions": [{"data": {"name": "PVR Kurla"}, "sessions": [sess("02:40 PM", 130), sess("06:00 PM", 150)]},
+                             {"data": {"name": "INOX Nariman"}, "sessions": [sess("09:00 PM", 92)]},
+                             {"data": {"name": "Closed"}, "sessions": []}]}}}}}}}
+    html = f'<script id="__NEXT_DATA__" type="application/json">{json.dumps(data)}</script>'
+    assert movies.parse_district_showtimes(html) == {"date": "2026-12-03", "shows": 3, "cinemas": 2, "from": 92}
+    assert movies.parse_district_showtimes("<html></html>") is None
+
+
+def test_showtimes_are_kept_between_daily_reads():
+    f = {"key": "ramayana", "title": "Ramayana", "url": "d", "showtimes": {"date": "2026-12-03", "shows": 236, "cinemas": 70, "from": 92}}
+    out, _ = movies.apply({"movies": []}, {"District": {"Mumbai": [f]}})
+    out, _ = movies.apply(out, {"District": {"Mumbai": [{k: v for k, v in f.items() if k != "showtimes"}]}})
+    assert out["movies"][0]["showtimes"]["shows"] == 236
+
+
+def test_film_page_says_how_many_shows_and_from_what_price_on_district():
+    from scrapers import seo
+    films = movies.parse_district(district_page(), "mumbai")
+    films[0]["showtimes"] = {"date": "2026-12-02", "shows": 236, "cinemas": 70, "from": 92}
+    out, _ = movies.apply({"movies": []}, {"District": {"Mumbai": films}}, today="2026-12-02")
+    pages = seo.seo_movies.write_pages(out["movies"], "2026-12-02", {
+        "page": seo.page, "esc": seo.esc, "slug": seo.slug, "clip": seo.clip, "img_tag": seo.img_tag, "thumb": seo.thumb,
+        "faq_html": seo.faq_html, "faq_ld": seo.faq_ld, "breadcrumb_ld": seo.breadcrumb_ld, "SITE": seo.SITE})
+    assert "On District today: 236 shows at 70 cinemas, tickets from ₹92." in pages["movies/mumbai/ramayana/index.html"]

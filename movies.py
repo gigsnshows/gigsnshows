@@ -88,6 +88,38 @@ def parse_district(html, city):
     return out
 
 
+def parse_district_showtimes(html):
+    """A District film page in one city: its shows on the first date it has them (today, or the release date for a
+    film opening soon), the cinemas showing it then, and the lowest ticket price. None if the page has no sessions."""
+    data = _next_data(html)
+    if not data:
+        return None
+    sessions = ((((data.get("props") or {}).get("pageProps") or {}).get("data") or {}).get("serverState") or {}).get("movieSessions") or {}
+    for m in sessions.values():
+        cinemas = [c for c in (m.get("arrangedSessions") or []) if c.get("sessions")]
+        if not cinemas:
+            continue
+        meta = m.get("meta") or {}
+        prices = [a.get("price") for c in cinemas for x in c["sessions"] for a in (x.get("areas") or []) if a.get("price")]
+        low = meta.get("minTicketPrice") or (min(prices) if prices else None)
+        return {"date": meta.get("selectedShowDate") or cinemas[0]["sessions"][0].get("showDate"),
+                "shows": sum(len(c["sessions"]) for c in cinemas), "cinemas": len(cinemas),
+                "from": int(low) if low else None}
+    return None
+
+
+def add_district_showtimes(films, get_html, delay=0):
+    """Read each District film's own page for its shows and lowest price (films keep these as "showtimes")."""
+    got = 0
+    for f in films:
+        html = get_html(f["url"], False, 0, delay=delay)
+        st = parse_district_showtimes(html) if html else None
+        if st:
+            f["showtimes"] = st
+            got += 1
+    return got
+
+
 # ---------------------------------------------------------------- BookMyShow
 
 CERT = re.compile(r"^(U|UA|A|S|U/A|UA\d+\+|A\d+\+)$")
@@ -127,7 +159,7 @@ def parse_bms(html, city):
 
 
 PARSERS = {"district_movies": parse_district, "bms_movies": parse_bms}
-RICH = ("cover", "formats", "genres", "runtime", "release", "about", "trailer")  # only District states these
+RICH = ("cover", "formats", "genres", "runtime", "release", "about", "trailer", "showtimes")  # only District states these
 
 
 # ---------------------------------------------------------------- merging
@@ -226,7 +258,9 @@ def read_sources(sources, where, get_html, only=None, set_proxy=None):
         elif not only and where not in runs_on:
             print(f"\n{src['name']}  (skipped here on {where}; read on {' and '.join(runs_on)})")
             continue
-        print(f"\n{src['name']}  (movies)")
+        every = src.get("showtimes_every_hours")  # each film's own page, for its shows and prices: a slower read, once a day
+        showtimes = bool(every) and (bool(only) or _due(src["name"] + " showtimes", every))
+        print(f"\n{src['name']}  (movies{', with showtimes' if showtimes else ''})")
         parse = PARSERS[src["parser"]]
         platform = src.get("platform", src["name"])
         if set_proxy:
@@ -236,7 +270,11 @@ def read_sources(sources, where, get_html, only=None, set_proxy=None):
                 url = src["url"].format(city=city_slug)
                 html = get_html(url, src.get("render", False), src.get("wait_ms", 2500), delay=src.get("crawl_delay", 0))
                 films = parse(html, city_slug) if html else []
-                print(f"  {city}: {len(films)} films")
+                if films and showtimes:
+                    n = add_district_showtimes(films, get_html, src.get("crawl_delay", 0))
+                    print(f"  {city}: {len(films)} films, showtimes for {n}")
+                else:
+                    print(f"  {city}: {len(films)} films")
                 if films:
                     reads.setdefault(platform, {})[city] = films
         finally:

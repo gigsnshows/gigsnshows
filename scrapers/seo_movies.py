@@ -92,6 +92,12 @@ def write_pages(movies, today, h):
             book = "".join(f'<a class="btn{"" if i == 0 else " alt"}" data-ticket="{esc(p)}" href="{esc(m["links"][p])}" target="_blank" rel="noopener nofollow">Book on {esc(p)}</a>'
                            for i, p in enumerate(platforms(m)))
             facts = " · ".join(x for x in [m.get("cert"), langs_text(m), runtime_text(m.get("runtime"))] if x)
+            st = m.get("showtimes") or {}
+            on_district = ""
+            if st.get("shows") and st.get("date", "") >= today and "District" in m.get("links", {}):
+                day = "today" if st["date"] == today else f"on {nice_date(st['date'])}"
+                on_district = (f"On District {day}: {st['shows']} show{'s' if st['shows'] > 1 else ''} at {st['cinemas']} "
+                               f"cinema{'s' if st['cinemas'] > 1 else ''}" + (f", tickets from ₹{int(st['from']):,}" if st.get("from") else "") + ".")
             tags = "".join(f'<span class="tag">{esc(g)}</span>' for g in (m.get("genres") or [])[:4])
             others = sorted((o for o in by_film[m["key"]] if o["city"] != city), key=lambda o: o["city"])
             elsewhere = "".join(f'<li><a href="/movies/{slug(o["city"])}/{film_slug(o, slug)}/">{esc(o["title"])} in {esc(o["city"])}</a></li>' for o in others[:20])
@@ -105,6 +111,7 @@ def write_pages(movies, today, h):
 <h1>{esc(m['title'])} <small>movie tickets in {esc(city)}</small></h1>
 <p class="meta">{esc(status(m, today))}{' · ' + esc(facts) if facts else ''}</p>
 <div class="tags">{tags}</div>
+{f'<p class="lead">{esc(on_district)}</p>' if on_district else ''}
 {f'<p class="lead">{esc(m["about"])}</p>' if m.get('about') else ''}
 {trailer}
 <div class="cta">{book}

@@ -879,7 +879,7 @@
   .tile.movie .book { display: flex; gap: 4px; margin-left: auto; }
   .tile.movie .book-on { text-decoration: none; font-size: 0.68rem; font-weight: 600; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-2); white-space: nowrap; }
   .tile.movie .book-on:hover { color: var(--ink); border-color: var(--ink-3); }
-  @media (min-width: 641px) { .shelf .tile.movie .venue { display: none; } }
+  @media (min-width: 641px) { .shelf .tile.movie .venue:not(.st) { display: none; } }
   .tile.movie .foot, .tile.movie .book { min-width: 0; }
   .tile.movie .meta { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   @media (max-width: 640px) {
@@ -2122,6 +2122,15 @@
   // Where a film's tile sends people when both sites sell it: District lists far more films in every city (it has
   // 530 of the 570), so it's first; the BookMyShow button stays beside it.
   const MOVIE_PREF = ["District", "BookMyShow"];
+  // "236 shows today · from ₹92", from District's own page for the film in this city (read once a day)
+  function showtimesText(m) {
+    const st = m.showtimes;
+    if (!st || !st.shows || !st.date) return "";
+    const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" });
+    if (st.date < today) return "";
+    const when = st.date === today ? "today" : `on ${fmtDay.format(new Date(st.date + "T12:00:00"))} ${fmtDate.format(new Date(st.date + "T12:00:00"))}`;
+    return `${st.shows} show${st.shows > 1 ? "s" : ""} ${when}` + (st.from ? ` · from ₹${Number(st.from).toLocaleString("en-IN")}` : "");
+  }
   function renderMovieTile(m) {
     const sources = (m.sources || []).slice().sort((a, b) => MOVIE_PREF.indexOf(a) - MOVIE_PREF.indexOf(b));
     const href = m.links[sources[0]] || "#";
@@ -2137,7 +2146,7 @@
       </div>
       <a class="body" href="${esc(href)}" target="_blank" rel="noopener">
         <p class="name">${esc(m.title)}</p>
-        <p class="venue">${esc((m.genres || []).slice(0, 3).join(", "))}</p>
+        ${showtimesText(m) ? `<p class="venue st">${esc(showtimesText(m))}</p>` : `<p class="venue">${esc((m.genres || []).slice(0, 3).join(", "))}</p>`}
       </a>
       <div class="foot"><span class="meta">${esc(meta)}</span><span class="book">${book}</span></div>
     </div>`;
