@@ -880,7 +880,13 @@
   .tile.movie .book-on { text-decoration: none; font-size: 0.68rem; font-weight: 600; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-2); white-space: nowrap; }
   .tile.movie .book-on:hover { color: var(--ink); border-color: var(--ink-3); }
   @media (min-width: 641px) { .shelf .tile.movie .venue { display: none; } }
-  @media (max-width: 640px) { .tile.movie .book { display: none; } }
+  .tile.movie .foot, .tile.movie .book { min-width: 0; }
+  .tile.movie .meta { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  @media (max-width: 640px) {
+    .tile.movie .foot { flex-direction: column; align-items: flex-start; }
+    .tile.movie .book { margin-left: 0; flex-wrap: wrap; max-width: 100%; }
+    .tile.movie .book-on { font-size: 0.62rem; padding: 2px 6px; }
+  }
 
   /* ---------- light / dark toggle ---------- */
   @media (max-width: 720px) { .bar-right .theme-btn { display: none; } }
@@ -2113,8 +2119,11 @@
     const d = new Date(m.release + "T12:00:00");
     return `Releasing ${fmtDay.format(d)} ${fmtDate.format(d)}`;
   }
+  // Where a film's tile sends people when both sites sell it: District lists far more films in every city (it has
+  // 530 of the 570), so it's first; the BookMyShow button stays beside it.
+  const MOVIE_PREF = ["District", "BookMyShow"];
   function renderMovieTile(m) {
-    const sources = m.sources || [];
+    const sources = (m.sources || []).slice().sort((a, b) => MOVIE_PREF.indexOf(a) - MOVIE_PREF.indexOf(b));
     const href = m.links[sources[0]] || "#";
     const pic = m.image ? `<picture>${m.cover ? `<source media="(min-width: 641px)" srcset="${esc(sized(m.cover, 480))}">` : ""}${imgTag(m.image, 400)}</picture>` : "";
     const langs = m.lang || [];
@@ -4335,6 +4344,7 @@
       return;
     }
     const out = e.target.closest("a.art-link, a.body");
+    if (out && out.closest(".tile.movie")) return;  // a film's tile is a plain link to its ticketing site
     if (out) {
       const tray = out.closest("[data-tray]");
       const id = out.closest(".tile").dataset.id;
