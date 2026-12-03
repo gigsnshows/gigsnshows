@@ -156,7 +156,8 @@
   wait_ms: 3000
   crawl_delay: 10          # BookMyShow's robots.txt asks for 10s between requests
   proxy: BMS_PROXY         # on the server's proxied collector, read through the proxy account named by this setting
-  max_pages: 150           # pages read per run (about 15 s each), well-known acts first; remembered in data/bms_pages.json
+  max_pages: 400           # pages read per run (about 15 s each), well-known acts first; remembered on the server. 400 while
+                           # the server's memory catches up with the Mac's (Dec 2026); 150 is enough once it has
   watch: *watch
   urls:
     - {url: https://in.bookmyshow.com/sitemap/events-synopsis.xml, city: Mumbai}

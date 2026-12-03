@@ -138,6 +138,9 @@ def dedupe(events):
 
 SHORT_READ = "all cities (short read)"
 SHORT_SHARE = 0.5  # under half the usual count is a short read
+# BookMyShow moved from the Mac to the server on 3 Dec; the server's memory of BookMyShow's pages is still filling up
+# (it read 426 shows against the Mac's usual 821), so until it does, anything under 80% of usual keeps the earlier shows.
+SOURCE_SHORT_SHARE = {"BookMyShow": 0.8}
 
 
 def short_reads(collected, ran):
@@ -153,7 +156,8 @@ def short_reads(collected, ran):
         if len(base) < 3 or name not in got:  # nothing at all is handled as "no fresh results" below
             continue
         usual = statistics.median(base)
-        if usual >= 20 and got[name] < SHORT_SHARE * usual:
+        share = SOURCE_SHORT_SHARE.get(name, SHORT_SHARE)
+        if usual >= 20 and got[name] < share * usual:
             out[name] = (got[name], usual)
     return out
 
