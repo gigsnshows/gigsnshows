@@ -199,7 +199,12 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
         collected, failed, ran = fresh["events"], {k: set(v) for k, v in fresh["failed"].items()}, fresh.get("ran", [])
 
     if not refilter:  # films in cinemas: their own list (data/movies.json), one entry per film per city
-        movies.run(sources, WHERE, get_html, dry_run=dry_run, remerge=remerge, only=only, set_proxy=base.set_proxy)
+        used_before = base.PROXY_BYTES
+        reads = movies.run(sources, WHERE, get_html, dry_run=dry_run, remerge=remerge, only=only, set_proxy=base.set_proxy)
+        bms = (reads or {}).get("BookMyShow") if not remerge else None
+        if bms and base.PROXY_BYTES > used_before:  # in the BookMyShow report too: films by city and the proxy data they took
+            report["BookMyShow Movies"] = {"total": sum(len(v) for v in bms.values()), "cities": {c: len(v) for c, v in bms.items()},
+                                           "proxy_mb": round((base.PROXY_BYTES - used_before) / 1e6, 1)}
     sources = [s for s in sources if not s.get("movies")]
     for src in [] if (remerge or refilter) else sources:  # --refilter reads nothing: it re-applies today's rules to the listings already published
         if only and only.lower() not in src["name"].lower():

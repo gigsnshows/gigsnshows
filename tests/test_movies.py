@@ -135,3 +135,18 @@ def test_film_page_says_how_many_shows_and_from_what_price_on_district():
         "page": seo.page, "esc": seo.esc, "slug": seo.slug, "clip": seo.clip, "img_tag": seo.img_tag, "thumb": seo.thumb,
         "faq_html": seo.faq_html, "faq_ld": seo.faq_ld, "breadcrumb_ld": seo.breadcrumb_ld, "SITE": seo.SITE})
     assert "On District today: 236 shows at 70 cinemas, tickets from ₹92." in pages["movies/mumbai/ramayana/index.html"]
+
+
+def test_bookmyshow_language_pages_add_the_films_its_city_page_leaves_out(monkeypatch):
+    monkeypatch.setattr(movies, "load", lambda: {"movies": [
+        {"city": "Mumbai", "sources": ["District"], "lang": ["Hindi"]}, {"city": "Mumbai", "sources": ["District"], "lang": ["Hindi", "Marathi"]},
+        {"city": "Mumbai", "sources": ["District"], "lang": ["Marathi"]}, {"city": "Mumbai", "sources": ["District"], "lang": ["Korean"]}]})
+    assert movies.city_languages("Mumbai") == ["hindi", "marathi"]  # Korean has one film only
+    card = lambda slug, et, t: f'<a href="https://in.bookmyshow.com/movies/mumbai/{slug}/{et}"><img alt="{t}" src="x"></a>'  # noqa: E731
+    pages = {"https://in.bookmyshow.com/explore/movies-mumbai": card("ramayana", "ET00000001", "Ramayana"),
+             "https://in.bookmyshow.com/explore/movies-mumbai?languages=hindi": card("ramayana", "ET00000001", "Ramayana") + card("yeh-prem-mol-liya", "ET00000002", "Yeh Prem Mol Liya"),
+             "https://in.bookmyshow.com/explore/movies-mumbai?languages=marathi": card("gana-dhav-re", "ET00000003", "Gana Dhav Re")}
+    src = {"name": "BookMyShow Movies", "movies": True, "platform": "BookMyShow", "parser": "bms_movies", "runs_on": ["mac"],
+           "language_pages": 6, "url": "https://in.bookmyshow.com/explore/movies-{city}", "cities": {"Mumbai": "mumbai"}}
+    reads = movies.read_sources([src], "mac", lambda url, *a, **k: pages.get(url))
+    assert [f["title"] for f in reads["BookMyShow"]["Mumbai"]] == ["Ramayana", "Yeh Prem Mol Liya", "Gana Dhav Re"]

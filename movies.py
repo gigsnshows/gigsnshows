@@ -235,6 +235,17 @@ def apply(current, reads, today=None):
     return {"updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "movies": kept}, report
 
 
+def city_languages(city, most=6):
+    """The languages films are showing in, in this city, most films first (from what District listed last time),
+    as BookMyShow names them in its language filter: ["hindi", "english", "tamil"]. Only languages with 2+ films."""
+    counts = {}
+    for m in load().get("movies", []):
+        if m["city"] == city and "District" in m.get("sources", []):
+            for l_ in m.get("lang") or []:
+                counts[l_] = counts.get(l_, 0) + 1
+    return [l_.lower() for l_, n in sorted(counts.items(), key=lambda x: -x[1]) if n >= 2][:most]
+
+
 def read_sources(sources, where, get_html, only=None, set_proxy=None):
     """Read every movie source this machine handles: {source name: {city: [films]}} (cities that came back empty are
     left out, so an empty or blocked page never clears a city)."""
@@ -271,6 +282,14 @@ def read_sources(sources, where, get_html, only=None, set_proxy=None):
                 url = src["url"].format(city=city_slug)
                 html = get_html(url, src.get("render", False), src.get("wait_ms", 2500), delay=src.get("crawl_delay", 0))
                 films = parse(html, city_slug) if html else []
+                if src.get("language_pages"):  # BookMyShow's city page shows ~16-20 films; its language pages show the rest
+                    seen = {f["url"] for f in films}
+                    for lang in city_languages(city, src["language_pages"]):
+                        lhtml = get_html(f"{url}?languages={lang}", src.get("render", False), src.get("wait_ms", 2500),
+                                         delay=src.get("crawl_delay", 0))
+                        more = [f for f in (parse(lhtml, city_slug) if lhtml else []) if f["url"] not in seen]
+                        seen |= {f["url"] for f in more}
+                        films += more
                 if films and showtimes:
                     n = add_district_showtimes(films, get_html, src.get("crawl_delay", 0))
                     print(f"  {city}: {len(films)} films, showtimes for {n}")
@@ -315,7 +334,7 @@ def run(sources, where, get_html, dry_run=False, remerge=False, only=None, set_p
             return
         if dry_run:
             print("\nMovies (dry run): " + ", ".join(f"{s} {sum(len(v) for v in c.values())} films in {len(c)} cities" for s, c in reads.items()))
-            return
+            return reads
         FRESH.write_text(json.dumps(reads, ensure_ascii=False))
     published, report = apply(load(), reads)
     for (source, city), (got, had, short) in sorted(report.items()):
@@ -324,3 +343,4 @@ def run(sources, where, get_html, dry_run=False, remerge=False, only=None, set_p
     OUT.write_text(json.dumps(published, ensure_ascii=False, indent=1))
     cities = len({m["city"] for m in published["movies"]})
     print(f"\nMovies: {len(published['movies'])} films across {cities} cities -> {OUT.relative_to(ROOT)}")
+    return reads

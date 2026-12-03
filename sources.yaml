@@ -195,11 +195,15 @@
   parser: bms_movies
   runs_on: [proxy]          # refuses cloud servers, like BookMyShow's other pages: read through the proxy
   proxy: BMS_PROXY
-  proxy_every_hours: 20     # through the paid proxy, once a day is enough for films
-  render: true              # the page adds more films as it scrolls
+  proxy_every_hours: 44     # through the paid proxy, every other day: a film stays on BookMyShow for weeks
+  render: true              # the page adds its films with scripts
   crawl_delay: 10
+  language_pages: 6         # its city page shows ~16-20 films; up to 6 language pages (by District's films there) add the rest
   url: https://in.bookmyshow.com/explore/movies-{city}
-  cities: *bms_cities
+  cities: {Mumbai: mumbai, Delhi: national-capital-region-ncr, Bengaluru: bengaluru, Pune: pune, Hyderabad: hyderabad,
+           Chennai: chennai, Kolkata: kolkata, Ahmedabad: ahmedabad, Jaipur: jaipur, Goa: goa, Chandigarh: chandigarh,
+           Kochi: kochi, Lucknow: lucknow, Indore: indore, Coimbatore: coimbatore, Surat: surat, Vadodara: vadodara,
+           Dehradun: dehradun, Bhopal: bhopal, Guwahati: guwahati, Nagpur: nagpur}
 
 - name: Khar Comedy Club
   parser: kcc               # the club's config.js names the published sheet its own site lists shows from
