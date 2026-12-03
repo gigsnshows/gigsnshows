@@ -2,6 +2,63 @@
  "machine": "proxy",
  "runs": [
   {
+   "at": "2026-12-03T10:22:58Z",
+   "sources": {
+    "BookMyShow": {
+     "total": 546,
+     "cities": {
+      "Mumbai": 347,
+      "Delhi": 20,
+      "Bengaluru": 19,
+      "Pune": 20,
+      "Hyderabad": 20,
+      "Chennai": 20,
+      "Kolkata": 20,
+      "Ahmedabad": 20,
+      "Jaipur": 20,
+      "Goa": 20,
+      "Chandigarh": 20
+     },
+     "proxy_mb": 27.2
+    },
+    "BookMyShow Plays": {
+     "total": 259,
+     "cities": {
+      "Mumbai": 93,
+      "Delhi": 16,
+      "Bengaluru": 19,
+      "Pune": 47,
+      "Hyderabad": 21,
+      "Chennai": 14,
+      "Kolkata": 20,
+      "Ahmedabad": 21,
+      "Jaipur": 2,
+      "Goa": 0,
+      "Chandigarh": 6
+     },
+     "proxy_mb": 29.6
+    },
+    "BookMyShow Sports": {
+     "total": 109,
+     "cities": {
+      "Mumbai": 9,
+      "Delhi": 22,
+      "Bengaluru": 25,
+      "Pune": 13,
+      "Hyderabad": 15,
+      "Chennai": 17,
+      "Kolkata": 3,
+      "Ahmedabad": 3,
+      "Jaipur": 1,
+      "Goa": 0,
+      "Chandigarh": 1
+     },
+     "proxy_mb": 30.9
+    }
+   },
+   "proxy_mb": 87.7
+  },
+  {
    "at": "2026-12-03T06:24:48Z",
    "sources": {
     "BookMyShow": {
