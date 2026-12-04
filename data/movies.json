@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T03:50:39+00:00",
+ "updated_at": "2026-12-04T07:18:46+00:00",
  "movies": [
   {
    "id": "ahmedabad-maatrubhumimaywarrestinpeace",
@@ -11993,13 +11993,16 @@
    "key": "dunepartone",
    "title": "Dune: Part One (2021)",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dune-part-one-2021-movie-tickets-in-indore-MV141858"
+    "District": "https://www.district.in/movies/dune-part-one-2021-movie-tickets-in-indore-MV141858",
+    "BookMyShow": "https://in.bookmyshow.com/movies/indore/dune/ET00122526"
    },
    "rank": {
-    "District": 10
+    "District": 10,
+    "BookMyShow": 8
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/Dune1-f660a770-0328-11f0-b4e9-0f2eaa73988d.jpg",
    "cert": "UA",
@@ -12017,7 +12020,8 @@
    "about": "After House Atreides is betrayed, Paul and Lady Jessica seek refuge in Arrakis' vast deserts. Meeting Fremen leaders Stilgar and Chani, Paul discovers that his visions may reshape the fate of the universe.",
    "trailer": "HGF4jok6e4s",
    "lang": [
-    "English"
+    "English",
+    "Hindi"
    ],
    "seen": "2026-12-04",
    "showtimes": {
@@ -12675,13 +12679,16 @@
    "key": "dunepartone",
    "title": "Dune: Part One (2021)",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dune-part-one-2021-movie-tickets-in-jaipur-MV141858"
+    "District": "https://www.district.in/movies/dune-part-one-2021-movie-tickets-in-jaipur-MV141858",
+    "BookMyShow": "https://in.bookmyshow.com/movies/jaipur/dune/ET00122526"
    },
    "rank": {
-    "District": 9
+    "District": 9,
+    "BookMyShow": 14
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/Dune11-0fd07eb0-0329-11f0-b4e9-0f2eaa73988d.jpg",
    "cert": "UA",
@@ -12700,7 +12707,8 @@
    "about": "After House Atreides is betrayed, Paul and Lady Jessica seek refuge in Arrakis' vast deserts. Meeting Fremen leaders Stilgar and Chani, Paul discovers that his visions may reshape the fate of the universe.",
    "trailer": "HGF4jok6e4s",
    "lang": [
-    "English"
+    "English",
+    "Hindi"
    ],
    "seen": "2026-12-04",
    "showtimes": {
@@ -12716,12 +12724,10 @@
    "key": "duneparttwo",
    "title": "Dune: Part Two (2024)",
    "sources": [
-    "District",
-    "BookMyShow"
+    "District"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dune-part-two-2024-movie-tickets-in-jaipur-MV158908",
-    "BookMyShow": "https://in.bookmyshow.com/movies/jaipur/dune/ET00122526"
+    "District": "https://www.district.in/movies/dune-part-two-2024-movie-tickets-in-jaipur-MV158908"
    },
    "rank": {
     "District": 10,
@@ -20769,13 +20775,16 @@
    "key": "dunepartone",
    "title": "Dune: Part One (2021)",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dune-part-one-2021-movie-tickets-in-surat-MV141858"
+    "District": "https://www.district.in/movies/dune-part-one-2021-movie-tickets-in-surat-MV141858",
+    "BookMyShow": "https://in.bookmyshow.com/movies/surat/dune/ET00122526"
    },
    "rank": {
-    "District": 14
+    "District": 14,
+    "BookMyShow": 13
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/Dune11-0fd07eb0-0329-11f0-b4e9-0f2eaa73988d.jpg",
    "cert": "UA",
@@ -20793,7 +20802,8 @@
    "about": "After House Atreides is betrayed, Paul and Lady Jessica seek refuge in Arrakis' vast deserts. Meeting Fremen leaders Stilgar and Chani, Paul discovers that his visions may reshape the fate of the universe.",
    "trailer": "HGF4jok6e4s",
    "lang": [
-    "English"
+    "English",
+    "Hindi"
    ],
    "seen": "2026-12-04",
    "showtimes": {
@@ -21368,13 +21378,16 @@
    "key": "dunepartone",
    "title": "Dune: Part One (2021)",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dune-part-one-2021-movie-tickets-in-vadodara-MV141858"
+    "District": "https://www.district.in/movies/dune-part-one-2021-movie-tickets-in-vadodara-MV141858",
+    "BookMyShow": "https://in.bookmyshow.com/movies/vadodara/dune/ET00122526"
    },
    "rank": {
-    "District": 7
+    "District": 7,
+    "BookMyShow": 9
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/Dune-Part-1-242ee180-0329-11f0-abed-03538c2be683.jpg",
    "cert": "UA",
@@ -21392,7 +21405,8 @@
    "about": "After House Atreides is betrayed, Paul and Lady Jessica seek refuge in Arrakis' vast deserts. Meeting Fremen leaders Stilgar and Chani, Paul discovers that his visions may reshape the fate of the universe.",
    "trailer": "HGF4jok6e4s",
    "lang": [
-    "English"
+    "English",
+    "Hindi"
    ],
    "seen": "2026-12-04",
    "showtimes": {
