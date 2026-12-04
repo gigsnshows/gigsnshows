@@ -457,18 +457,6 @@
   .tray-note { margin: -8px 0 12px; color: var(--ink-2); font-size: 0.85rem; }
 
   /* A slim pill that only comes up at the bottom of the page, where there are no shows to cover. */
-  .consent {
-    position: fixed; left: 50%; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 80; transform: translateX(-50%);
-    width: max-content; max-width: calc(100% - 20px); display: flex; align-items: center; gap: 6px; padding: 4px 4px 4px 12px;
-    background: var(--menu); backdrop-filter: blur(16px); border: 1px solid var(--line);
-    border-radius: 999px; box-shadow: 0 6px 18px var(--shadow); animation: consentIn 220ms ease;
-  }
-  @keyframes consentIn { from { opacity: 0; transform: translate(-50%, 8px); } }
-  .consent[hidden] { display: none; }
-  .consent p { margin: 0; color: var(--ink-2); font-size: 0.72rem; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .consent-actions { display: flex; gap: 2px; flex: none; }
-  .consent-no { padding: 5px 8px; color: var(--ink-3); font-size: 0.72rem; font-weight: 600; }
-  .consent-ok { padding: 5px 12px; border-radius: 999px; background: var(--ink); color: var(--on-ink); font-size: 0.72rem; font-weight: 700; }
   .tray-head .actions-inline { display: flex; gap: 16px; }
 
   /* ---------- the swipe view: one show per screen, swipe up for the next ---------- */
@@ -959,13 +947,6 @@
 
 <div class="onboard" id="onboard" role="dialog" aria-modal="true" aria-labelledby="obTitle" hidden></div>
 
-<div class="consent" id="consent" role="region" aria-label="Analytics cookies" hidden>
-  <p>Analytics cookies, never for ads.</p>
-  <div class="consent-actions">
-    <button class="consent-no" data-consent="denied">No</button>
-    <button class="consent-ok" data-consent="granted">OK</button>
-  </div>
-</div>
 
 <div class="assist" id="how" role="dialog" aria-modal="true" aria-labelledby="howTitle" hidden>
   <div class="assist-card" id="howCard"></div>
@@ -1057,8 +1038,8 @@
   const NEWSLETTER_USERNAME = "";  // Daily picks signup is switched OFF until the daily email is being sent: put "gigsnshows" back to show the footer link and the signup
 
   // Google Analytics 4. Paste your Measurement ID ("G-XXXXXXXXXX", from Admin → Data streams)
-  // to switch it on; leave empty to turn it off. Visitors are asked before analytics cookies are
-  // set; until they agree, Google only gets anonymous cookie-free pings (Consent Mode).
+  // to switch it on; leave empty to turn it off. It runs for every visitor (never for ads), except when
+  // the browser says Do Not Track / Global Privacy Control or the visitor turned it off on the privacy page.
   const GA_MEASUREMENT_ID = "G-GD04SMDFR3";
 
   // Venues that get their own row (with a per-venue filter) on the Home view.
@@ -1124,8 +1105,9 @@
   if (ANALYTICS_ON) {
     let consent = null;
     try { consent = localStorage.getItem(LS_CONSENT); } catch {}
+    const optedOut = consent === "denied" || navigator.doNotTrack === "1" || !!navigator.globalPrivacyControl;
     gtag("consent", "default", {
-      analytics_storage: consent === "granted" ? "granted" : "denied",
+      analytics_storage: optedOut ? "denied" : "granted",
       ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied",
     });
     gtag("js", new Date());
@@ -1168,30 +1150,7 @@
     } catch {}
   }
 
-  function showConsentBanner() {
-    let asked = true;
-    try { asked = !!localStorage.getItem(LS_CONSENT); } catch {}
-    const bar = document.getElementById("consent");
-    if (!ANALYTICS_ON || asked || !bar.hidden || bar.dataset.waiting) return;
-    // Only once someone reaches the bottom of the page, where it covers no shows. Analytics stays off until "OK".
-    bar.dataset.waiting = "1";
-    const atEnd = () => scrollY + innerHeight >= document.documentElement.scrollHeight - 160;
-    const reveal = () => {
-      if (!atEnd()) return;
-      removeEventListener("scroll", reveal);
-      bar.hidden = false;
-      document.body.style.paddingBottom = "56px";  // room under the footer, so the pill covers nothing
-    };
-    addEventListener("scroll", reveal, { passive: true });
-    bar.addEventListener("click", e => {
-      const choice = e.target.closest("[data-consent]")?.dataset.consent;
-      if (!choice) return;
-      try { localStorage.setItem(LS_CONSENT, choice); } catch {}
-      gtag("consent", "update", { analytics_storage: choice });
-      bar.hidden = true;
-      document.body.style.paddingBottom = "";
-    });
-  }
+  function showConsentBanner() {}  // the cookie notice is gone: analytics runs for everyone (see the privacy page)
 
   function goTab(tab) {
     track("view_tab", { tab });

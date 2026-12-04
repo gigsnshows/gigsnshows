@@ -316,7 +316,7 @@ def test_show_pages_count_ticket_clicks_and_other_pages_carry_no_city(tmp_path):
     show = next((tmp_path / "shows").iterdir()) / "index.html"
     h = show.read_text()
     assert 'data-ticket="' in h and '<body data-city="mumbai">' in h and "api.gigsnshows.com/hit" in h
-    assert 'gtag("config", "G-GD04SMDFR3")' in h and 'consent === "granted"' in h   # Google only after an OK
+    assert 'gtag("config", "G-GD04SMDFR3")' in h and 'consent !== "denied"' in h and 'addEventListener("load", load)' in h   # Google for everyone, after load, unless turned off
     city = (tmp_path / "mumbai" / "index.html").read_text()
     assert "<body>" in city and "data-ticket=" not in city
 

@@ -76,14 +76,15 @@ GA_ID = "G-GD04SMDFR3"  # the same Google Analytics property as the app (index.h
 # search visitors went on to a ticket seller. Two layers, the same as the app and as the privacy page describes:
 #  - our own cookie-free daily totals (api.gigsnshows.com/hit): one visit for the show's city, and one per ticket button
 #    used, by seller. Skipped for Do Not Track / Global Privacy Control.
-#  - Google Analytics, only for people who already said OK on the app's cookie notice: a ticket_click with the show's name.
-# Nothing loads from Google for anyone else, and nothing here delays the page (it runs after the content).
+#  - Google Analytics for every visitor (never for ads), loaded after the page has finished loading so it never slows it.
+#    Skipped for Do Not Track / Global Privacy Control, or for anyone who turned it off on the privacy page.
 COUNT_JS = """<script>
 (function () {
   if (!/(^|\\.)gigsnshows\\.com$/.test(location.hostname)) return;
   var own = navigator.doNotTrack !== "1" && !navigator.globalPrivacyControl, src = "", consent = "";
   try { src = new URLSearchParams(location.search).get("utm_source") || ""; } catch (e) {}
   try { consent = localStorage.getItem("whatsOn.analyticsConsent") || ""; } catch (e) {}
+  var ga = own && consent !== "denied";
   function count(f) {
     if (!own) return;
     try {
@@ -94,10 +95,11 @@ COUNT_JS = """<script>
   }
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
-  if (consent === "granted") {
+  if (ga) {
     gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
     gtag("js", new Date()); gtag("config", "__GA__");
-    var s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=__GA__"; document.head.appendChild(s);
+    var load = function () { var s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=__GA__"; document.head.appendChild(s); };
+    if (document.readyState === "complete") load(); else addEventListener("load", load);
   }
   var city = document.body.getAttribute("data-city");
   if (city) count({ c: city });
@@ -106,7 +108,7 @@ COUNT_JS = """<script>
     if (!a) return;
     var seller = a.getAttribute("data-ticket");
     count({ e: "ticket:" + seller.toLowerCase().replace(/[^a-z0-9]+/g, "-") });
-    if (consent === "granted") gtag("event", "ticket_click", { platform: seller, item_name: ((document.querySelector("h1") || {}).textContent || document.title).slice(0, 100), via: "show_page" });
+    if (ga) gtag("event", "ticket_click", { platform: seller, item_name: ((document.querySelector("h1") || {}).textContent || document.title).slice(0, 100), via: "show_page" });
   });
 })();
 </script>
