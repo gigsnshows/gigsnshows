@@ -868,6 +868,27 @@
     .shelf .save svg, .results .save svg { width: 15px; height: 15px; }
     .results { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 8px; }
   }
+  /* Softer, Apple-style tiles: corners about 7% of the tile's width (Apple's store cards use 28px on ~350px cards),
+     a light two-layer shadow, a little more room between tiles, and badges set in from the curve. Browsers that know
+     corner-shape get Apple's smoother "continuous" corner; the rest get an ordinary round one of about the same size. */
+  .shelf .art, .results .art {
+    border-radius: 16px; box-shadow: 0 2px 6px rgba(0,0,0,.18), 0 10px 24px rgba(0,0,0,.28);
+  }
+  .shelf .tile:hover .art, .shelf .tile:focus-within .art,
+  .results .tile:hover .art, .results .tile:focus-within .art {
+    transform: scale(1.02); box-shadow: 0 4px 10px rgba(0,0,0,.22), 0 18px 36px rgba(0,0,0,.34);
+  }
+  .shelf .art .when, .results .art .when { top: 10px; left: 10px; }
+  .shelf .art .runs, .results .art .runs { left: 10px; bottom: 10px; }
+  @supports (corner-shape: squircle) { .shelf .art, .results .art { border-radius: 26px; corner-shape: squircle; } }
+  @media (min-width: 641px) { .shelf-wrap { --gap: 12px; } }
+  @media (max-width: 640px) {
+    .shelf { gap: 10px; }
+    .shelf .art, .results .art { border-radius: 11px; box-shadow: 0 2px 5px rgba(0,0,0,.18), 0 8px 18px rgba(0,0,0,.26); }
+    @supports (corner-shape: squircle) { .shelf .art, .results .art { border-radius: 18px; } }
+    .shelf .art .when, .results .art .when { top: auto; left: 0; bottom: 0; }  /* phones keep the full-width date strip */
+    .shelf .art .runs, .results .art .runs { top: 7px; left: 7px; bottom: auto; }
+  }
 
   /* ---------- movie cards: cinema posters, then just the title, certificate and languages (like show cards) ---------- */
   .tile.movie .art picture { position: absolute; inset: 0; }
