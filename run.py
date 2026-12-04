@@ -338,11 +338,34 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
     OUT.write_text(json.dumps({"updated_at": previous.get("updated_at", now_iso()) if refilter else now_iso(), "cities": cities, "genres": catalog(), "languages": languages(),
                                "count": len(merged), "events": merged}, indent=2, ensure_ascii=False))
     print(f"wrote {OUT}")
+    print(f"wrote {write_city_files(json.loads(OUT.read_text()), OUT.parent / 'city')} city files to {OUT.parent / 'city'}")
     cname = ROOT / "CNAME"
     sharepages.write(merged, ROOT, f"https://{cname.read_text().strip()}" if cname.exists() else "")
     print(f"wrote share pages to {ROOT / 's'}")
     n_shows, n_cities = seo.write(merged, ROOT, today)
     print(f"wrote {n_shows} show pages, {n_cities} city pages, sitemap.xml and robots.txt")
+
+
+def write_city_files(listing, folder):
+    """One small file per city (data/city/<slug>.json) so the app's first screen only downloads the chosen city's shows
+    instead of all of India; the full events.json is fetched later, only when it's needed. Each file carries the
+    same headings as events.json plus how many shows every city has (for the city menu) and "partial": true."""
+    folder.mkdir(parents=True, exist_ok=True)
+    counts = {}
+    for e in listing["events"]:
+        counts[e["city"]] = counts.get(e["city"], 0) + 1
+    head = {k: v for k, v in listing.items() if k != "events"}
+    keep = set()
+    for city in listing["cities"]:
+        name = seo.slug(city) + ".json"
+        keep.add(name)
+        events = [e for e in listing["events"] if e["city"] == city]
+        body = {**head, "partial": True, "city": city, "city_counts": counts, "count": len(events), "events": events}
+        (folder / name).write_text(json.dumps(body, ensure_ascii=False, separators=(",", ":")))
+    for old in folder.glob("*.json"):  # a city with no shows left
+        if old.name not in keep:
+            old.unlink()
+    return len(keep)
 
 
 if __name__ == "__main__":

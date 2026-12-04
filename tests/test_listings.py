@@ -479,3 +479,18 @@ def test_bookmyshow_index_that_fails_to_load_still_gives_the_remembered_shows(mo
     out = parsers.parse_bms_sitemap("", "https://in.bookmyshow.com/sitemap/events-synopsis.xml", {"name": "BookMyShow"}, {})
     assert [e["title"] for e in out] == ["Arijit Singh Live"] and out[0]["url"] == url
     assert url in json.loads(mem.read_text())  # nothing forgotten
+
+
+def test_city_files_hold_one_city_and_drop_cities_that_are_gone(tmp_path):
+    import json as _json
+    import run
+    folder = tmp_path / "city"
+    folder.mkdir()
+    (folder / "old-town.json").write_text("{}")
+    listing = {"updated_at": "2026-12-04T00:00:00Z", "cities": ["Mumbai", "New Delhi"], "genres": {}, "languages": [], "count": 3,
+               "events": [{"id": "a", "city": "Mumbai"}, {"id": "b", "city": "New Delhi"}, {"id": "c", "city": "Mumbai"}]}
+    assert run.write_city_files(listing, folder) == 2
+    assert sorted(p.name for p in folder.iterdir()) == ["mumbai.json", "new-delhi.json"]
+    m = _json.loads((folder / "mumbai.json").read_text())
+    assert m["partial"] is True and m["city"] == "Mumbai" and [e["id"] for e in m["events"]] == ["a", "c"]
+    assert m["cities"] == ["Mumbai", "New Delhi"] and m["city_counts"] == {"Mumbai": 2, "New Delhi": 1} and m["count"] == 2
