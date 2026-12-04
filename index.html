@@ -37,7 +37,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -6 40 40'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230a84ff'/%3E%3Cstop offset='1' stop-color='%23ff2d95'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23g)' d='M5 4h30a3 3 0 0 1 3 3v4a3 3 0 0 0 0 6v4a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3v-4a3 3 0 0 0 0-6V7a3 3 0 0 1 3-3z'/%3E%3Cpath d='M28 7.5v13' stroke='%23fff' stroke-width='1.9' stroke-linecap='round' stroke-dasharray='.01 3.2'/%3E%3Cpolygon fill='%23fff' points='15,8.8 16.29,12.22 19.95,12.39 17.09,14.68 18.06,18.21 15,16.2 11.94,18.21 12.91,14.68 10.05,12.39 13.71,12.22'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://wsrv.nl" crossorigin>
-<script>/* start downloading the listings now, before the rest of the page is parsed */window.__events = fetch("data/events.json", { cache: "no-store" });</script>
+<script>/* start downloading the listings now, before the rest of the page is parsed */window.__events = fetch("data/events.json", { cache: "no-cache" });</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&display=swap" rel="stylesheet">
@@ -1252,10 +1252,17 @@
 
   // ---------- Wanna Go (saved locally; a show drops off once its date is gone from events.json) ----------
   const LS_LIST = "whatsOn.myList";
+  // Called for every tile drawn, so the list of live show ids and the saved list are kept between calls
+  // and only rebuilt when the listings or the saved list change (this was a third of the home page's start-up time).
+  let wgEvents = null, wgValid = null, wgRaw = null, wgIds = [];
   function getWannaGo() {
-    let ids; try { ids = JSON.parse(localStorage.getItem(LS_LIST) || "[]"); } catch { ids = []; }
-    const valid = new Set(data.events.map(e => e.id));
-    return ids.filter(id => valid.has(id));
+    let raw = "[]"; try { raw = localStorage.getItem(LS_LIST) || "[]"; } catch {}
+    if (wgEvents !== data.events) { wgEvents = data.events; wgValid = new Set(data.events.map(e => e.id)); wgRaw = null; }
+    if (raw !== wgRaw) {
+      let ids; try { ids = JSON.parse(raw); } catch { ids = []; }
+      wgRaw = raw; wgIds = Array.isArray(ids) ? ids.filter(id => wgValid.has(id)) : [];
+    }
+    return wgIds.slice();
   }
   function toggleWannaGo(id) {
     const ids = getWannaGo();
@@ -2031,20 +2038,31 @@
     const per = Number(getComputedStyle(shelf.closest(".shelf-wrap")).getPropertyValue("--per")) || Math.max(1, Math.floor(shelf.clientWidth / step));
     return per * step;
   }
+  // A row's arrows are only measured once it comes near the screen: measuring every row as the page is drawn made the
+  // phone lay the whole page out again and again before anyone could scroll.
+  function setupArrows(wrap) {
+    const shelf = wrap.querySelector(".shelf");
+    const prev = wrap.querySelector(".arrow.prev");
+    const next = wrap.querySelector(".arrow.next");
+    if (!shelf || !prev || !next) return;
+    const update = () => {
+      const scrollable = shelf.scrollWidth > shelf.clientWidth + 4;
+      prev.disabled = !scrollable || shelf.scrollLeft <= 4;
+      next.disabled = !scrollable || shelf.scrollLeft >= shelf.scrollWidth - shelf.clientWidth - 4;
+    };
+    if (!wrap.dataset.arrows) { wrap.dataset.arrows = "1"; shelf.addEventListener("scroll", update, { passive: true }); }
+    const art = shelf.querySelector(".art");
+    const artH = art ? art.offsetHeight : 0;
+    if (artH) wrap.style.setProperty("--art-h", artH + "px");
+    update();
+  }
+  const arrowWatch = "IntersectionObserver" in window ? new IntersectionObserver(entries => entries.forEach(en => {
+    if (en.isIntersecting) { arrowWatch.unobserve(en.target); setupArrows(en.target); }
+  }), { rootMargin: "300px 0px" }) : null;
   function refreshArrows(root = document) {
     root.querySelectorAll(".shelf-wrap").forEach(wrap => {
-      const shelf = wrap.querySelector(".shelf");
-      const prev = wrap.querySelector(".arrow.prev");
-      const next = wrap.querySelector(".arrow.next");
-      const art = shelf.querySelector(".art");
-      if (art) wrap.style.setProperty("--art-h", art.offsetHeight + "px");
-      const update = () => {
-        const scrollable = shelf.scrollWidth > shelf.clientWidth + 4;
-        prev.disabled = !scrollable || shelf.scrollLeft <= 4;
-        next.disabled = !scrollable || shelf.scrollLeft >= shelf.scrollWidth - shelf.clientWidth - 4;
-      };
-      shelf.addEventListener("scroll", update, { passive: true });
-      update();
+      if (wrap.dataset.arrows || !arrowWatch) setupArrows(wrap);  // already on screen once (a resize): measure again now
+      else arrowWatch.observe(wrap);
     });
   }
   window.addEventListener("resize", () => refreshArrows());
@@ -4453,7 +4471,7 @@
   });
 
   // ---------- load ----------
-  (window.__events || fetch("data/events.json", { cache: "no-store" }))
+  (window.__events || fetch("data/events.json", { cache: "no-cache" }))
     .then(r => r.json())
     .then(json => {
       data = json;
@@ -4468,7 +4486,7 @@
       state.city = (shared && shared.city) || find(state.city) || find(remembered) || citiesByShows()[0];
       if (state.q) { searchBar.hidden = false; searchBtn.setAttribute("aria-expanded", "true"); qInput.value = state.q; }
       renderFooter(); render();
-      fetch("data/movies.json", { cache: "no-store" }).then(r => r.ok ? r.json() : { movies: [] })
+      fetch("data/movies.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : { movies: [] })
         .then(m => { moviesData = m.movies || []; if (state.q || state.tab === "all" || state.tab === "movies") renderList(); })
         .catch(() => {});
       track("city_view", { city: state.city });
