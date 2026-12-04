@@ -438,3 +438,28 @@ def test_city_and_category_pages_with_under_three_shows_stay_out_of_google(tmp_p
     assert '<meta name="robots" content="noindex, follow">' in (tmp_path / "jammu" / "index.html").read_text()
     m = (tmp_path / "mumbai" / "index.html").read_text()
     assert "noindex" not in m and 'content="max-image-preview:large"' in m
+
+
+def test_show_page_dates_ignore_what_else_is_on(tmp_path):
+    evs = [ev(1, "Show One", "2026-11-20"), ev(2, "Show Two", "2026-11-21")]
+    seo.write(evs, tmp_path, "2026-10-20")
+    more = evs + [ev(3 + i, f"Another Gig {i}", f"2026-11-2{i}") for i in range(4)]   # other Mumbai music shows arrive
+    seo.write(more, tmp_path, "2026-10-21")
+    sm = (tmp_path / "sitemap.xml").read_text()
+    assert re.search(r"/shows/show-one-[0-9a-f]+/</loc><lastmod>2026-10-20", sm)   # its own facts didn't change
+    changed = [dict(e, price_from=999) if e["id"] == evs[0]["id"] else e for e in more]
+    seo.write(changed, tmp_path, "2026-10-22")
+    sm = (tmp_path / "sitemap.xml").read_text()
+    assert re.search(r"/shows/show-one-[0-9a-f]+/</loc><lastmod>2026-10-22", sm)   # a new price is a real change
+
+
+def test_event_data_names_hosting_venues_and_sale_dates():
+    e = ev(1, "Jazz Night", "2026-12-20", source="NCPA") | {"first_seen": "2026-12-01"}
+    s = seo.build_shows([e])[0]
+    seo.link_for(s.events[0])
+    ld = seo.event_ld(s, s.events[0])
+    assert ld["organizer"] == {"@type": "Organization", "name": "National Centre for the Performing Arts (NCPA)", "url": "https://www.ncpamumbai.com/"}
+    assert ld["offers"]["validFrom"] == "2026-12-01T00:00:00+05:30"
+    e2 = ev(2, "Gig", "2026-12-20", source="District") | {"first_seen": "2026-12-01"}
+    s2 = seo.build_shows([e2])[0]
+    assert "organizer" not in seo.event_ld(s2, s2.events[0])   # a ticket seller is never named as organizer

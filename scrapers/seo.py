@@ -583,6 +583,18 @@ def performer_ld(name, page=True):
     return ld
 
 
+# Venues that programme and host their own shows, with their own sites: named as the event's organizer when the
+# listing comes from them (Search Console, 4 Dec: 440 events "missing organizer").
+VENUE_HOSTS = {
+    "NCPA": ("National Centre for the Performing Arts (NCPA)", "https://www.ncpamumbai.com/"),
+    "NMACC": ("Nita Mukesh Ambani Cultural Centre (NMACC)", "https://nmacc.com/"),
+    "Prithvi Theatre": ("Prithvi Theatre", "https://prithvitheatre.org/"),
+    "The Piano Man": ("The Piano Man", "https://www.thepianoman.in/"),
+    "Khar Comedy Club": ("Khar Comedy Club", "https://www.kharcomedyclub.com/"),
+    "G5A Warehouse": ("G5A", "https://www.g5a.org/"),
+}
+
+
 def event_ld(show, e):
     link, _ = link_for(e)
     ld = {"@context": "https://schema.org", "@type": SCHEMA_TYPE.get(show.category, "Event"), "name": show.title,
@@ -599,6 +611,10 @@ def event_ld(show, e):
         # The promoter the site names, never the ticket seller. Only with its web address: Google reports an organizer
         # without a url as an issue (Search Console, 11 Nov), and we will not invent one.
         ld["organizer"] = {"@type": "Organization", "name": e["organizer"], "url": e["organizer_url"]}
+    else:
+        host = next((VENUE_HOSTS[n] for n in [e.get("source")] + list(e.get("sources") or []) if n in VENUE_HOSTS), None)
+        if host:
+            ld["organizer"] = {"@type": "Organization", "name": host[0], "url": host[1]}
     if show.image:
         ld["image"] = [show.image]
     if SUMMARY.get(show.id) or show.about:
@@ -609,6 +625,8 @@ def event_ld(show, e):
             offer["price"] = str(int(e["price_from"]))
         if e.get("on_sale") and e["on_sale"] < f"{e['date']}T{e.get('time') or '23:59'}":
             offer["validFrom"] = e["on_sale"] + ":00+05:30"  # when tickets went on sale, as the site states
+        elif e.get("first_seen") and e["first_seen"] <= e["date"]:
+            offer["validFrom"] = e["first_seen"] + "T00:00:00+05:30"  # on sale at least since the day we first listed it
         ld["offers"] = offer
     return ld
 
@@ -1491,6 +1509,29 @@ def sitemap_priority(path):
     return "0.8" if path.count("/") <= 2 else "0.6"
 
 
+def page_core(key, html_):
+    """What a page's date should follow. For a show page: its own facts (the event data without our running
+    description, and its dates, venues, ticket links and picture), not the lines that count what else is on ("Delhi
+    has 75 more music shows that week", "More theatre in Ahmedabad"), which change as other shows come and go and made
+    every show page look new every day, so Google had no reason to trust the dates. Other pages: everything but the
+    daily "Updated" line and scripts."""
+    core = re.sub(r'<p class="upd">[^<]*Updated [^<]*</p>', "", html_)
+    if key.startswith("shows/"):
+        facts = []
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', core, re.S):
+            try:
+                d = json.loads(block)
+            except ValueError:
+                continue
+            if isinstance(d, dict) and d.get("startDate"):
+                d.pop("description", None)
+                facts.append(json.dumps(d, sort_keys=True))
+        dates = re.search(r'<ul class="dates">.*?</ul>', core, re.S)
+        image = re.search(r'<meta property="og:image" content="([^"]*)"', core)
+        return "|".join(facts + [dates.group(0) if dates else "", image.group(1) if image else ""])
+    return re.sub(r"<script\b.*?</script>", "", core, flags=re.S)
+
+
 def real_lastmod(root, pages, today):
     """When each page last REALLY changed. Google learns to ignore <lastmod> if every URL says "today", so a page's date
     only moves when its content does (the daily "Updated 23 October 2026" line is left out of the comparison)."""
@@ -1502,9 +1543,10 @@ def real_lastmod(root, pages, today):
     new, out = {}, {}
     for rel, html_ in pages.items():
         key = rel[:-len("index.html")]
-        digest = hashlib.sha1(re.sub(r'<p class="upd">[^<]*Updated [^<]*</p>', "", html_).encode()).hexdigest()[:12]
+        digest = "v2:" + hashlib.sha1(page_core(key, html_).encode()).hexdigest()[:12]
         prev = old.get(key)
-        day = prev[1] if prev and prev[0] == digest else today
+        # (a date written before this way of comparing is kept: it can only be today or older)
+        day = prev[1] if prev and (prev[0] == digest or not prev[0].startswith("v2:")) else today
         new[key] = [digest, day]
         out[key] = day
     f.write_text(json.dumps(new, sort_keys=True, separators=(",", ":")) + "\n")
