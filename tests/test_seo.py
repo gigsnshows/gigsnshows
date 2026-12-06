@@ -463,3 +463,21 @@ def test_event_data_names_hosting_venues_and_sale_dates():
     e2 = ev(2, "Gig", "2026-12-20", source="District") | {"first_seen": "2026-12-01"}
     s2 = seo.build_shows([e2])[0]
     assert "organizer" not in seo.event_ld(s2, s2.events[0])   # a ticket seller is never named as organizer
+
+
+def test_a_retitled_show_leaves_a_redirect_at_its_old_address(tmp_path):
+    e = ev(1, "Papa Don't Preach - A Standup Show", "2026-12-20")
+    seo.write([e], tmp_path, "2026-12-05")
+    old = next((tmp_path / "shows").glob("*/index.html"))
+    seo.write([dict(e, title="Papa Don't Preach - A Stand-up Show")], tmp_path, "2026-12-06")   # the seller retitles it
+    pages = {p.parent.name: p.read_text() for p in (tmp_path / "shows").glob("*/index.html")}
+    assert len(pages) == 2 and old.exists()
+    new = next(n for n in pages if n != old.parent.name)
+    r = old.read_text()
+    assert f'url=/shows/{new}/' in r and f'rel="canonical" href="https://gigsnshows.com/shows/{new}/"' in r and "noindex" in r
+    assert f"/shows/{old.parent.name}/" not in (tmp_path / "sitemap.xml").read_text()
+    seo.write([dict(e, title="PAPA DONT PREACH: A STANDUP SHOW")], tmp_path, "2026-12-07")     # and again: the first address follows
+    newest = [p.parent.name for p in (tmp_path / "shows").glob("*/index.html") if "url=/shows/" not in p.read_text()]
+    assert len(newest) == 1 and f"url=/shows/{newest[0]}/" in old.read_text()
+    seo.write([dict(e, title="PAPA DONT PREACH: A STANDUP SHOW", date="2027-05-20")], tmp_path, "2027-05-01")     # long after: the redirect goes
+    assert not old.exists()

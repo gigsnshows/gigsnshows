@@ -48,6 +48,8 @@ ENDED = "seo-ended.json"  # show page path -> date the show ended; kept for ENDE
 # "this event has ended" read as thin, low-value pages, and Google judges a site by its pages as a whole.
 NOINDEX = '<meta name="robots" content="noindex, follow">'
 ENDED_KEEP_DAYS = 30
+MOVED = "seo-moved.json"  # old show page path -> [its current path, date it moved]; a redirect is kept MOVED_KEEP_DAYS
+MOVED_KEEP_DAYS = 120
 LASTMOD = "seo-lastmod.json"  # path -> [content hash, date it last really changed]
 CATEGORIES = {  # key -> (url slug, page heading, short label)
     "music": ("music", "Live music", "music"),
@@ -1626,6 +1628,48 @@ def drop_event_markup(html_):
     return re.sub(r'<script type="application/ld\+json">(.*?)</script>', one, html_, flags=re.S)
 
 
+def moved_page(to):
+    """A page left at a show's old address (the seller retitled it, so its address changed) that sends people and
+    search engines on to the new one: an instant refresh plus a canonical link, which Google treats as a permanent
+    redirect, so the old address passes on what it has earned instead of turning into a dead link."""
+    url = f"{SITE}/{to}"
+    return (f'<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><title>Moved | gigsnshows</title>\n'
+            f'<link rel="canonical" href="{url}">\n<meta name="robots" content="noindex, follow">\n'
+            f'<meta http-equiv="refresh" content="0; url=/{to}">\n'
+            f'<script>location.replace("/{to}" + location.search + location.hash)</script>\n'
+            f'</head><body><p>This show has moved to <a href="/{to}">{url}</a>.</p></body></html>\n')
+
+
+def keep_moved_pages(root, old, written, live_paths, today):
+    """Show pages whose show is still on under a new address become redirects to it (kept MOVED_KEEP_DAYS).
+    Returns the paths kept."""
+    f = Path(root) / MOVED
+    try:
+        moved = json.loads(f.read_text())
+    except (OSError, ValueError):
+        moved = {}
+    for rel in sorted(old - written):
+        if rel.startswith("shows/") and rel.endswith("/index.html") and rel not in moved:
+            to = live_paths.get(rel.split("/")[1][-10:])
+            if to and f"{to}index.html" != rel:
+                moved[rel] = [to, today]
+    kept = set()
+    for rel, (to, since) in list(moved.items()):
+        current = live_paths.get(rel.split("/")[1][-10:], to)   # follow a show that has moved again
+        if rel in written or f"{current}index.html" == rel or (date.fromisoformat(today) - date.fromisoformat(since)).days > MOVED_KEEP_DAYS:
+            del moved[rel]   # the old address is a live page again, or the redirect is old enough
+            continue
+        moved[rel] = [current, since]
+        page_ = Path(root) / rel
+        page_.parent.mkdir(parents=True, exist_ok=True)
+        html_ = moved_page(current)
+        if not page_.exists() or page_.read_text() != html_:
+            page_.write_text(html_)
+        kept.add(rel)
+    f.write_text(json.dumps(moved, sort_keys=True, indent=0) + "\n")
+    return kept
+
+
 def keep_ended_pages(root, old, written, live_ids, today):
     """Pages of shows that have gone are kept as "ended" pages for ENDED_KEEP_DAYS, then removed. Returns the paths kept."""
     f = Path(root) / ENDED
@@ -1812,6 +1856,7 @@ def write(events, root, today=None):
         written.add(rel)
     kept = keep_ended_pages(root, old, written, {s.id for s in shows}, str(today)[:10])
     written |= kept
+    written |= keep_moved_pages(root, old, written, {s.id: s.path for s in shows}, str(today)[:10])
     for rel in old - written:  # shows and cities that have gone
         (root / rel).unlink(missing_ok=True)
         folder = (root / rel).parent
