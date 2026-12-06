@@ -494,3 +494,18 @@ def test_city_files_hold_one_city_and_drop_cities_that_are_gone(tmp_path):
     m = _json.loads((folder / "mumbai.json").read_text())
     assert m["partial"] is True and m["city"] == "Mumbai" and [e["id"] for e in m["events"]] == ["a", "c"]
     assert m["cities"] == ["Mumbai", "New Delhi"] and m["city_counts"] == {"Mumbai": 2, "New Delhi": 1} and m["count"] == 2
+
+
+def test_g5a_reads_the_blurb_when_the_category_does_not_say():
+    from scrapers.parsers import parse_g5a
+    jazz = _g5a_page("Rowthiram Pazhagu Premiere by Tamil Jazz Collective - In Residence", "rowthiram", "2026-12-11", "19:00", "20:30",
+                     "Harini Iyer, founder and bandleader of Tamil Jazz Collective, wrote a song", ["in residence"])
+    dance = _g5a_page("Parabola of Dance 2026", "parabola", "2026-12-23", "19:00", "21:00",
+                      "An evening bringing together three dancers and choreographers", [])
+    poets = _g5a_page("I THOUGHT THIS WAS JOY: A double act", "joy", "2026-12-08", "19:00", "20:30",
+                      "Two poets launch their books and engage in conversation on poetry", ["Language Arts"])
+    pages = dict([jazz, dance, poets])
+    cal = "".join(f'<a href="{u}">x</a>' for u in pages)
+    evs = parse_g5a(cal, "", {"name": "G5A Warehouse"}, {}, today=date(2026, 12, 6), pages=pages)
+    assert sorted((e["title"], e["category"]) for e in evs) == [
+        ("Parabola of Dance 2026", "theatre"), ("Rowthiram Pazhagu Premiere by Tamil Jazz Collective - In Residence", "music")]

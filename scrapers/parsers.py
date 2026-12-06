@@ -720,11 +720,18 @@ G5A_VENUE = {"name": "G5A Warehouse", "address": "Laxmi Mills Estate, Shakti Mil
 G5A_OCCURRENCE = re.compile(r"/calendar/[^/?#]+/\?occurrence=(\d{4}-\d{2}-\d{2})$")
 G5A_CATEGORY = {"theatre": "theatre", "music": "music", "comedy": "comedy", "stand-up": "comedy", "dance": "theatre",
                 "performance": "theatre", "performances": "theatre"}
-G5A_SKIP = re.compile(r"\b(cinema|film|screening|talk|conversation|panel|rehearsal|workshop|residency open studio)\b", re.I)
+G5A_SKIP = re.compile(r"\b(cinema|film|screening|talk|conversation|panel|rehearsal|workshop|residency open studio|"
+                      r"language arts|book launch|reading)\b", re.I)
+# When the programme's own categories don't say (no category, "in residence", "Interdisciplinary"), the show's own
+# name and blurb do: a dance evening, a jazz collective's premiere, a touring performing-arts piece.
+G5A_WORDS = [(re.compile(r"\b(stand-?up|comedy|comic)\b", re.I), "comedy"),
+             (re.compile(r"\b(jazz|concert|band|orchestra|quartet|trio|gig|songs?|musicians?|live music|album)\b", re.I), "music"),
+             (re.compile(r"\b(dance|dancers?|choreograph\w*|play|theatre|theater|performing arts|staged|actors?)\b", re.I), "theatre")]
 
 
 def g5a_category(html):
-    """Our category from the programme's own event categories (Theatre, Music, Cinema House ...); None = not a show we list."""
+    """Our category from the programme's own event categories (Theatre, Music, Cinema House ...), or else from the
+    show's name and blurb; None = not a show we list (films, talks, workshops, readings)."""
     soup = BeautifulSoup(html, "lxml")
     cats = [a.get_text(" ", strip=True).lower() for a in soup.select('a[href*="/event-category/"]')]
     if any(G5A_SKIP.search(c) for c in cats):
@@ -732,6 +739,13 @@ def g5a_category(html):
     for c in cats:
         for word, cat in G5A_CATEGORY.items():
             if re.search(rf"\b{re.escape(word)}\b", c):
+                return cat
+    for node in extract_jsonld_events(html):
+        text = f"{node.get('name') or ''} {node.get('description') or ''}"
+        if G5A_SKIP.search(node.get("name") or ""):
+            return None
+        for pattern, cat in G5A_WORDS:
+            if pattern.search(text):
                 return cat
     return None
 
