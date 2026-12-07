@@ -46,6 +46,7 @@
   var all = !slug || !on || q.has("event") || q.has("plan") || q.has("list") || q.get("q") || q.get("in") === "all";
   window.__partialCity = all ? "" : slug;
   window.__events = fetch(all ? "data/events.json" : "data/city/" + slug + ".json", { cache: "no-cache" });
+  window.__trend = fetch("data/trending.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
 })();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1263,8 +1264,36 @@
   function saveProfile(p) { try { localStorage.setItem(LS_PROFILE, JSON.stringify(p)); } catch {} cloudSave(); }
   function venueKey(e) { return norm((e.venue || "").split(/[:|,]/)[0]).trim(); }
 
-  function remember(e, w) {
+  // ---------- shared learning: anonymous signals from everyone, for "Trending" and "people also looked at" ----------
+  // Sent to our own cookie-free counter as "ticket:<kind>-<show>" (t = went to book, v = saved or shared, o = opened,
+  // m = a film tapped through, p-<a>-<b> = two shows looked at in one visit). <show> is a short hash of the show's name
+  // and city: nothing about the person. The collector adds them up into data/trending.json three times a day.
+  const fnv8 = s => { let h = 0x811c9dc5; for (const ch of String(s)) { h ^= ch.codePointAt(0); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16).padStart(8, "0"); };
+  const showSig = e => fnv8(showKey(e) + "|" + e.city);
+  const filmSig = m => fnv8(norm(m.title) + "|" + m.city);
+  function shareSignal(kind, sig) {
+    let seen = [];
+    try { seen = JSON.parse(sessionStorage.getItem("gns.seen") || "[]"); } catch {}
+    if (kind === "o" && seen.includes(sig)) return;  // an open counts once a visit
+    count({ e: `ticket:${kind}-${sig}` });
+    if (kind === "m") return;
+    const prev = seen[seen.length - 1];
+    if (prev && prev !== sig) count({ e: "ticket:p-" + [prev, sig].sort().join("-") });
+    seen = seen.filter(x => x !== sig).concat(sig).slice(-5);
+    try { sessionStorage.setItem("gns.seen", JSON.stringify(seen)); } catch {}
+  }
+  let TREND = null, TREND_MAX = 0;
+  function setTrend(j) {
+    TREND = j && j.shows ? j : null;
+    TREND_MAX = TREND ? Math.max(0, ...Object.values(TREND.shows)) : 0;
+  }
+  const trendOf = e => (TREND && TREND.shows[showSig(e)]) || 0;
+  const alsoOf = (sig, e) => (TREND && TREND.pairs && TREND.pairs[sig] && TREND.pairs[sig][showSig(e)]) || 0;
+
+  function remember(e, w, kind) {
     if (!e) return;
+    kind = kind || (w === WEIGHT.ticket ? "t" : w === WEIGHT.wannaGo ? "v" : w === WEIGHT.view ? "o" : "");
+    if (kind) shareSignal(kind, showSig(e));
     const p = loadProfile();
     const add = (m, k, x) => { if (k) m[k] = (m[k] || 0) + x; };
     add(p.c, e.category, w);
@@ -1279,7 +1308,7 @@
     add(p.wk, weekPart(e), w * 0.3);
     // the last shows you engaged with, a few facts each, so "Because you looked at …" works after the show itself is gone
     const k = showKey(e), prev = p.r.find(x => x.k === k);
-    p.r = p.r.filter(x => x.k !== k).concat({ k, n: e.title.replace(/\|.*$/, "").trim().slice(0, 80), c: e.category, g: (e.genres || []).slice(0, 4),
+    p.r = p.r.filter(x => x.k !== k).concat({ k, s: showSig(e), n: e.title.replace(/\|.*$/, "").trim().slice(0, 80), c: e.category, g: (e.genres || []).slice(0, 4),
       v, a: words, w: (prev?.w || 0) + w, t: Date.now() }).slice(-20);
     saveProfile(p);
   }
@@ -1289,6 +1318,7 @@
     const p = loadProfile();
     (m.genres || []).forEach(g => p.mg[g] = (p.mg[g] || 0) + WEIGHT.ticket);
     (m.lang || []).forEach(l => p.ml[l] = (p.ml[l] || 0) + WEIGHT.ticket);
+    shareSignal("m", filmSig(m));
     if (m.city) p.ci[m.city] = (p.ci[m.city] || 0) + 1;
     saveProfile(p);
   }
@@ -1513,7 +1543,7 @@
     if (!shareMenu.hidden && shareOpener === btn) { closeShareMenu(true); return; }
     const e = data.events.find(x => x.id === id);
     if (!e) return;
-    remember(e, WEIGHT.share);
+    remember(e, WEIGHT.share, "v");
     const text = shareText(e), url = shareLink(e);
     if (navigator.share && matchMedia("(pointer: coarse)").matches) {
       try { await navigator.share({ title: e.title, text, url }); track("share", { method: "phone", item_id: e.id }); return; }
@@ -1872,6 +1902,7 @@
         + Math.min(titleWords(e.title).reduce((s, t) => s + (a.a[t] || 0), 0), 1.5) * 3   // the artists and series you go for
         + Math.max(0, ...(e.lang || []).map(l => a.l[l] || 0)) * 0.8
         + (a.pb[priceBand(e)] || 0) * 0.4 + (a.wk[weekPart(e)] || 0) * 0.3
+        + (TREND_MAX ? Math.min(trendOf(e) / TREND_MAX, 1) * 1.2 : 0)   // what everyone is going for
         + ((e.sources || [e.source]).length - 1)
         + (d <= 2 ? 0.6 : d <= 7 ? 0.4 : d <= 21 ? 0.15 : 0)
         + Math.min(e.price_from || 0, 3000) / 6000
@@ -1899,7 +1930,8 @@
       const like = e => {
         const words = titleWords(e.title);
         return seed.a.filter(t => words.includes(t)).length * 4 + (e.genres || []).filter(g => seed.g.includes(g)).length * 1.5
-          + (seed.v && venueKey(e) === seed.v ? 1.5 : 0) + (e.category === seed.c ? 0.5 : 0);
+          + (seed.v && venueKey(e) === seed.v ? 1.5 : 0) + (e.category === seed.c ? 0.5 : 0)
+          + Math.min(alsoOf(seed.s, e), 3) * 2;   // people who looked at it also looked at this
       };
       const seen = new Set([seed.k]);
       const picks = evs.filter(e => !saved.has(e.id) && !hidden.has(showKey(e)))
@@ -1908,6 +1940,13 @@
       if (picks.length >= 3) return { seed, picks };
     }
     return null;
+  }
+  // "Trending in Mumbai": what people on the site are opening, saving and going to book this week (needs three).
+  function trendingNow(evs) {
+    if (!TREND_MAX) return [];
+    const hidden = new Set(loadProfile().hide), seen = new Set();
+    return evs.filter(e => trendOf(e) >= 1 && !hidden.has(showKey(e))).sort((x, y) => trendOf(y) - trendOf(x) || byDateTime(x, y))
+      .filter(e => !seen.has(showKey(e)) && seen.add(showKey(e))).slice(0, 14);
   }
   // Another city you keep coming back to (chose or engaged with), if any: "For you in Pune".
   function otherCity() {
@@ -1924,9 +1963,11 @@
   }
   // Films in the order you're likeliest to want: your languages and genres first, else the usual order.
   function moviesForYou(list) {
-    const a = affinity();
-    if (!Object.keys(a.ml).length && !Object.keys(a.mg).length) return list;
-    const score = m => Math.max(0, ...(m.lang || []).map(l => a.ml[l] || 0)) * 2 + Math.min((m.genres || []).reduce((s, g) => s + (a.mg[g] || 0), 0), 1) * 1.5;
+    const a = affinity(), films = (TREND && TREND.movies) || {};
+    const fmax = Math.max(0, ...Object.values(films));
+    if (!Object.keys(a.ml).length && !Object.keys(a.mg).length && !fmax) return list;
+    const score = m => Math.max(0, ...(m.lang || []).map(l => a.ml[l] || 0)) * 2 + Math.min((m.genres || []).reduce((s, g) => s + (a.mg[g] || 0), 0), 1) * 1.5
+      + (fmax ? Math.min((films[filmSig(m)] || 0) / fmax, 1) : 0);
     return list.map((m, i) => [m, score(m), i]).sort((x, y) => y[1] - x[1] || x[2] - y[2]).map(([m]) => m);
   }
 
@@ -1984,6 +2025,8 @@
         <button class="see-all" data-onboard>${prefs ? "Edit" : "Personalise"}</button></span>`;
       sections.push(trayHtml("foryou", "For you", 0, recs.map(e => renderTile(e)), { seeAll: actions, note: forYouNote(prefs) }));
     }
+    const hot = trendingNow(evs);
+    if (hot.length >= 3) sections.push(trayHtml("trending", `Trending in ${state.city}`, 0, hot.map(e => renderTile(e)), { note: "What people here are opening and booking this week" }));
     const like = becauseYou(evs, new Set(list));
     if (like) sections.push(trayHtml("because", `Because you looked at ${like.seed.n}`, 0, like.picks.map(e => renderTile(e)), { note: "Same artist, kind of show or venue" }));
     const away = FULL ? otherCity() : "";
@@ -4646,6 +4689,8 @@
   (window.__events || fetch("data/events.json", { cache: "no-cache" }))
     .then(r => r.ok || !window.__partialCity ? r : (window.__partialCity = "", fetch("data/events.json", { cache: "no-cache" })))  // no file for that city: everything
     .then(r => r.json())
+    // the small trending file is usually in by now; never hold the page for it
+    .then(json => Promise.race([window.__trend || Promise.resolve(null), new Promise(res => setTimeout(res, 300))]).then(t => { setTrend(t); return json; }))
     .then(json => {
       data = json;
       FULL = !json.partial; PARTIAL_CITY = FULL ? "" : (window.__partialCity || "");
@@ -4666,6 +4711,11 @@
       track("city_view", { city: state.city });
       count({ c: String(state.city).toLowerCase().replace(/[^a-z0-9]+/g, "-") });
       if (state.sharedId || state.planId || state.listId) track("shared_link_open", { status: state.planId ? "plan" : state.listId ? "list" : shared ? "opened" : "show_over" });
+      if (!TREND && window.__trend) window.__trend.then(t => {  // trending came in after the first draw
+        if (TREND || !t) return;
+        setTrend(t);
+        if (state.tab === "all" && !state.q.trim() && scrollY < 300) renderList();
+      });
       if (FIREBASE_CONFIG) whenAll(() => { refreshPlans(); syncLists(); });  // these need every city's shows
       if (!FULL) {
         // fetch all of India once someone starts using the page (not when they tap straight through to a ticket site)

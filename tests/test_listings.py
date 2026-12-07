@@ -509,3 +509,19 @@ def test_g5a_reads_the_blurb_when_the_category_does_not_say():
     evs = parse_g5a(cal, "", {"name": "G5A Warehouse"}, {}, today=date(2026, 12, 6), pages=pages)
     assert sorted((e["title"], e["category"]) for e in evs) == [
         ("Parabola of Dance 2026", "theatre"), ("Rowthiram Pazhagu Premiere by Tamil Jazz Collective - In Residence", "music")]
+
+
+def test_trending_adds_up_signals_from_the_counter():
+    import run
+    a = {"id": "1", "title": "Samay Raina Live | Mumbai", "city": "Mumbai"}
+    b = {"id": "2", "title": "Kenny Sebastian", "city": "Mumbai"}
+    sa, sb = run.show_sig(a), run.show_sig(b)
+    assert sa == "46eebec8"                                  # the same hash the page computes (fnv8 of "samayrainalive|Mumbai")
+    film = {"title": "Dhurandhar", "city": "Mumbai"}
+    report = {"2026-12-07": {"ticket": {f"t-{sa}": 2, f"o-{sb}": 3, f"p-{min(sa, sb)}-{max(sa, sb)}": 2,
+                                        f"m-{run.film_sig(film)}": 1, "bookmyshow": 9, "t-deadbeef": 5}},
+              "2026-12-04": {"ticket": {f"t-{sb}": 4}}}
+    t = run.trending(report, [a, b], [film], "2026-12-07")
+    assert t["shows"] == {sa: 6.0, sb: 9.0}                   # 2 bookings x3; 3 opens x1 + 4 bookings x3 halved after 3 days
+    assert t["movies"] == {run.film_sig(film): 3.0}
+    assert t["pairs"] == {sa: {sb: 2.0}, sb: {sa: 2.0}}       # unknown shows and seller totals are left out

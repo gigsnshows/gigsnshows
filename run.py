@@ -13,6 +13,8 @@ data/events.json for the dashboard.
 
 import json
 import statistics
+import subprocess
+import unicodedata
 import os
 import re
 import sys
@@ -339,11 +341,110 @@ def main(dry_run=False, only=None, remerge=False, refilter=False):
                                "count": len(merged), "events": merged}, indent=2, ensure_ascii=False))
     print(f"wrote {OUT}")
     print(f"wrote {write_city_files(json.loads(OUT.read_text()), OUT.parent / 'city')} city files to {OUT.parent / 'city'}")
+    if WHERE in ("aws", "proxy") and not dry_run:
+        print(f"trending: {write_trending(merged, OUT.parent / 'trending.json')}")
     cname = ROOT / "CNAME"
     sharepages.write(merged, ROOT, f"https://{cname.read_text().strip()}" if cname.exists() else "")
     print(f"wrote share pages to {ROOT / 's'}")
     n_shows, n_cities = seo.write(merged, ROOT, today)
     print(f"wrote {n_shows} show pages, {n_cities} city pages, sitemap.xml and robots.txt")
+
+
+# ---------- shared learning: what everyone taps, for "Trending" and "people also looked at" ----------
+# The page sends anonymous signals to our own cookie-free counter (the wallet server on this machine), as
+# "ticket:<kind>-<show>" so the counter keeps them with no change to it: t = went to book, v = saved or shared,
+# o = opened, m = a film tapped through to book, p-<a>-<b> = two shows looked at in one visit. <show> is an 8-hex
+# hash of the show's name and city (fnv8, the same on the page), so it holds across dates and the sellers' ID churn.
+SIGNAL = re.compile(r"^([tovm])-([0-9a-f]{8})$")
+PAIR = re.compile(r"^p-([0-9a-f]{8})-([0-9a-f]{8})$")
+SIGNAL_WEIGHT = {"t": 3, "v": 2, "o": 1, "m": 3}
+TREND_DAYS, TREND_HALF_LIFE = 14, 3.0
+
+
+def fnv8(text):
+    h = 0x811C9DC5
+    for ch in text:
+        h ^= ord(ch)
+        h = (h * 0x01000193) & 0xFFFFFFFF
+    return f"{h:08x}"
+
+
+def show_sig(e):
+    key = re.sub(r"[^a-z0-9]", "", re.sub(r"\|.*$", "", e["title"].lower()))
+    return fnv8(f"{key}|{e['city']}")
+
+
+def film_sig(m):
+    t = unicodedata.normalize("NFD", str(m.get("title") or "").lower())
+    t = re.sub(r"[\u0300-\u036f]", "", t)
+    t = re.sub(r"[^a-z0-9\u0900-\u097f]+", " ", t).strip()
+    return fnv8(f"{t}|{m.get('city', '')}")
+
+
+def read_counter(days=TREND_DAYS):
+    """The visit counter's daily totals, {day: {kind: {key: n}}}, read with the counter's own code on this machine."""
+    home = Path.home() / "wallet-server"
+    if not (home / "counts.py").exists():
+        return None
+    py = home / ".venv" / "bin" / "python"
+    env = {**os.environ, "DB_PATH": str(home / "data" / "wallet.db")}
+    out = subprocess.run([str(py) if py.exists() else sys.executable, "-c",
+                          f"import json, counts; print(json.dumps(counts.report({days})))"],
+                         cwd=home, env=env, capture_output=True, text=True, timeout=120)
+    if out.returncode:
+        print(f"  counter not readable: {out.stderr.strip()[-200:]}")
+        return None
+    return json.loads(out.stdout.strip().splitlines()[-1])
+
+
+def trending(report, events, films, today):
+    """Scores from the counter's daily totals: each signal weighted by kind and halved every three days."""
+    shows, movies, pairs = {}, {}, {}
+    for day, kinds in (report or {}).items():
+        try:
+            age = (date.fromisoformat(today) - date.fromisoformat(day[:10])).days
+        except ValueError:
+            continue
+        if age < 0 or age > TREND_DAYS:
+            continue
+        fade = 0.5 ** (age / TREND_HALF_LIFE)
+        for key, n in (kinds.get("ticket") or {}).items():
+            if m := SIGNAL.match(key):
+                target = movies if m.group(1) == "m" else shows
+                target[m.group(2)] = target.get(m.group(2), 0) + SIGNAL_WEIGHT[m.group(1)] * n * fade
+            elif m := PAIR.match(key):
+                a, b = m.groups()
+                for x, y in ((a, b), (b, a)):
+                    pairs.setdefault(x, {})[y] = pairs.setdefault(x, {}).get(y, 0) + n * fade
+    live = {show_sig(e) for e in events}
+    live_films = {film_sig(m) for m in films}
+    r2 = lambda v: round(v, 2)  # noqa: E731
+    return {
+        "shows": {k: r2(v) for k, v in sorted(shows.items()) if k in live and v >= 0.5},
+        "movies": {k: r2(v) for k, v in sorted(movies.items()) if k in live_films and v >= 0.5},
+        "pairs": {k: {y: r2(n) for y, n in sorted(v.items(), key=lambda kv: -kv[1])[:8] if y in live}
+                  for k, v in sorted(pairs.items()) if k in live and any(y in live for y in v)},
+    }
+
+
+def write_trending(events, path):
+    report = read_counter()
+    if report is None:
+        return "no counter here; left as it was"
+    films = []
+    try:
+        films = json.loads((path.parent / "movies.json").read_text()).get("movies", [])
+    except (OSError, ValueError):
+        pass
+    body = trending(report, events, films, date.today().isoformat())
+    old = {}
+    try:
+        old = json.loads(path.read_text())
+    except (OSError, ValueError):
+        pass
+    if {k: old.get(k) for k in body} != body:
+        path.write_text(json.dumps({"updated_at": now_iso(), "half_life_days": TREND_HALF_LIFE, **body}, separators=(",", ":")))
+    return f"{len(body['shows'])} shows, {len(body['movies'])} films, {len(body['pairs'])} with 'also looked at'"
 
 
 def write_city_files(listing, folder):
