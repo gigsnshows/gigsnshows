@@ -1224,12 +1224,35 @@
   const STOPWORDS = new Set(["the", "and", "for", "with", "live", "show", "shows", "near", "night", "tonight", "event", "events", "concert"]);
 
   // g/c/v/q: genres, categories, venues and search words you've shown interest in.
+  // a: names in the titles of shows you engaged with (artists, tours, series: "Bassi", "Diljit");
+  // l: their languages; ci: cities you chose or engaged with; pb: price bands; wk: weekend or weekday;
+  // mg/ml: genres and languages of films you tapped through to book.
   // ng/nv/nl: genres, venues and languages of shows you marked "Not for me"; hide: those shows.
-  const PROFILE_MAPS = ["g", "c", "v", "q", "ng", "nv", "nl"];
+  // r: the last shows you engaged with (for "Because you looked at …"), newest last.
+  const PROFILE_MAPS = ["g", "c", "v", "q", "a", "l", "ci", "pb", "wk", "mg", "ml", "ng", "nv", "nl"];
+  // Words in titles that say nothing about who or what the show is.
+  const TITLE_NOISE = new Set([...STOPWORDS, "tickets", "ticket", "tour", "india", "indian", "standup", "stand", "comedy", "comic", "music",
+    "musical", "festival", "fest", "edition", "special", "presents", "present", "from", "featuring", "feat", "with", "experience", "theatre",
+    "play", "drama", "party", "club", "season", "volume", "chapter", "part", "evening", "morning", "weekend", "sunday", "saturday", "friday",
+    "open", "mic", "jam", "session", "sessions", "tribute", "unplugged", "acoustic", "workshop", "kids", "family", "nights", "live", "this",
+    "that", "your", "best", "great", "new", "year", "years", "2026", "2027", "first", "last", "only", "more", "about", "what", "when"]);
+  const wordsCache = new Map();
+  let cityWords = null;
+  function titleWords(title) {
+    if (wordsCache.has(title)) return wordsCache.get(title);
+    if (!cityWords || cityWords.size < (data.cities || []).length) cityWords = new Set((data.cities || []).map(c => norm(c)));
+    const words = [...new Set(norm(String(title).replace(/\|.*$/, "")).split(" ")
+      .filter(w => w.length >= 4 && !/^\d+$/.test(w) && !TITLE_NOISE.has(w) && !cityWords.has(w)))].slice(0, 6);
+    wordsCache.set(title, words);
+    return words;
+  }
+  const priceBand = e => !e.price_from ? "" : e.price_from < 500 ? "under-500" : e.price_from < 1500 ? "500-1500" : "1500-plus";
+  const weekPart = e => { const d = new Date(e.date + "T12:00:00").getDay(); return d === 0 || d === 5 || d === 6 ? "weekend" : "weekday"; };
   function loadProfile() {
     let p = null;
     try { p = JSON.parse(localStorage.getItem(LS_PROFILE) || "null"); } catch {}
-    p = { t: Date.now(), g: {}, c: {}, v: {}, vl: {}, q: {}, ng: {}, nv: {}, nl: {}, hide: [], ...p };
+    p = { t: Date.now(), g: {}, c: {}, v: {}, vl: {}, q: {}, a: {}, l: {}, ci: {}, pb: {}, wk: {}, mg: {}, ml: {}, ng: {}, nv: {}, nl: {}, hide: [], r: [], ...p };
+    p.r = (p.r || []).filter(x => Date.now() - x.t < HALF_LIFE_DAYS * 86400000);
     const fade = 0.5 ** ((Date.now() - p.t) / (HALF_LIFE_DAYS * 86400000));
     for (const k of PROFILE_MAPS) {
       for (const [x, w] of Object.entries(p[k])) { if (w * fade < 0.05) delete p[k][x]; else p[k][x] = w * fade; }
@@ -1243,10 +1266,35 @@
   function remember(e, w) {
     if (!e) return;
     const p = loadProfile();
-    p.c[e.category] = (p.c[e.category] || 0) + w;
-    (e.genres || []).forEach(g => p.g[g] = (p.g[g] || 0) + w);
+    const add = (m, k, x) => { if (k) m[k] = (m[k] || 0) + x; };
+    add(p.c, e.category, w);
+    (e.genres || []).forEach(g => add(p.g, g, w));
     const v = venueKey(e);
-    if (v) { p.v[v] = (p.v[v] || 0) + w; p.vl[v] = e.venue.split(/[:|,]/)[0].trim(); }
+    if (v) { add(p.v, v, w); p.vl[v] = e.venue.split(/[:|,]/)[0].trim(); }
+    const words = titleWords(e.title);
+    words.forEach(t => add(p.a, t, w * 0.6));
+    (e.lang || []).forEach(l => add(p.l, l, w * 0.5));
+    add(p.ci, e.city, w * 0.5);
+    add(p.pb, priceBand(e), w * 0.3);
+    add(p.wk, weekPart(e), w * 0.3);
+    // the last shows you engaged with, a few facts each, so "Because you looked at …" works after the show itself is gone
+    const k = showKey(e), prev = p.r.find(x => x.k === k);
+    p.r = p.r.filter(x => x.k !== k).concat({ k, n: e.title.replace(/\|.*$/, "").trim().slice(0, 80), c: e.category, g: (e.genres || []).slice(0, 4),
+      v, a: words, w: (prev?.w || 0) + w, t: Date.now() }).slice(-20);
+    saveProfile(p);
+  }
+  // A film you tapped through to book: its genres and languages, for the order of "In cinemas" and the Movies tab.
+  function rememberMovie(m) {
+    if (!m) return;
+    const p = loadProfile();
+    (m.genres || []).forEach(g => p.mg[g] = (p.mg[g] || 0) + WEIGHT.ticket);
+    (m.lang || []).forEach(l => p.ml[l] = (p.ml[l] || 0) + WEIGHT.ticket);
+    if (m.city) p.ci[m.city] = (p.ci[m.city] || 0) + 1;
+    saveProfile(p);
+  }
+  function rememberCity(c, w = 1) {
+    const p = loadProfile();
+    p.ci[c] = (p.ci[c] || 0) + w;
     saveProfile(p);
   }
   function rememberGenre(g) {
@@ -1297,7 +1345,8 @@
       pruneStarted();
       afterAll.splice(0).forEach(f => { try { f(); } catch {} });
       // redraw only where all of India changes what's on screen, and not under someone's thumb
-      if (state.q.trim() || (missingSaved && state.tab === "all" && scrollY < 300 && document.getElementById("main").querySelector(".tray"))) renderList();
+      const quietHome = state.tab === "all" && scrollY < 300 && document.getElementById("main").querySelector(".tray");
+      if (state.q.trim() || ((missingSaved || otherCity()) && quietHome)) renderList();
     }).catch(() => { allPromise = null; }));
   }
 
@@ -1750,6 +1799,7 @@
     try { localStorage.setItem(LS_CITY, c); } catch {}
     if (c === state.city) return;
     track("choose_city", { city: c });
+    rememberCity(c);
     state.city = c; state.favVenue = "all";
     render();
     window.scrollTo({ top: 0 });
@@ -1793,7 +1843,8 @@
       const max = Math.max(0, ...Object.values(m));
       return max ? Object.fromEntries(Object.entries(m).map(([k, w]) => [k, w / max])) : {};
     };
-    return { g: scale(p.g), c: scale(p.c), v: scale(p.v), q: scale(p.q), raw: p };
+    return { g: scale(p.g), c: scale(p.c), v: scale(p.v), q: scale(p.q), a: scale(p.a), l: scale(p.l), ci: scale(p.ci),
+      pb: scale(p.pb), wk: scale(p.wk), mg: scale(p.mg), ml: scale(p.ml), raw: p };
   }
 
   // Genres you picked lead, well ahead of a whole category you picked; then what you've opened,
@@ -1804,6 +1855,7 @@
   function recommend(evs, prefs, saved, limit = 14) {
     const cats = new Set(prefs?.categories || []), likes = new Set(prefs?.genres || []), langs = new Set(prefs?.langs || []);
     const a = affinity(), hidden = new Set(a.raw.hide);
+    a.raw.r.filter(x => x.w >= WEIGHT.ticket).forEach(x => hidden.add(x.k));  // shows you've already gone to book
     const nope = e => Math.min((e.genres || []).reduce((s, g) => s + (a.raw.ng[g] || 0), 0), 3) * 1.2
       + Math.min((e.lang || []).reduce((s, l) => s + (a.raw.nl[l] || 0), 0), 3) * 1.2
       + Math.min(a.raw.nv[venueKey(e)] || 0, 2) * 1.5;
@@ -1817,6 +1869,9 @@
       return Math.min(liked, 2) * 4 + (cats.has(e.category) ? 1 : 0)
         + Math.min((e.genres || []).reduce((s, g) => s + (a.g[g] || 0), 0), 1.5) * 2.5
         + (a.c[e.category] || 0) + (a.v[venueKey(e)] || 0) * 2.5 + searched * 2
+        + Math.min(titleWords(e.title).reduce((s, t) => s + (a.a[t] || 0), 0), 1.5) * 3   // the artists and series you go for
+        + Math.max(0, ...(e.lang || []).map(l => a.l[l] || 0)) * 0.8
+        + (a.pb[priceBand(e)] || 0) * 0.4 + (a.wk[weekPart(e)] || 0) * 0.3
         + ((e.sources || [e.source]).length - 1)
         + (d <= 2 ? 0.6 : d <= 7 ? 0.4 : d <= 21 ? 0.15 : 0)
         + Math.min(e.price_from || 0, 3000) / 6000
@@ -1824,13 +1879,55 @@
     };
     const langOk = e => !langs.size || !(e.lang || []).length || e.lang.some(l => langs.has(l));
     let pool = evs.filter(e => !saved.has(e.id) && !hidden.has(showKey(e)) && langOk(e));
-    const matched = pool.filter(e => cats.has(e.category) || (e.genres || []).some(g => likes.has(g)));
+    // what you picked at the start, plus what you've since shown you go for (a kind of show, a genre, an artist)
+    const matched = pool.filter(e => cats.has(e.category) || (e.genres || []).some(g => likes.has(g))
+      || (a.c[e.category] || 0) >= 0.4 || (e.genres || []).some(g => (a.g[g] || 0) >= 0.5) || titleWords(e.title).some(t => (a.a[t] || 0) >= 0.5));
     if (matched.length >= 6) pool = matched;
     const seen = new Set();
     return pool.map(e => [score(e), e]).sort((x, y) => y[0] - x[0] || byDateTime(x[1], y[1]))
       .map(([, e]) => e)
       .filter(e => !seen.has(showKey(e)) && seen.add(showKey(e)))
       .slice(0, limit);
+  }
+
+  // "Because you looked at …": shows like the one you engaged with most recently (and strongly enough to count):
+  // the same artist or series first, then genre, venue and kind of show. Needs three to be worth a row.
+  function becauseYou(evs, saved) {
+    const p = loadProfile(), hidden = new Set(p.hide);
+    p.r.filter(x => x.w >= WEIGHT.ticket).forEach(x => hidden.add(x.k));
+    for (const seed of p.r.slice().reverse().filter(x => x.w >= WEIGHT.genre).slice(0, 3)) {
+      const like = e => {
+        const words = titleWords(e.title);
+        return seed.a.filter(t => words.includes(t)).length * 4 + (e.genres || []).filter(g => seed.g.includes(g)).length * 1.5
+          + (seed.v && venueKey(e) === seed.v ? 1.5 : 0) + (e.category === seed.c ? 0.5 : 0);
+      };
+      const seen = new Set([seed.k]);
+      const picks = evs.filter(e => !saved.has(e.id) && !hidden.has(showKey(e)))
+        .map(e => [like(e), e]).filter(([sc]) => sc >= 2).sort((x, y) => y[0] - x[0] || byDateTime(x[1], y[1]))
+        .map(([, e]) => e).filter(e => !seen.has(showKey(e)) && seen.add(showKey(e))).slice(0, 12);
+      if (picks.length >= 3) return { seed, picks };
+    }
+    return null;
+  }
+  // Another city you keep coming back to (chose or engaged with), if any: "For you in Pune".
+  function otherCity() {
+    const p = loadProfile();
+    const [c, w] = Object.entries(p.ci).filter(([k]) => k !== state.city && data.cities.includes(k)).sort((x, y) => y[1] - x[1])[0] || [];
+    return c && w >= 1.5 ? c : "";
+  }
+  // Rows of the kinds of show (and films) you engage with most come first; the rest keep their usual order.
+  function shelfOrder(keys) {
+    const p = loadProfile();
+    const film = Math.max(0, ...Object.values(p.ml));
+    const w = k => k === "movies" ? film : (p.c[k] || 0);
+    return keys.map((k, i) => [k, i]).sort((x, y) => w(y[0]) - w(x[0]) || x[1] - y[1]).map(([k]) => k);
+  }
+  // Films in the order you're likeliest to want: your languages and genres first, else the usual order.
+  function moviesForYou(list) {
+    const a = affinity();
+    if (!Object.keys(a.ml).length && !Object.keys(a.mg).length) return list;
+    const score = m => Math.max(0, ...(m.lang || []).map(l => a.ml[l] || 0)) * 2 + Math.min((m.genres || []).reduce((s, g) => s + (a.mg[g] || 0), 0), 1) * 1.5;
+    return list.map((m, i) => [m, score(m), i]).sort((x, y) => y[1] - x[1] || x[2] - y[2]).map(([m]) => m);
   }
 
   // One line on why "For you" looks the way it does.
@@ -1842,6 +1939,8 @@
     if (g) parts.push(genreName(g));
     const v = top(a.raw.v);
     if (v && a.raw.v[v] >= 2) parts.push(a.raw.vl[v]);
+    const artist = top(a.raw.a);
+    if (artist && a.raw.a[artist] >= 2.5) parts.push(artist.replace(/\b\w/g, ch => ch.toUpperCase()));
     const q = top(a.raw.q);
     if (q) parts.push(`your searches for “${q}”`);
     if (!parts.length && prefs?.categories?.length) parts.push(prefs.categories.map(catLabel).join(", "));
@@ -1885,6 +1984,14 @@
         <button class="see-all" data-onboard>${prefs ? "Edit" : "Personalise"}</button></span>`;
       sections.push(trayHtml("foryou", "For you", 0, recs.map(e => renderTile(e)), { seeAll: actions, note: forYouNote(prefs) }));
     }
+    const like = becauseYou(evs, new Set(list));
+    if (like) sections.push(trayHtml("because", `Because you looked at ${like.seed.n}`, 0, like.picks.map(e => renderTile(e)), { note: "Same artist, kind of show or venue" }));
+    const away = FULL ? otherCity() : "";
+    let elsewhere = "";
+    if (away) {
+      const there = recommend(data.events.filter(e => e.city === away && inWhen(e) && !isFestive(e)), prefs, new Set(list), 12);
+      if (there.length >= 3) elsewhere = trayHtml("elsewhere", `For you in ${away}`, 0, there.map(e => renderTile(e)), { note: `You often look at ${away} too` });
+    }
     const myLists = readLS(LS_LISTS, []);
     if (wannaGo.length || myLists.length) {
       const chips = `<div class="list-chips">${myLists.map(l => `<button class="chip" data-list-open="${esc(l.id)}">${esc(l.n === "Our Wanna Go" ? "Our shows" : l.n)}</button>`).join("")}
@@ -1899,6 +2006,7 @@
     if (tonight.length) sections.push(trayHtml("tonight", "Tonight", tonight.length, tonight.map(e => renderTile(e))));
     if (weekend.length) sections.push(trayHtml("weekend", "This Weekend", weekend.length, weekend.map(e => renderTile(e))));
     if (justAnnounced.length) sections.push(trayHtml("new", "Just Announced", justAnnounced.length, justAnnounced.map(e => renderTile(e))));
+    if (elsewhere) sections.push(elsewhere);
     if (festive.length) sections.push(trayHtml("navratri", "Garba & Dandiya nights", festive.length, festive.slice(0, 24).map(e => renderTile(e))));
 
     const activeVenue = FAVOURITE_VENUES.find(v => v.key === state.favVenue);
@@ -1915,14 +2023,16 @@
       empty: activeVenue ? `No upcoming shows at <b>${esc(activeVenue.name)}</b> yet — check back soon.` : `Nothing from your favourite venues in ${esc(state.city)} right now.`,
     }));
 
-    const showing = cityMovies().filter(m => !isComingSoon(m));
-    if (showing.length) sections.push(trayHtml("movies", "In cinemas", showing.length, showing.slice(0, 20).map(renderMovieTile),
-      { seeAll: seeAllFor("movies"), unit: "movie" }));
-
+    // the films row and one row per kind of show, the kinds you engage with most first
+    const shelves = {};
+    const showing = moviesForYou(cityMovies().filter(m => !isComingSoon(m)));
+    if (showing.length) shelves.movies = trayHtml("movies", "In cinemas", showing.length, showing.slice(0, 20).map(renderMovieTile),
+      { seeAll: seeAllFor("movies"), unit: "movie" });
     TABS.filter(t => t.key !== "all" && t.key !== "movies").forEach(t => {
       const items = groupShows(evs.filter(e => e.category === t.key).sort(byDateTime));
-      if (items.length) sections.push(trayHtml(t.key, t.label, items.length, items.slice(0, 14).map(e => renderTile(e)), { seeAll: seeAllFor(t.key) }));
+      if (items.length) shelves[t.key] = trayHtml(t.key, t.label, items.length, items.slice(0, 14).map(e => renderTile(e)), { seeAll: seeAllFor(t.key) });
     });
+    shelfOrder(Object.keys(shelves)).forEach(k => sections.push(shelves[k]));
 
     const nothing = state.when
       ? `<div class="empty"><b>Nothing listed in ${esc(state.city)} ${esc(whenText())}.</b><br>Try another day, or <button class="see-all" data-when="">any time</button>.</div>`
@@ -2189,7 +2299,7 @@
         ${langs.map(l => `<button class="chip" data-movie-lang="${esc(l)}" aria-pressed="${movieLang === l}">${esc(l)}<small>${counts[l]}</small></button>`).join("")}
       </div>` : "";
     const shown = movieLang ? all.filter(m => (m.lang || []).includes(movieLang)) : all;
-    const now = shown.filter(m => !isComingSoon(m));
+    const now = moviesForYou(shown.filter(m => !isComingSoon(m)));
     const soon = shown.filter(isComingSoon).sort((a, b) => a.release.localeCompare(b.release));
     main.innerHTML = bar
       + (now.length ? trayHtml("movies-now", "Now showing", now.length, now.map(renderMovieTile), { unit: "movie" }) : "")
@@ -2204,6 +2314,7 @@
       const film = moviesData.find(m => m.id === tile.dataset.movie);
       const platform = a.dataset.movieBook || (film ? movieOrder(film)[0] : "");
       track("movie_click", { platform: platform || "tile", city: state.city });
+      rememberMovie(film);
       if (platform) count({ e: "ticket:" + platform.toLowerCase() + "-movies" });  // our own totals: how clicks split between the sites
     }
   });
@@ -2494,7 +2605,7 @@
           <p>Leave all off for any. Shows that don't say which language stay in.</p>
           <div class="chips">${languageList().map(([slug, label]) =>
             `<button class="chip" data-ob-lang="${slug}" aria-pressed="${ob.langs.has(slug)}">${esc(label)}</button>`).join("")}</div></div>
-        <p class="ob-forget">For you also learns from the shows you open, save, share, search for and mark “Not for me” — kept in this browser only.
+        <p class="ob-forget">For you also learns from what you do here: the shows and films you open, book, save, share and search for, the artists, venues, languages and cities you go for, and what you mark “Not for me”. Kept in this browser only.
           ${hasActivity() ? `<button data-ob="forget">Forget what I've browsed</button>` : ""}</p>
         <div class="ob-actions"><button class="ob-back" data-ob="back">‹ Back</button><button class="ob-primary" data-ob="done">Show my picks</button></div>
       </div>`;
