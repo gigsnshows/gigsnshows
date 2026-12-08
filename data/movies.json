@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T04:00:36+00:00",
+ "updated_at": "2026-12-08T05:57:55+00:00",
  "movies": [
   {
    "id": "ahmedabad-eetha",
@@ -6046,13 +6046,16 @@
    "key": "dunepartone",
    "title": "Dune: Part One (2021)",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dune-part-one-2021-movie-tickets-in-chennai-MV141858"
+    "District": "https://www.district.in/movies/dune-part-one-2021-movie-tickets-in-chennai-MV141858",
+    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/dune/ET00122526"
    },
    "rank": {
-    "District": 27
+    "District": 27,
+    "BookMyShow": 6
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/dune-9783bed0-e711-11f1-ac5d-0f729ecaca65.jpg",
    "cert": "UA",
@@ -6071,7 +6074,8 @@
    "about": "After House Atreides is betrayed, Paul and Lady Jessica seek refuge in Arrakis' vast deserts. Meeting Fremen leaders Stilgar and Chani, Paul discovers that his visions may reshape the fate of the universe.",
    "trailer": "HGF4jok6e4s",
    "lang": [
-    "English"
+    "English",
+    "Hindi"
    ],
    "seen": "2026-12-08",
    "showtimes": {
@@ -9690,9 +9694,9 @@
    "seen": "2026-12-08"
   },
   {
-   "id": "goa-dunepartthree",
+   "id": "goa-duneparttwo",
    "city": "Goa",
-   "key": "dunepartthree",
+   "key": "duneparttwo",
    "title": "Dune: Part Three",
    "sources": [
     "BookMyShow"
@@ -9711,9 +9715,9 @@
    "seen": "2026-12-08"
   },
   {
-   "id": "goa-duneparttwo",
+   "id": "goa-dune",
    "city": "Goa",
-   "key": "duneparttwo",
+   "key": "dune",
    "title": "Dune",
    "sources": [
     "BookMyShow"
@@ -14349,13 +14353,16 @@
    "key": "dunepartone",
    "title": "Dune: Part One (2021)",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dune-part-one-2021-movie-tickets-in-kolkata-MV141858"
+    "District": "https://www.district.in/movies/dune-part-one-2021-movie-tickets-in-kolkata-MV141858",
+    "BookMyShow": "https://in.bookmyshow.com/movies/kolkata/dune/ET00122526"
    },
    "rank": {
-    "District": 3
+    "District": 3,
+    "BookMyShow": 10
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/dune-9783bed0-e711-11f1-ac5d-0f729ecaca65.jpg",
    "cert": "UA",
@@ -14374,7 +14381,8 @@
    "about": "After House Atreides is betrayed, Paul and Lady Jessica seek refuge in Arrakis' vast deserts. Meeting Fremen leaders Stilgar and Chani, Paul discovers that his visions may reshape the fate of the universe.",
    "trailer": "HGF4jok6e4s",
    "lang": [
-    "English"
+    "English",
+    "Hindi"
    ],
    "seen": "2026-12-08",
    "showtimes": {
