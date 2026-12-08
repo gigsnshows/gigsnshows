@@ -392,9 +392,11 @@ def read_counter(days=TREND_DAYS):
                           f"import json, counts; print(json.dumps(counts.report({days})))"],
                          cwd=home, env=env, capture_output=True, text=True, timeout=120)
     if out.returncode:
-        print(f"  counter not readable: {out.stderr.strip()[-200:]}")
-        return None
-    return json.loads(out.stdout.strip().splitlines()[-1])
+        return {"_error": out.stderr.strip()[-300:] or f"exit {out.returncode}"}
+    try:
+        return json.loads(out.stdout.strip().splitlines()[-1])
+    except (ValueError, IndexError):
+        return {"_error": f"unexpected output: {out.stdout.strip()[-200:]}"}
 
 
 def trending(report, events, films, today):
@@ -431,6 +433,14 @@ def write_trending(events, path):
     report = read_counter()
     if report is None:
         return "no counter here; left as it was"
+    # what the counter held, so a run's result can be seen in the file itself (the collector's log isn't kept)
+    if "_error" in report:
+        status = f"counter not readable: {report['_error']}"
+        report = {}
+    else:
+        keys = [k for kinds in report.values() if isinstance(kinds, dict) for k in (kinds.get("ticket") or {})]
+        status = (f"read {len(report)} days; {sum(1 for k in keys if SIGNAL.match(k) or PAIR.match(k))} signal entries, "
+                  f"{len(keys)} ticket entries in all")
     films = []
     try:
         films = json.loads((path.parent / "movies.json").read_text()).get("movies", [])
@@ -442,9 +452,10 @@ def write_trending(events, path):
         old = json.loads(path.read_text())
     except (OSError, ValueError):
         pass
-    if {k: old.get(k) for k in body} != body:
-        path.write_text(json.dumps({"updated_at": now_iso(), "half_life_days": TREND_HALF_LIFE, **body}, separators=(",", ":")))
-    return f"{len(body['shows'])} shows, {len(body['movies'])} films, {len(body['pairs'])} with 'also looked at'"
+    if {k: old.get(k) for k in body} != body or old.get("status") != status:
+        path.write_text(json.dumps({"updated_at": now_iso(), "status": status, "half_life_days": TREND_HALF_LIFE, **body},
+                                   separators=(",", ":")))
+    return f"{status}: {len(body['shows'])} shows, {len(body['movies'])} films, {len(body['pairs'])} with 'also looked at'"
 
 
 def write_city_files(listing, folder):
