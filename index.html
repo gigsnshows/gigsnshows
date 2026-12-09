@@ -1176,6 +1176,9 @@
     try {
       let host = "";
       try { host = new URL(document.referrer).hostname; } catch {}
+      // ChatGPT, Perplexity and others often send no referrer but tag the link (utm_source=chatgpt.com): pass that on as
+      // where the visit came from, so our counter files it under ChatGPT instead of "direct"
+      if (!host && /^[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(LANDED_FROM)) host = LANDED_FROM.toLowerCase();
       const body = JSON.stringify({ r: host, s: LANDED_FROM, w: innerWidth, ...fields });
       fetch("https://api.gigsnshows.com/hit", { method: "POST", body, mode: "no-cors", credentials: "omit", keepalive: true }).catch(() => {});
     } catch {}
