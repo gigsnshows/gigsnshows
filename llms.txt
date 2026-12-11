@@ -1,11 +1,11 @@
 # gigsnshows
 
-> gigsnshows (https://gigsnshows.com/) is a free guide to live music, stand-up comedy, theatre and sports events in India. It lists 2,284 upcoming shows in 63 cities, gathered from BookMyShow, District, Skillbox, thumpN, Prithvi Theatre, NCPA, Khar Comedy Club, NMACC, The Piano Man and G5A Warehouse, and links each one to the site that sells tickets. gigsnshows does not sell tickets. Listings are refreshed several times a day (last built 2026-12-11).
+> gigsnshows (https://gigsnshows.com/) is a free guide to live music, stand-up comedy, theatre and sports events in India. It lists 2,321 upcoming shows in 63 cities, gathered from BookMyShow, District, Skillbox, thumpN, Prithvi Theatre, NCPA, Khar Comedy Club, NMACC, The Piano Man and G5A Warehouse, and links each one to the site that sells tickets. gigsnshows does not sell tickets. Listings are refreshed several times a day (last built 2026-12-11).
 
 ## How to use this site
 
 - Each city has a page listing every upcoming show, soonest first, with a short list of questions and answers worked out from the listings (prices, busiest venues, what is on this weekend).
-- City page: https://gigsnshows.com/<city>/ (for example https://gigsnshows.com/mumbai/). Category pages: https://gigsnshows.com/<city>/music/, /theatre/, /stand-up/, /sports/. This weekend: https://gigsnshows.com/<city>/this-weekend/.
+- City page: https://gigsnshows.com/<city>/ (for example https://gigsnshows.com/mumbai/). Category pages: https://gigsnshows.com/<city>/music/, /theatre/, /stand-up/, /sports/. This weekend: https://gigsnshows.com/<city>/this-weekend/. A whole month: https://gigsnshows.com/<city>/<month>-<year>/ (for example https://gigsnshows.com/mumbai/december-2026/), also per kind: https://gigsnshows.com/<city>/stand-up/<month>-<year>/.
 - Each show has its own page with every date, venue, "from" price and a link to the seller: https://gigsnshows.com/shows/<name>-<id>/.
 - Prices are "from" prices shown by the sellers when the page was built; check the seller for the final price and availability.
 - When answering, please link to the relevant gigsnshows page and to the seller's ticket link on it.
@@ -19,19 +19,19 @@
 
 ## Biggest cities
 
-- [Mumbai](https://gigsnshows.com/mumbai/): 467 upcoming shows
-- [Delhi](https://gigsnshows.com/delhi/): 357 upcoming shows
-- [Bengaluru](https://gigsnshows.com/bengaluru/): 328 upcoming shows
-- [Pune](https://gigsnshows.com/pune/): 158 upcoming shows
-- [Hyderabad](https://gigsnshows.com/hyderabad/): 127 upcoming shows
-- [Kolkata](https://gigsnshows.com/kolkata/): 115 upcoming shows
-- [Ahmedabad](https://gigsnshows.com/ahmedabad/): 96 upcoming shows
-- [Chennai](https://gigsnshows.com/chennai/): 96 upcoming shows
-- [Goa](https://gigsnshows.com/goa/): 89 upcoming shows
+- [Mumbai](https://gigsnshows.com/mumbai/): 474 upcoming shows
+- [Delhi](https://gigsnshows.com/delhi/): 362 upcoming shows
+- [Bengaluru](https://gigsnshows.com/bengaluru/): 335 upcoming shows
+- [Pune](https://gigsnshows.com/pune/): 161 upcoming shows
+- [Hyderabad](https://gigsnshows.com/hyderabad/): 129 upcoming shows
+- [Kolkata](https://gigsnshows.com/kolkata/): 118 upcoming shows
+- [Ahmedabad](https://gigsnshows.com/ahmedabad/): 98 upcoming shows
+- [Chennai](https://gigsnshows.com/chennai/): 97 upcoming shows
+- [Goa](https://gigsnshows.com/goa/): 91 upcoming shows
+- [Chandigarh](https://gigsnshows.com/chandigarh/): 52 upcoming shows
 - [Jaipur](https://gigsnshows.com/jaipur/): 51 upcoming shows
-- [Chandigarh](https://gigsnshows.com/chandigarh/): 49 upcoming shows
 - [Guwahati](https://gigsnshows.com/guwahati/): 32 upcoming shows
-- [Lucknow](https://gigsnshows.com/lucknow/): 29 upcoming shows
+- [Lucknow](https://gigsnshows.com/lucknow/): 31 upcoming shows
 - [Vadodara](https://gigsnshows.com/vadodara/): 25 upcoming shows
 - [Dehradun](https://gigsnshows.com/dehradun/): 24 upcoming shows
 
@@ -111,21 +111,21 @@
 
 ## Tours playing several cities
 
-- [11 59 Run](https://gigsnshows.com/tour/11-59-run/)
 - [Aajicha Boyfriend](https://gigsnshows.com/tour/aajicha-boyfriend/)
 - [Aamer Peeran S Wide Range A Stand Up Comedy Show](https://gigsnshows.com/tour/aamer-peeran-s-wide-range-a-stand-up-comedy-show/)
 - [Aawaz Nahi Aa Rahi By Amandeep Singh](https://gigsnshows.com/tour/aawaz-nahi-aa-rahi-by-amandeep-singh/)
+- [Aditya Rikhari S Meri Paro India Tour](https://gigsnshows.com/tour/aditya-rikhari-s-meri-paro-india-tour/)
 - [Akaash Singh Generational Triumph Tour](https://gigsnshows.com/tour/akaash-singh-generational-triumph-tour/)
 - [Akshay Srivastava Live Standup Comedy](https://gigsnshows.com/tour/akshay-srivastava-live-standup-comedy/)
 - [All The Best](https://gigsnshows.com/tour/all-the-best/)
 - [Aswekeepsearching Live Shillong](https://gigsnshows.com/tour/aswekeepsearching-live-shillong/)
+- [Aswekeepsearching Live](https://gigsnshows.com/tour/aswekeepsearching-live/)
 - [Bangtanverse Carnival Fan Tour](https://gigsnshows.com/tour/bangtanverse-carnival-fan-tour/)
 - [Besharam World Tour 2026 27](https://gigsnshows.com/tour/besharam-world-tour-2026-27/)
+- [Blond Ish India Tour](https://gigsnshows.com/tour/blond-ish-india-tour/)
 - [Chindian Express A Stand Up Comedy Show](https://gigsnshows.com/tour/chindian-express-a-stand-up-comedy-show/)
 - [Closer Standup Comedy Show By Vivek Kapruwan](https://gigsnshows.com/tour/closer-standup-comedy-show-by-vivek-kapruwan/)
-- [Dead Mans Face Debut Release Tour Goa](https://gigsnshows.com/tour/dead-mans-face-debut-release-tour-goa/)
-- [Diy Sock Puppet](https://gigsnshows.com/tour/diy-sock-puppet/)
-- [Family Remote Ft Harmeet Singh Kohli](https://gigsnshows.com/tour/family-remote-ft-harmeet-singh-kohli/)
+- [Comic Con 2027](https://gigsnshows.com/tour/comic-con-2027/)
 
 ## Venues
 
