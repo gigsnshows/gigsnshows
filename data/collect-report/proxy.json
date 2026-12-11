@@ -2,6 +2,63 @@
  "machine": "proxy",
  "runs": [
   {
+   "at": "2026-12-11T09:48:45Z",
+   "sources": {
+    "BookMyShow": {
+     "total": 858,
+     "cities": {
+      "Mumbai": 658,
+      "Delhi": 20,
+      "Bengaluru": 20,
+      "Pune": 20,
+      "Hyderabad": 20,
+      "Chennai": 20,
+      "Kolkata": 20,
+      "Ahmedabad": 20,
+      "Jaipur": 20,
+      "Goa": 20,
+      "Chandigarh": 20
+     },
+     "proxy_mb": 0.2
+    },
+    "BookMyShow Plays": {
+     "total": 291,
+     "cities": {
+      "Mumbai": 104,
+      "Delhi": 18,
+      "Bengaluru": 25,
+      "Pune": 66,
+      "Hyderabad": 18,
+      "Chennai": 18,
+      "Kolkata": 22,
+      "Ahmedabad": 15,
+      "Jaipur": 2,
+      "Goa": 0,
+      "Chandigarh": 3
+     },
+     "proxy_mb": 26.7
+    },
+    "BookMyShow Sports": {
+     "total": 111,
+     "cities": {
+      "Mumbai": 29,
+      "Delhi": 19,
+      "Bengaluru": 22,
+      "Pune": 10,
+      "Hyderabad": 12,
+      "Chennai": 12,
+      "Kolkata": 4,
+      "Ahmedabad": 2,
+      "Jaipur": 1,
+      "Goa": 0,
+      "Chandigarh": 0
+     },
+     "proxy_mb": 26.9
+    }
+   },
+   "proxy_mb": 53.8
+  },
+  {
    "at": "2026-12-11T05:58:23Z",
    "sources": {
     "BookMyShow": {
@@ -478,63 +535,6 @@
     }
    },
    "proxy_mb": 62.4
-  },
-  {
-   "at": "2026-12-08T09:53:55Z",
-   "sources": {
-    "BookMyShow": {
-     "total": 883,
-     "cities": {
-      "Mumbai": 684,
-      "Delhi": 20,
-      "Bengaluru": 19,
-      "Pune": 20,
-      "Hyderabad": 20,
-      "Chennai": 20,
-      "Kolkata": 20,
-      "Ahmedabad": 20,
-      "Jaipur": 20,
-      "Goa": 20,
-      "Chandigarh": 20
-     },
-     "proxy_mb": 0.2
-    },
-    "BookMyShow Plays": {
-     "total": 250,
-     "cities": {
-      "Mumbai": 67,
-      "Delhi": 15,
-      "Bengaluru": 17,
-      "Pune": 65,
-      "Hyderabad": 27,
-      "Chennai": 16,
-      "Kolkata": 23,
-      "Ahmedabad": 15,
-      "Jaipur": 2,
-      "Goa": 0,
-      "Chandigarh": 3
-     },
-     "proxy_mb": 29.3
-    },
-    "BookMyShow Sports": {
-     "total": 98,
-     "cities": {
-      "Mumbai": 10,
-      "Delhi": 19,
-      "Bengaluru": 23,
-      "Pune": 10,
-      "Hyderabad": 15,
-      "Chennai": 14,
-      "Kolkata": 4,
-      "Ahmedabad": 2,
-      "Jaipur": 1,
-      "Goa": 0,
-      "Chandigarh": 0
-     },
-     "proxy_mb": 28.5
-    }
-   },
-   "proxy_mb": 58.0
   }
  ]
 }
