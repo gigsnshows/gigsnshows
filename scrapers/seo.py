@@ -1425,45 +1425,92 @@ def artists_index(groups, today):
                 ld=[breadcrumb_ld([("Home", ""), ("Artists", "artists/")])])
 
 
+CITY_WORDS = None  # regex of city names (and their other spellings), set from the listings for each run
+OTHER_SPELLINGS = ("bangalore", "bombay", "new delhi", "delhi ncr", "gurgaon", "gurugram", "noida", "navi mumbai", "thane",
+                   "pondicherry", "trivandrum", "vizag", "cochin", "calcutta", "madras", "mysore", "baroda", "ncr")
+GENERIC_TOUR = re.compile(r"^(?:(?:jam|jamming|open|mic|comedy|night|nights|live|music|karaoke|standup|stand|up|show|party|"
+                          r"special|year|end|edition|sundowner|unplugged|session|sessions|the|a|in|at|and|of|with)\s*)+$", re.I)
+
+
+def tour_name(title):
+    """The show's name without the city in it: "Gotilo India Tour ft. Aditya Gadhvi - Bengaluru" -> "Gotilo India Tour
+    ft. Aditya Gadhvi", so its dates in every city come together on one tour page."""
+    t = re.sub(r"\|.*$", "", title or "")
+    if CITY_WORDS:
+        t = CITY_WORDS.sub(" ", t)
+    t = re.sub(r"\(\s*\)", " ", t)
+    t = re.sub(r"\s+(?:in|at)\s*(?=[-–—:|,(]|$)", " ", t, flags=re.I)   # "Live in – Debut India Tour" -> "Live – Debut India Tour"
+    t = re.sub(r"\s+", " ", t).strip(" -–—,:/(")
+    t = re.sub(r"\s+(?:in|at|-|–)\s*$", "", t, flags=re.I).strip(" -–—,:/(")
+    return t
+
+
 def tour_groups(shows):
-    """show title key -> its shows in different cities, for the same show touring 3+ cities."""
+    """tour name -> its shows in different cities, for the same show (same kind) touring 3+ cities."""
+    global CITY_WORDS
+    names = {s.city.lower() for s in shows if s.city != "Unknown"} | set(OTHER_SPELLINGS)
+    CITY_WORDS = re.compile(r"\b(" + "|".join(sorted(map(re.escape, names), key=len, reverse=True)) + r")\b", re.I)
     g = defaultdict(list)
     for s in shows:
-        if s.city != "Unknown":
-            g[show_key(s.title)].append(s)
-    return {k: sorted(v, key=lambda s: (s.first["date"], s.city)) for k, v in g.items() if k and len({s.city for s in v}) >= MIN_TOUR_CITIES}
+        if s.city == "Unknown":
+            continue
+        name = tour_name(s.title)
+        k = re.sub(r"[^a-z0-9]", "", name.lower())
+        if len(k) >= 8 and not GENERIC_TOUR.match(name):
+            g[(k, s.category)].append(s)
+    return {k: sorted(v, key=lambda s: (s.first["date"], s.city)) for k, v in g.items() if len({s.city for s in v}) >= MIN_TOUR_CITIES}
 
 
 def tour_path(group):
-    return f"tour/{slug(clip(group[0].title, 60))}/"
+    return f"tour/{slug(clip(tour_name(group[0].title), 60))}/"
 
 
-def tour_page(group, today):
-    """/tour/<show>/ : one show playing in several cities, with every date. For searches like "<artist> india tour"."""
-    title = group[0].title
+def tour_page(group, today, artist=None):
+    """/tour/<show>/ : one show playing in several cities, with every date, venue and price, city by city in date
+    order. For searches like "<artist> india tour", "<artist> concert dates" and "is <artist> coming to <city>"."""
+    name = clip(tour_name(group[0].title), 70)
     path = tour_path(group)
     cities = []
-    for s in group:
-        if s.city not in cities:
-            cities.append(s.city)
-    first_day, last_day = group[0].first["date"], max(e["date"] for s in group for e in s.events)
-    h1 = f"{clip(title, 70)}: dates and cities"
-    lead = f"{clip(title, 70)} is listed in {len(cities)} cities, {when_range(first_day, last_day)}: {human_list(cities[:8])}{' and more' if len(cities) > 8 else ''}."
-    rows = "".join(
-        f'<li><div><b>{esc(c)}</b><span>' + esc("; ".join(f"{when(e)} · {venue_short(e)}" for s in group if s.city == c for e in s.events[:3])) + "</span></div>"
-        + "".join(f'<a class="btn alt" href="/{s.path}">Details and tickets</a>' for s in group if s.city == c)[:400] + "</li>"
-        for c in cities)
-    qa = [(f"Which cities is {clip(title, 70)} coming to?", f"It is listed in {human_list(cities)}."),
-          (f"When does {clip(title, 70)} start?", f"The first listed date is {when_range(first_day, first_day)} in {group[0].city}.")]
-    body = f"""<p class="crumbs"><a href="/">Home</a> › {esc(clip(title, 50))}</p>
+    for x in group:
+        if x.city not in cities:
+            cities.append(x.city)
+    all_events = sorted((e for x in group for e in x.events), key=lambda e: (e["date"], e.get("time") or ""))
+    first_day, last_day = all_events[0]["date"], all_events[-1]["date"]
+    prices = sorted(x.price for x in group if x.price)
+    years = sorted({d[:4] for d in (first_day, last_day)})
+    yr = years[0] if len(years) == 1 else f"{years[0]}-{years[1][2:]}"
+    noun = KIND.get(group[0].category, "show")
+    h1 = f"{name}: tour dates, cities and tickets"
+    lead = (f"{name} is listed in {len(cities)} cities with {len(all_events)} {'date' if len(all_events) == 1 else 'dates'}, "
+            f"{when_range(first_day, last_day)}: {human_list(cities[:10])}{' and more' if len(cities) > 10 else ''}."
+            + (f" Tickets from {rupees(prices[0])}." if prices else ""))
+    nxt = all_events[0]
+    rows = []
+    for c in cities:
+        here = [x for x in group if x.city == c]
+        evs = sorted((e for x in here for e in x.events), key=lambda e: e["date"])
+        dates = "; ".join(f"{when(e)} · {venue_short(e)}" + (f" · from {rupees(e['price_from'])}" if e.get("price_from") else "") for e in evs[:6])
+        more = f" (+{len(evs) - 6} more)" if len(evs) > 6 else ""
+        rows.append(f'<li><div><b>{esc(c)}</b><span>{esc(dates + more)}</span></div>'
+                    + "".join(f'<a class="btn alt" href="/{x.path}">Tickets in {esc(c)}</a>' for x in here[:1]) + "</li>")
+    qa = [(f"Which cities is {name} coming to?", f"It is listed in {human_list(cities)}."),
+          (f"When is the next {name} {noun}?", f"{when(nxt)} at {venue_short(nxt)}, {nxt['city']}."),
+          (f"How many {name} shows are there?", f"{len(all_events)} {'date is' if len(all_events) == 1 else 'dates are'} listed across {len(cities)} cities, {when_range(first_day, last_day)}.")]
+    if len(prices) >= 2:
+        qa.append((f"How much are {name} tickets?",
+                   f"Listed prices start from {rupees(prices[0])}" + (f"; the highest starting price is {rupees(prices[-1])}" if prices[-1] != prices[0] else "")
+                   + " (\"from\" prices; the final price depends on the ticket type and city)."))
+    body = f"""<p class="crumbs"><a href="/">Home</a> › {esc(clip(name, 50))}</p>
 <h1>{esc(h1)}</h1><p class="lead">{esc(lead)}</p>
-<p class="upd">Updated {today.day} {today:%B %Y}. Dates and prices are refreshed several times a day.</p>
-<ul class="dates">{rows}</ul>
-{faq_html(qa, f"About {clip(title, 50)}")}"""
+<p class="upd">Next: {esc(when(nxt))}, {esc(nxt['city'])} · Updated {today.day} {today:%B %Y}. Dates and prices are refreshed several times a day.</p>
+<ul class="dates">{''.join(rows)}</ul>
+{faq_html(qa, f"About {clip(name, 50)}")}"""
     ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": h1,
-           "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{s.path}", "name": f"{s.title}, {s.city}"} for i, s in enumerate(group[:50])]},
-          breadcrumb_ld([("Home", ""), (clip(title, 50), path)]), faq_ld(qa)]
-    return path, page(f"{clip(title, 46)}: dates and cities | gigsnshows", clip(lead, 158), path, body, ld=ld)
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{x.path}", "name": f"{x.title}, {x.city}"} for i, x in enumerate(group[:50])]},
+          breadcrumb_ld([("Home", ""), (clip(name, 50), path)]), faq_ld(qa)]
+    title = (f"{clip(name, 44)} dates {yr} | gigsnshows" if re.search(r"\btour\b", name, re.I)
+             else f"{clip(name, 38)} tour dates {yr} | gigsnshows")
+    return path, page(title, clip(lead, 158), path, body, ld=ld)
 
 
 def when_range(a, b):
@@ -1857,6 +1904,7 @@ def write(events, root, today=None):
     shows = build_shows(events)
     out = {}  # path -> html
     venues, tours = venue_groups(shows), tour_groups(shows)
+    tour_of = {x.id: tg for tg in tours.values() for x in tg}
     global ARTISTS_LIVE
     artists = artist_groups(shows)
     ARTISTS_LIVE = bool(artists)
@@ -1876,9 +1924,9 @@ def write(events, root, today=None):
         vg = venues.get((s.city, venue_short(s.first)))
         if vg:
             hubs.append(f'<a href="/{venue_path(s.city, venue_short(s.first))}">All shows at {esc(venue_short(s.first))}</a>')
-        tg = tours.get(show_key(s.title))
+        tg = tour_of.get(s.id)
         if tg:
-            hubs.append(f'<a href="/{tour_path(tg)}">{esc(s.title if len(s.title) < 40 else "This show")} in {len({x.city for x in tg})} cities</a>')
+            hubs.append(f'<a href="/{tour_path(tg)}">{esc(tour_name(s.title) if len(tour_name(s.title)) < 40 else "This show")} in {len({x.city for x in tg})} cities</a>')
         if s.id in artist_of:
             hubs.append(f'<a href="/{artist_path(artist_of[s.id])}">All {esc(artist_of[s.id])} shows</a>')
         ctx = {"artist": artist_of.get(s.id), "venue_count": len(vg) if vg else 0,
@@ -1955,6 +2003,10 @@ def write(events, root, today=None):
     for tg in tours.values():
         tp = tour_page(tg, today_d)
         out[tp[0] + "index.html"] = tp[1]
+        for x in tg:   # the address this tour had before city names were taken out of tour names: send it on
+            legacy = f"tour/{slug(clip(x.title, 60))}/"
+            if legacy != tp[0] and legacy + "index.html" in prev_pages and legacy + "index.html" not in out:
+                out[legacy + "index.html"] = moved_page(tp[0])
     for aname, agroup in artists.items():
         ap_ = artist_page(aname, agroup, today_d)
         out[ap_[0] + "index.html"] = ap_[1]

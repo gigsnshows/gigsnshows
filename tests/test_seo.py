@@ -497,3 +497,14 @@ def test_month_pages_list_the_month_week_by_week(tmp_path):
     seo.write(evs2, tmp_path, date(2027, 1, 2))
     h = p.read_text()
     assert "noindex" in h and 'href="/mumbai/january-2027/"' in h
+
+
+def test_tour_pages_join_city_named_titles():
+    evs = [ev(str(i), f"Gotilo India Tour ft. Aditya Gadhvi - {c}", f"2027-01-{10 + i}", city=c)
+           for i, c in enumerate(["Mumbai", "Delhi", "Pune", "Bengaluru"])]
+    evs += [ev(str(10 + i), f"Jamming Night - {c}", f"2027-01-{10 + i}", city=c) for i, c in enumerate(["Mumbai", "Delhi", "Pune"])]
+    groups = seo.tour_groups(seo.build_shows(evs))
+    assert len(groups) == 1                                     # one tour, and no "tour" of unrelated jam nights
+    path, html_ = seo.tour_page(next(iter(groups.values())), date(2027, 1, 1))
+    assert path == "tour/gotilo-india-tour-ft-aditya-gadhvi/"
+    assert "Gotilo India Tour ft. Aditya Gadhvi dates 2027 | gigsnshows" in html_ and "4 cities with 4 dates" in html_
