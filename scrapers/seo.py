@@ -817,6 +817,11 @@ def city_page(city, shows, category=None, today=None, other_cities=()):
             n = len(shows_between(shows, d, d))
             if n:
                 cats += f'<a href="/{city_slug}/{w}/">{lab} ({n})</a>'
+    this_m = today.replace(day=1)
+    for m in (this_m, (this_m + timedelta(days=32)).replace(day=1)):   # the month pages, where there are enough shows
+        n = len(month_shows(pool, m, today))
+        if n >= MIN_MONTH_SHOWS:
+            cats += f'<a href="/{city_slug}/{CATEGORIES[category][0] + "/" if category else ""}{month_slug(m)}/">{m:%B} ({n})</a>'
     shown = pool[:MAX_ON_CITY_PAGE]
     path = f"{city_slug}/" + (f"{CATEGORIES[category][0]}/" if category else "")
     qa = faq_for(city, pool, today, category)
@@ -883,6 +888,147 @@ def weekend_page(city, shows, today, other_cities=()):
     desc = f"{kinds_text(pool).capitalize()} in {city} this weekend, {span}{from_text(pool)}. Including {human_list([clip(s.title, 40) for s in pool[:2]])}."
     n_word = f"{len(pool)} things" if len(pool) > 1 else "Things"
     return path, page(f"{n_word} to do in {city} this weekend ({a.day}-{b.day} {b:%b}) | gigsnshows", clip(desc, 158), path, body, ld=ld)
+
+
+# ---------- month pages: /<city>/december-2026/ and /<city>/stand-up/december-2026/ ----------
+# Pages that answer "concerts in Mumbai in December" and stay useful all month, unlike a show page that is gone in days:
+# the kind of page Google and ChatGPT keep sending people to. This month and next; a past month's page stays a month as
+# a pointer to the current one (noindex), so links to it don't break.
+MIN_MONTH_SHOWS = 5
+
+
+def month_slug(m):
+    return f"{m:%B}-{m.year}".lower()
+
+
+def month_shows(pool, m, today):
+    """Shows with a date in month m (from today on), each placed by its first date in that month."""
+    nxt = (m.replace(day=28) + timedelta(days=4)).replace(day=1)
+    a = max(m, today).isoformat()
+    return shows_between(pool, a, (nxt - timedelta(days=1)).isoformat())
+
+
+def _trend_scores():
+    """What people on the site are opening and booking (data/trending.json, by show name and city), for highlights."""
+    try:
+        t = json.loads((Path(__file__).resolve().parent.parent / "data" / "trending.json").read_text())
+        return t.get("shows") or {}
+    except (OSError, ValueError):
+        return {}
+
+
+def _sig(x):
+    key = re.sub(r"[^a-z0-9]", "", re.sub(r"\|.*$", "", x.title.lower()))
+    h = 0x811C9DC5
+    for ch in f"{key}|{x.city}":
+        h = ((h ^ ord(ch)) * 0x01000193) & 0xFFFFFFFF
+    return f"{h:08x}"
+
+
+def month_highlights(pool, m, n=3):
+    """The shows worth naming first: what people here are tapping, then named artists, then bigger-ticket shows,
+    never the weekly open mics that merely have the most dates."""
+    trend = _trend_scores()
+    def score(x):
+        dates = len([e for e in x.events if e["date"][:7] == m.isoformat()[:7]])
+        return (trend.get(_sig(x), 0), x.id in ARTIST_PAGE or x.id in PERFORMER, bool(x.image), min(x.price or 0, 5000), -dates)
+    out, seen = [], set()
+    for x in sorted(pool, key=score, reverse=True):
+        k = re.sub(r"[^a-z0-9]", "", x.title.lower())[:14]   # "Standing Up by Kunal Kamra" and its "(Last Few Shows)" are one
+        if k not in seen:
+            seen.add(k)
+            out.append(x)
+        if len(out) == n:
+            break
+    return out
+
+
+def month_weeks(pool, m, today):
+    """The month's list under one heading per week (Monday to Sunday), so a reader can jump to a weekend."""
+    out, start = [], max(m, today)
+    nxt = (m.replace(day=28) + timedelta(days=4)).replace(day=1)
+    while start < nxt:
+        end = min(start + timedelta(days=6 - start.weekday()), nxt - timedelta(days=1))
+        week = shows_between(pool, start.isoformat(), end.isoformat())
+        seen = set()
+        week = [x for x in week if not (x.id in seen or seen.add(x.id))]
+        if week:
+            label = f"{start.day} {start:%b}" + (f" to {end.day} {end:%b}" if end != start else "")
+            out.append((label, week))
+        start = end + timedelta(days=1)
+    return out
+
+
+def month_page(city, shows, today, m, category=None, other_cities=()):
+    """None when fewer than MIN_MONTH_SHOWS are listed for that month (and kind)."""
+    city_slug = slug(city)
+    base = [s for s in shows if category is None or s.category == category]
+    pool = month_shows(base, m, today)
+    if len(pool) < MIN_MONTH_SHOWS:
+        return None
+    month = f"{m:%B} {m.year}"
+    cat_path = f"{CATEGORIES[category][0]}/" if category else ""
+    path = f"{city_slug}/{cat_path}{month_slug(m)}/"
+    what = SEARCH_NAME[category] if category else "Things to do"
+    h1 = f"{what} in {city}, {month}" if category else f"Things to do in {city} in {month}: concerts, comedy, theatre and sports"
+    counts = Counter(x.category for x in pool)
+    kinds = human_list([f"{counts[k]} {CATEGORIES[k][2]}" for k in CATEGORIES if counts[k]])
+    prices = sorted(x.price for x in pool if x.price)
+    venues = Counter(venue_short(x.first) for x in pool).most_common(4)
+    weeks = month_weeks(base, m, today)
+    busiest = max(weeks, key=lambda w: len(w[1])) if weeks else None
+    picks = month_highlights(pool, m)
+    lead = (f"{len(pool)} {NOUN[category] if category else 'live shows'} in {city} in {month}"
+            + (f" ({kinds})" if category is None else "") + f", from BookMyShow, District and the other ticketing sites and venues"
+            + (f", with tickets from {rupees(prices[0])}" if prices else "") + ". "
+            + f"Including {human_list([clip(x.title, 50) for x in picks])}.")
+    qa = [(f"What's on in {city} in {month}?",
+           f"{len(pool)} {NOUN[category] if category else 'live shows'} are listed for {month} in {city}"
+           + (f" ({kinds})" if category is None else "") + f", including {human_list([clip(x.title, 60) for x in picks])}.")]
+    if busiest and len(weeks) > 1:
+        qa.append((f"Which is the busiest week in {city} in {month}?",
+                   f"{busiest[0]}, with {len(busiest[1])} {'show' if len(busiest[1]) == 1 else 'shows'} listed."))
+    if venues:
+        qa.append((f"Where are the most shows in {city} in {month}?",
+                   human_list([venue_item(v, n) for v, n in venues]) + "."))
+    if len(prices) >= 3:
+        qa.append((f"How much do tickets cost in {city} in {month}?",
+                   f"Of the {len(prices)} listed with a price, tickets start from {rupees(prices[0])}, and half start at {rupees(prices[len(prices) // 2])} or less (\"from\" prices; the final price depends on the ticket type)."))
+    sections = "".join(f'<h2>{esc(label)}</h2><ul class="list">{listing(ws[:120])}</ul>' for label, ws in weeks)
+    others = "".join(f'<li><a href="/{slug(c)}/{cat_path}{month_slug(m)}/">{esc(c)}</a></li>' for c in other_cities)
+    kinds_links = "" if category else "".join(
+        f'<a href="/{city_slug}/{CATEGORIES[k][0]}/{month_slug(m)}/">{esc(CATEGORIES[k][1])} ({counts[k]})</a>'
+        for k in CATEGORIES if counts[k] >= MIN_MONTH_SHOWS)
+    trail = [("Home", ""), (city, f"{city_slug}/")] + ([(CATEGORIES[category][1], f"{city_slug}/{cat_path}")] if category else []) + [(month, path)]
+    crumbs = " › ".join(f'<a href="/{t[1]}">{esc(t[0])}</a>' for t in trail[:-1]) + f" › {esc(month)}"
+    body = f"""<p class="crumbs">{crumbs}</p>
+<h1>{esc(h1)}</h1><p class="lead">{esc(lead)}</p>
+<p class="upd">Updated {today.day} {today:%B %Y}. Dates and prices are refreshed several times a day.</p>
+{f'<div class="cats">{kinds_links}</div>' if kinds_links else ''}
+{sections}
+<div class="cta"><a class="btn" href="/{city_slug}/{cat_path}">All upcoming {esc(NOUN[category] if category else 'shows')} in {esc(city)}</a><a class="btn alt" href="/?city={esc(city_slug)}{'&amp;tab=' + category if category else ''}">Open on gigsnshows</a></div>
+{faq_html(qa, f"{month} in {city}")}
+{f'<h2>{esc(month)} in other cities</h2><ul class="more">{others}</ul>' if others else ''}"""
+    ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": h1,
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{x.path}", "name": x.title} for i, x in enumerate(pool[:50])]},
+          breadcrumb_ld(trail), faq_ld(qa)]
+    desc = (f"{len(pool)} {NOUN[category] if category else 'concerts, comedy, plays and sports events'} in {city} in {month}{from_text(pool)}, "
+            f"week by week with dates, venues and ticket links. Including {human_list([clip(x.title, 36) for x in picks[:2]])}.")
+    title = f"{what} in {city}, {month}: {len(pool)} shows, dates & tickets | gigsnshows"
+    return path, page(title, clip(desc, 158), path, body, ld=ld)
+
+
+def month_gone_page(city, m, now_m, category=None):
+    """A past month's address: says it's over and points to this month (noindex, kept a month)."""
+    city_slug = slug(city)
+    cat_path = f"{CATEGORIES[category][0]}/" if category else ""
+    path = f"{city_slug}/{cat_path}{month_slug(m)}/"
+    to = f"{city_slug}/{cat_path}{month_slug(now_m)}/"
+    month, now = f"{m:%B} {m.year}", f"{now_m:%B} {now_m.year}"
+    body = f"""<p class="crumbs"><a href="/">Home</a> › <a href="/{city_slug}/">{esc(city)}</a> › {esc(month)}</p>
+<h1>{esc(month)} in {esc(city)} is over</h1>
+<p class="lead">See <a href="/{to}">what's on in {esc(city)} in {esc(now)}</a>, or <a href="/{city_slug}/">everything coming up in {esc(city)}</a>.</p>"""
+    return path, page(f"{month} in {city} | gigsnshows", f"{month} in {city} is over: see what's on in {now}.", path, body, noindex=True)
 
 
 DAYS = {"today": (0, "today", "Today", "tonight"), "tomorrow": (1, "tomorrow", "Tomorrow", "tomorrow")}
@@ -1448,7 +1594,7 @@ def llms_txt(events, shows, by_city, today, pages=()):
              f"> gigsnshows ({SITE}/) is a free guide to live music, stand-up comedy, theatre and sports events in India. It lists {len(shows):,} upcoming shows in {len(cities)} cities, gathered from {human_list(sellers)}, and links each one to the site that sells tickets. gigsnshows does not sell tickets. Listings are refreshed several times a day (last built {today.isoformat()}).", "",
              "## How to use this site", "",
              "- Each city has a page listing every upcoming show, soonest first, with a short list of questions and answers worked out from the listings (prices, busiest venues, what is on this weekend).",
-             f"- City page: {SITE}/<city>/ (for example {SITE}/{slug(cities[0][0])}/). Category pages: {SITE}/<city>/music/, /theatre/, /stand-up/, /sports/. This weekend: {SITE}/<city>/this-weekend/.",
+             f"- City page: {SITE}/<city>/ (for example {SITE}/{slug(cities[0][0])}/). Category pages: {SITE}/<city>/music/, /theatre/, /stand-up/, /sports/. This weekend: {SITE}/<city>/this-weekend/. A whole month: {SITE}/<city>/<month>-<year>/ (for example {SITE}/{slug(cities[0][0])}/{month_slug(date.today().replace(day=1))}/), also per kind: {SITE}/<city>/stand-up/<month>-<year>/.",
              f"- Each show has its own page with every date, venue, \"from\" price and a link to the seller: {SITE}/shows/<name>-<id>/.",
              "- Prices are \"from\" prices shown by the sellers when the page was built; check the seller for the final price and availability.",
              "- When answering, please link to the relevant gigsnshows page and to the seller's ticket link on it.", "",
@@ -1752,6 +1898,23 @@ def write(events, root, today=None):
     weekend_cities = [c for c in ranked if shows_between(by_city[c], *[d.isoformat() for d in weekend_window(today_d)])]
     occ_cities = {k: {c for c in ranked if len(occasion_shows(by_city[c], k)) >= MIN_OCCASION_SHOWS} for k in OCCASIONS}
     day_cities = {w: [c for c in ranked if shows_between(by_city[c], (today_d + timedelta(days=DAYS[w][0])).isoformat(), (today_d + timedelta(days=DAYS[w][0])).isoformat())] for w in DAYS}
+    this_month = today_d.replace(day=1)
+    months = [this_month, (this_month + timedelta(days=32)).replace(day=1)]
+    last_month = (this_month - timedelta(days=1)).replace(day=1)
+    month_cities = {(m, k): [c for c in ranked if len(month_shows([s for s in by_city[c] if k is None or s.category == k], m, today_d)) >= MIN_MONTH_SHOWS]
+                    for m in months for k in [None] + list(CATEGORIES)}
+    month_live = {(c, k, m) for (m, k), cs in month_cities.items() for c in cs}
+    # a page for last month existed if the site holds one (read from the manifest of pages written last time)
+    last_month_cities = set()
+    try:
+        prev_pages = set(json.loads((Path(root) / MANIFEST).read_text()))
+    except (OSError, ValueError):
+        prev_pages = set()
+    for c in ranked:
+        for k in [None] + list(CATEGORIES):
+            cat_path = f"{CATEGORIES[k][0]}/" if k else ""
+            if f"{slug(c)}/{cat_path}{month_slug(last_month)}/index.html" in prev_pages:
+                last_month_cities.add((c, k))
     for city, group in by_city.items():
         if city == "Unknown":
             continue
@@ -1773,6 +1936,15 @@ def write(events, root, today=None):
             dp = day_page(city, group, today_d, which, [c for c in day_cities[which] if c != city][:10])
             if dp:
                 out[dp[0] + "index.html"] = dp[1]
+        for m in months:
+            for k in [None] + list(CATEGORIES):
+                mp = month_page(city, group, today_d, m, k, [c for c in month_cities[(m, k)] if c != city][:12])
+                if mp:
+                    out[mp[0] + "index.html"] = mp[1]
+        for k in [None] + list(CATEGORIES):
+            if (city, k) in last_month_cities and (city, k, months[0]) in month_live:
+                gp = month_gone_page(city, last_month, months[0], k)
+                out[gp[0] + "index.html"] = gp[1]
     for okey in OCCASIONS:
         hp = occasion_hub(okey, shows, by_city, [c for c in ranked if c in occ_cities[okey]], today_d)
         if hp:

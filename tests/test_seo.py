@@ -481,3 +481,19 @@ def test_a_retitled_show_leaves_a_redirect_at_its_old_address(tmp_path):
     assert len(newest) == 1 and f"url=/shows/{newest[0]}/" in old.read_text()
     seo.write([dict(e, title="PAPA DONT PREACH: A STANDUP SHOW", date="2027-05-20")], tmp_path, "2027-05-01")     # long after: the redirect goes
     assert not old.exists()
+
+
+def test_month_pages_list_the_month_week_by_week(tmp_path):
+    evs = [ev(i, f"Gig Number {i}", f"2026-12-{10 + i:02d}") for i in range(1, 8)] + [ev(20, "Jan Gig", "2027-01-05")]
+    seo.write(evs, tmp_path, date(2026, 12, 9))
+    p = tmp_path / "mumbai" / "december-2026" / "index.html"
+    assert p.exists() and not (tmp_path / "mumbai" / "january-2027" / "index.html").exists()   # one show isn't a month page
+    h = p.read_text()
+    assert "Things to do in Mumbai, December 2026: 7 shows" in h and "<h2>14 Dec to 20 Dec</h2>" in h and "noindex" not in h[:3000]
+    assert 'href="/mumbai/december-2026/">December (7)' in (tmp_path / "mumbai" / "index.html").read_text()
+    assert "/mumbai/december-2026/" in "".join(f.read_text() for f in tmp_path.glob("sitemap*.xml"))
+    # in January the December address stays as a pointer to January, out of Google
+    evs2 = [ev(30 + i, f"New Year Gig {i}", f"2027-01-{10 + i:02d}") for i in range(1, 7)]
+    seo.write(evs2, tmp_path, date(2027, 1, 2))
+    h = p.read_text()
+    assert "noindex" in h and 'href="/mumbai/january-2027/"' in h
