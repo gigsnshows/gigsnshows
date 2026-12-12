@@ -41,6 +41,7 @@ except ImportError:  # run as a plain module
 from .genres import catalog
 
 SITE = "https://gigsnshows.com"
+BRAND_ALT = ["Gigs and Shows", "Gigs n Shows", "GigsnShows", "Gigs & Shows", "gigsandshows", "gigsnshows.com"]  # what people type for the site
 SAME_AS = ["https://github.com/gigsnshows/gigsnshows"]  # add the Instagram / LinkedIn pages here once they exist
 MANIFEST = "seo-manifest.json"
 ENDED = "seo-ended.json"  # show page path -> date the show ended; kept for ENDED_KEEP_DAYS
@@ -562,7 +563,7 @@ def page(title, desc, path, body, extra_head="", image=None, ld=None, noindex=Fa
 <main><div class="wrap">
 {body}
 </div></main>
-<footer><div class="wrap"><a href="/">Home</a><a href="/cities/">Cities</a>{'<a href="/artists/">Artists</a>' if ARTISTS_LIVE else ''}<a href="/about/">About</a><a href="/privacy.html">Privacy</a><a href="/list-event.html">List your event</a><a href="/contact.html">Contact</a><p>gigsnshows lists shows from the ticketing sites and venues linked on each page. Tickets are sold by them, not by us.</p></div></footer>
+<footer><div class="wrap"><a href="/">Home</a><a href="/cities/">Cities</a>{'<a href="/artists/">Artists</a>' if ARTISTS_LIVE else ''}<a href="/about/">About</a><a href="/privacy.html">Privacy</a><a href="/list-event.html">List your event</a><a href="/contact.html">Contact</a><p>gigsnshows (Gigs and Shows) lists shows from the ticketing sites and venues linked on each page. Tickets are sold by them, not by us.</p></div></footer>
 {COUNT_JS}</body>
 </html>
 """
@@ -1610,7 +1611,8 @@ def about_page(events, shows, by_city, today):
     cities = sorted(((c, len(g)) for c, g in by_city.items() if c != "Unknown"), key=lambda x: (-x[1], x[0]))
     sellers = seller_names(events)
     top = ", ".join(f'<a href="/{slug(c)}/">{esc(c)}</a>' for c, _ in cities[:12])
-    qa = [("What is gigsnshows?", f"gigsnshows is a free guide to live music, stand-up comedy, theatre and sports events across India. It gathers listings from {human_list(sellers)} into one searchable place, in {len(cities)} cities."),
+    qa = [("What is gigsnshows?", f"gigsnshows (say it \"gigs and shows\") is a free guide to live music, stand-up comedy, theatre and sports events across India. It gathers listings from {human_list(sellers)} into one searchable place, in {len(cities)} cities."),
+          ("Is Gigs and Shows the same as gigsnshows?", "Yes. gigsnshows is short for gigs and shows, written as one word with an n. The site is gigsnshows.com."),
           ("Does gigsnshows sell tickets?", "No. Every listing links to the ticketing site or venue that sells the tickets. Prices shown are the \"from\" prices on those sites when we last checked."),
           ("How often are listings updated?", "Several times a day. Past shows are removed and new announcements are added automatically; each page shows the date it was last updated."),
           ("Which cities are covered?", f"{len(cities)} cities, with the most listings in {human_list([c for c, _ in cities[:5]])}. The full list is on the cities page."),
@@ -1618,7 +1620,7 @@ def about_page(events, shows, by_city, today):
           ("How do I report a mistake or a missing show?", "Use the contact page. Corrections to dates, venues and prices are made at the source, so we check the ticketing site and update the listing.")]
     body = f"""<p class="crumbs"><a href="/">Home</a> › About</p>
 <h1>About gigsnshows</h1>
-<p class="lead">gigsnshows brings live music, stand-up, theatre and sports from across India into one place, picked around your taste. {len(shows):,} shows across {len(cities)} cities as of {today.day} {today:%B %Y}.</p>
+<p class="lead">gigsnshows (Gigs and Shows) brings live music, stand-up, theatre and sports from across India into one place, picked around your taste. {len(shows):,} shows across {len(cities)} cities as of {today.day} {today:%B %Y}.</p>
 <h2>What it does</h2>
 <p>Instead of checking each ticketing site one by one, you see what's on in your city on one page: tonight, this weekend or on a date you pick, with filters for music, stand-up, theatre and sports. You can save shows, plan a night out with friends and share a plan on WhatsApp.</p>
 <h2>Where the listings come from</h2>
@@ -1627,7 +1629,7 @@ def about_page(events, shows, by_city, today):
 <p>{top}, and <a href="/cities/">more</a>.</p>
 {faq_html(qa, "Common questions")}
 <p class="upd">An independent project. Questions or corrections? Use the <a href="/contact.html">contact page</a>.</p>"""
-    ld = [{"@context": "https://schema.org", "@type": "Organization", "name": "gigsnshows", "url": SITE + "/", "logo": SITE + "/icon-512.png",
+    ld = [{"@context": "https://schema.org", "@type": "Organization", "name": "gigsnshows", "alternateName": BRAND_ALT, "url": SITE + "/", "logo": SITE + "/icon-512.png",
            "description": "A free guide to live music, stand-up comedy, theatre and sports events across India.", "sameAs": SAME_AS},
           {"@context": "https://schema.org", "@type": "AboutPage", "name": "About gigsnshows", "url": SITE + "/about/", "dateModified": today.isoformat()},
           breadcrumb_ld([("Home", ""), ("About", "about/")]), faq_ld(qa)]
@@ -1638,7 +1640,7 @@ def llms_txt(events, shows, by_city, today, pages=()):
     cities = sorted(((c, len(g)) for c, g in by_city.items() if c != "Unknown"), key=lambda x: (-x[1], x[0]))
     sellers = seller_names(events)
     lines = ["# gigsnshows", "",
-             f"> gigsnshows ({SITE}/) is a free guide to live music, stand-up comedy, theatre and sports events in India. It lists {len(shows):,} upcoming shows in {len(cities)} cities, gathered from {human_list(sellers)}, and links each one to the site that sells tickets. gigsnshows does not sell tickets. Listings are refreshed several times a day (last built {today.isoformat()}).", "",
+             f"> gigsnshows ({SITE}/, also written Gigs and Shows) is a free guide to live music, stand-up comedy, theatre and sports events in India. It lists {len(shows):,} upcoming shows in {len(cities)} cities, gathered from {human_list(sellers)}, and links each one to the site that sells tickets. gigsnshows does not sell tickets. Listings are refreshed several times a day (last built {today.isoformat()}).", "",
              "## How to use this site", "",
              "- Each city has a page listing every upcoming show, soonest first, with a short list of questions and answers worked out from the listings (prices, busiest venues, what is on this weekend).",
              f"- City page: {SITE}/<city>/ (for example {SITE}/{slug(cities[0][0])}/). Category pages: {SITE}/<city>/music/, /theatre/, /stand-up/, /sports/. This weekend: {SITE}/<city>/this-weekend/. A whole month: {SITE}/<city>/<month>-<year>/ (for example {SITE}/{slug(cities[0][0])}/{month_slug(date.today().replace(day=1))}/), also per kind: {SITE}/<city>/stand-up/<month>-<year>/.",
@@ -1685,7 +1687,7 @@ def inject_home_intro(root, n_shows, n_cities, sellers, today):
     text = f.read_text()
     if HOME_START not in text:
         return
-    para = (f'{HOME_START}<p class="fine seo-intro">gigsnshows is a free guide to live music, stand-up comedy, theatre and sports in India: '
+    para = (f'{HOME_START}<p class="fine seo-intro">gigsnshows (Gigs and Shows) is a free guide to live music, stand-up comedy, theatre and sports in India: '
             f'{n_shows:,} upcoming shows in {n_cities} cities as of {today.day} {today:%B %Y}, gathered from {esc(human_list(sellers))}. '
             f'Each show links to the site that sells its tickets; gigsnshows does not sell tickets. '
             f'<a href="/insights/">Live-show numbers for India</a> · <a href="/about/">About</a> · <a href="/llms.txt">Guide for AI assistants</a></p>{HOME_END}')
