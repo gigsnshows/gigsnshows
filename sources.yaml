@@ -53,6 +53,21 @@
     sports: sports
     comedy: [comedy, comedy-shows]
 
+# District files club and lounge nights (DJ nights, live music at bars, themed parties) under "nightlife", apart from its
+# music pages, so venues like 10 Downing Street in Bhopal never showed up. Same parser and source name; shows count as music.
+- name: District
+  parser: district
+  runs_on: [aws]
+  details: true
+  crawl_delay: 1
+  url: https://www.district.in/activities/nightlife-in-{city}
+  cities: {Mumbai: mumbai, Delhi: delhi-ncr, Bengaluru: bengaluru, Pune: pune, Hyderabad: hyderabad,
+           Chennai: chennai, Kolkata: kolkata, Ahmedabad: ahmedabad, Jaipur: jaipur, Goa: goa, Kochi: kochi,
+           Chandigarh: chandigarh, Lucknow: lucknow, Indore: indore, Surat: surat, Vadodara: vadodara,
+           Nagpur: nagpur, Bhopal: bhopal, Coimbatore: coimbatore, Guwahati: guwahati, Dehradun: dehradun}
+  categories:
+    music: ""
+
 # District's listing pages show at most 24 shows per city and kind, so big concerts can be missing from every one of
 # them (A. R. Rahman's Wonderment Tour was). This reads District's own sitemap of event pages as well; see
 # parse_district_sitemap in scrapers/parsers.py. Same source name, so its shows are labelled District too.
@@ -109,7 +124,7 @@
   # Browser-rendered sources are slow, so they cover the biggest cities only.
   cities: &bms_cities {Mumbai: mumbai, Delhi: national-capital-region-ncr, Bengaluru: bengaluru, Pune: pune,
                        Hyderabad: hyderabad, Chennai: chennai, Kolkata: kolkata, Ahmedabad: ahmedabad,
-                       Jaipur: jaipur, Goa: goa, Chandigarh: chandigarh}
+                       Jaipur: jaipur, Goa: goa, Chandigarh: chandigarh, Bhopal: bhopal}  # Bhopal: asked for by a venue there (10 Downing Street, Dec 2026)
   categories:
     music: music-shows
     comedy: comedy-shows
