@@ -183,6 +183,7 @@
 <url><loc>https://gigsnshows.com/delhi/venue/room-xo-gurgaon/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/shri-ram-centre-for-performing-arts/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/somewhere-restaurant-bar/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+<url><loc>https://gigsnshows.com/delhi/venue/studio-xo-noida/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/studio-xo/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/talkatora-indoor-stadium/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/the-comedy-theatre-hauz-khass-village/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
@@ -195,7 +196,6 @@
 <url><loc>https://gigsnshows.com/delhi/venue/the-piano-man-saket/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/tot-studio/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/yashobhoomi/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
-<url><loc>https://gigsnshows.com/faridabad/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/goa/christmas/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/goa/december-2026/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/goa/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
@@ -205,7 +205,6 @@
 <url><loc>https://gigsnshows.com/goa/new-years-eve/</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/goa/sports/december-2026/</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/goa/sports/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/goa/stand-up/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/goa/theatre/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/goa/this-weekend/</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/goa/today/</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority></url>
@@ -254,8 +253,8 @@
 <url><loc>https://gigsnshows.com/hyderabad/venue/hard-rock-cafe/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/hyderabad/venue/kln-prasad-auditorium-ftcci/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/hyderabad/venue/rangbhoomi-spaces-events/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
-<url><loc>https://gigsnshows.com/hyderabad/venue/sanjeevaiah-park/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/hyderabad/venue/shilpakala-vedika/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+<url><loc>https://gigsnshows.com/hyderabad/venue/the-comedy-theatre-hyderabad/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/hyderabad/venue/the-comedy-theatre/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/hyderabad/venue/the-street-comedy-club/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/hyderabad/venue/tos-club/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
@@ -295,6 +294,7 @@
 <url><loc>https://gigsnshows.com/kochi/december-2026/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/kochi/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/kochi/january-2027/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/kochi/music/december-2026/</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/kochi/music/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/kochi/new-years-eve/</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/kochi/sports/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
@@ -386,7 +386,6 @@
 <url><loc>https://gigsnshows.com/mumbai/venue/godrej-mangroves-area/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/high-note/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/ink-a-laugh-comedy-club/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
-<url><loc>https://gigsnshows.com/mumbai/venue/jamshed-bhabha-theatre/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/jio-world-garden/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/khar-comedy-club/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/mahakavi-kalidas-natyamandir/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
@@ -402,7 +401,6 @@
 <url><loc>https://gigsnshows.com/mumbai/venue/shanmukhananda-hall/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/shree-shivaji-mandir/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/tap/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
-<url><loc>https://gigsnshows.com/mumbai/venue/the-cube-nmacc/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/the-cube/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/the-grand-theatre/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/the-habitat/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
@@ -414,7 +412,6 @@
 <url><loc>https://gigsnshows.com/mumbai/venue/willingdon-catholic-gymkhana/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/yashwant-natya-mandir/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mysuru/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
-<url><loc>https://gigsnshows.com/mysuru/music/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/nagpur/december-2026/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/nagpur/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/nagpur/music/december-2026/</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
@@ -458,6 +455,7 @@
 <url><loc>https://gigsnshows.com/pune/venue/backspace/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/pune/venue/bal-gandharva-rang-mandir/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/pune/venue/courtiers-club/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+<url><loc>https://gigsnshows.com/pune/venue/epitome/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/pune/venue/godaam-speciality-coffee-co/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/pune/venue/high-spirits-cafe/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/pune/venue/jawaharlal-nehru-memorial-hall/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
@@ -497,6 +495,7 @@
 <url><loc>https://gigsnshows.com/vadodara/music/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/vadodara/stand-up/december-2026/</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/vadodara/stand-up/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/vadodara/theatre/december-2026/</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/vadodara/theatre/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/vadodara/this-weekend/</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/vadodara/today/</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority></url>
