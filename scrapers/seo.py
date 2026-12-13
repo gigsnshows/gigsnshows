@@ -753,7 +753,7 @@ def show_page(show, related, hubs="", ctx=None):
 <a class="btn alt" href="/?city={esc(city_slug)}&amp;event={esc(f['id'])}">Save it, share it or plan it with friends</a></div>
 {f'<p class="upd"><a class="cal" href="{esc(gcal_url(f, f"{SITE}/{show.path}"))}" target="_blank" rel="noopener nofollow">Add to calendar</a></p>' if len(show.events) == 1 else ''}
 {faq_details(qa)}
-<p class="upd">Something we haven't answered? <a href="/contact.html?show={quote(f'{clip(show.title, 90)} ({SITE}/{show.path})')}" rel="nofollow">Ask us about this show</a>.</p>
+<p class="upd">Something we haven't answered? <a href="/contact.html?show={quote(f'{clip(show.title, 90)} ({SITE}/{show.path})')}&amp;city={quote(show.city)}" rel="nofollow">Ask us about this show</a>.</p>
 </article>
 {f'<h2>More {esc(cat_label)} in {esc(show.city)}</h2><ul class="list">{more}</ul>' if more else ''}"""
     kind = kind_word(show)

@@ -78,6 +78,8 @@
   <form id="contact" novalidate>
     <label>Your name <input name="name" autocomplete="name" required maxlength="120"></label>
     <label>Your email <small>so we can reply</small> <input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+    <label>Your city <small>so we can answer for where you are</small> <input name="city" list="cityList" autocomplete="address-level2" required maxlength="80"></label>
+    <datalist id="cityList"><option value="Abu Dhabi"><option value="Agra"><option value="Ahmedabad"><option value="Alibaug"><option value="Ambala"><option value="Amritsar"><option value="Aurangabad"><option value="Bathinda"><option value="Bengaluru"><option value="Bhopal"><option value="Bhubaneswar"><option value="Chandigarh"><option value="Chennai"><option value="Coimbatore"><option value="Dehradun"><option value="Delhi"><option value="Dharamshala"><option value="Dubai"><option value="Goa"><option value="Guwahati"><option value="Hoshiarpur"><option value="Hyderabad"><option value="Indore"><option value="Jaipur"><option value="Jalandhar"><option value="Jammu"><option value="Jodhpur"><option value="Kanpur"><option value="Kochi"><option value="Kolhapur"><option value="Kolkata"><option value="Kota"><option value="Kozhikode"><option value="Lonavala"><option value="Lucknow"><option value="Ludhiana"><option value="Madurai"><option value="Mangaluru"><option value="Mumbai"><option value="Mysuru"><option value="Nagpur"><option value="Nashik"><option value="Patna"><option value="Puducherry"><option value="Pune"><option value="Raipur"><option value="Ranchi"><option value="Rishikesh"><option value="Rohtak"><option value="Sangli"><option value="Shillong"><option value="Shimla"><option value="Siliguri"><option value="Srinagar"><option value="Surat"><option value="Thiruvananthapuram"><option value="Udaipur"><option value="Vadodara"><option value="Varanasi"><option value="Vijayawada"><option value="Visakhapatnam"><option value="Yamuna Nagar"></datalist>
     <label>What's it about?
       <select name="topic">
         <option>A question or feedback</option>
@@ -118,11 +120,15 @@
     } catch { return ""; }
   })();
   form.about.value = (params.get("show") || "").slice(0, 300) || cameFrom;
+  // The city: from a show page's link (the show's city), else the city the visitor last picked on the site.
+  let lastCity = ""; try { lastCity = localStorage.getItem("whatsOn.city") || ""; } catch {}
+  form.city.value = (params.get("city") || lastCity).slice(0, 80);
 
   form.addEventListener("submit", async ev => {
     ev.preventDefault();
     if (!form.name.value.trim()) return say("Please add your name.", "err");
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.value.trim())) return say("Please add an email address we can reply to.", "err");
+    if (!form.city.value.trim()) return say("Please add your city.", "err");
     if (form.message.value.trim().length < 5) return say("Please write a message.", "err");
     send.disabled = true;
     say("Sending…", "");
@@ -132,10 +138,11 @@
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           access_key: WEB3FORMS_KEY,
-          subject: `gigsnshows: ${form.topic.value}`,
+          subject: `gigsnshows: ${form.topic.value} · ${form.city.value.trim()}`,
           from_name: "gigsnshows contact form",
           name: form.name.value.trim(),
           email: form.email.value.trim(),
+          city: form.city.value.trim(),
           topic: form.topic.value,
           about_show: form.about.value.trim() || "(not given)",
           message: form.message.value.trim(),
