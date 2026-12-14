@@ -1,9 +1,9 @@
 {
  "coverage": {
   "BookMyShow": {
-   "at": "2026-12-13T02:56:55Z",
+   "at": "2026-12-14T04:19:08Z",
    "listed": 6197,
-   "unread": 0,
+   "unread": 188,
    "watched_unread": 0
   },
   "District": {
@@ -16,12 +16,11 @@
  "sources": {
   "BookMyShow": {
    "by": "proxy",
-   "count": 703,
+   "count": 562,
    "failed_cities": [],
-   "last_ok": "2026-12-13T09:43:46Z",
-   "last_run": "2026-12-13T09:43:46Z",
+   "last_ok": "2026-12-14T04:19:08Z",
+   "last_run": "2026-12-14T04:19:08Z",
    "recent": [
-    759,
     757,
     739,
     743,
@@ -34,17 +33,21 @@
     663,
     606,
     593,
-    703
+    703,
+    562
    ]
   },
   "BookMyShow Plays": {
    "by": "proxy",
-   "count": 0,
-   "failed_cities": [],
-   "last_ok": "2026-12-13T05:52:57Z",
-   "last_run": "2026-12-13T09:43:46Z",
+   "count": 233,
+   "failed_cities": [
+    "Bhopal",
+    "Delhi",
+    "Goa"
+   ],
+   "last_ok": "2026-12-14T04:19:08Z",
+   "last_run": "2026-12-14T04:19:08Z",
    "recent": [
-    270,
     271,
     229,
     256,
@@ -57,17 +60,25 @@
     283,
     187,
     154,
-    0
+    0,
+    233
    ]
   },
   "BookMyShow Sports": {
    "by": "proxy",
-   "count": 0,
-   "failed_cities": [],
-   "last_ok": "2026-12-13T05:52:57Z",
-   "last_run": "2026-12-13T09:43:46Z",
+   "count": 51,
+   "failed_cities": [
+    "Ahmedabad",
+    "Bengaluru",
+    "Chandigarh",
+    "Chennai",
+    "Goa",
+    "Hyderabad",
+    "Kolkata"
+   ],
+   "last_ok": "2026-12-14T04:19:08Z",
+   "last_run": "2026-12-14T04:19:08Z",
    "recent": [
-    93,
     93,
     48,
     98,
@@ -80,7 +91,8 @@
     101,
     39,
     65,
-    0
+    0,
+    51
    ]
   },
   "District": {
@@ -296,10 +308,9 @@
   }
  },
  "total": {
-  "at": "2026-12-13T12:39:39Z",
-  "count": 2536,
+  "at": "2026-12-14T04:19:08Z",
+  "count": 2168,
   "recent": [
-   2510,
    2510,
    2413,
    2523,
@@ -318,8 +329,9 @@
    2390,
    2396,
    2532,
-   2536
+   2536,
+   2168
   ]
  },
- "updated_at": "2026-12-13T12:39:39Z"
+ "updated_at": "2026-12-14T04:19:08Z"
 }
