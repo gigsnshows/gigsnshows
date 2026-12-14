@@ -58,13 +58,20 @@ NOT_SHOWS = re.compile(
 CATEGORY_KEYWORDS = {
     "comedy": ["comedy", "comic", "stand-up", "standup", "stand up", "improv", "open mic", "roast", "crowd work"],
     "theatre": ["theatre", "theater", "theatrical", "play", "drama", "musical", "natak", "monologue",
-                "dastangoi", "storytelling"],
+                "dastangoi", "storytelling",
+                # dance is filed with theatre; the forms are named, since "dance" alone is as often a club night
+                "ballet", "kathak", "bharatanatyam", "kuchipudi", "odissi", "mohiniyattam", "mohiniattam", "kathakali",
+                "yakshagana", "contemporary dance", "dance company", "dance collaboration", "dance production",
+                "dance performance", "dance drama", "dance recital", "puppetry"],
     "sports": ["cricket", "football", "ipl", "isl", "kabaddi", "match", "marathon",
                "tennis", "badminton", "hockey", "10k", "5k", "run", "race", "championship",
                "t20i", "t20", "odi", "test cricket", "world cup"],
     "music": ["concert", "live music", "gig", "gigs", "band", "tour", "dj", "festival", "garba", "dandiya", "dhandiya", "dandia", "raas", "raass", "navratri",
               "classical", "jazz", "indie", "rock", "hip hop", "sufi", "ghazal",
-              "orchestra", "symphonic", "recital", "philharmonic", "qawwali", "unplugged", "jam", "jamming"],
+              "orchestra", "symphonic", "recital", "philharmonic", "qawwali", "unplugged", "jam", "jamming",
+              # how NMACC and others describe a concert without saying "concert" (Aditya Gadhvi's "folk voices", Dec 2026)
+              "singer", "singers", "vocals", "vocalist", "folk music", "folk songs", "folk voices", "folk singer", "carnatic",
+              "hindustani", "raga", "ragas", "bhajan", "bhajans", "kirtan", "melodies", "album", "songs"],
 }
 
 # ---------------------------------------------------------------- fetching

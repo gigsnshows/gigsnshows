@@ -535,3 +535,11 @@ def test_a_show_page_that_shows_its_date_only_once_loaded_is_read_from_its_label
     e = labelled_event(html, "NMACC", "Mumbai", None, "https://www.nmacc.com/performing-arts/agam-live-in-mumbai/")
     assert (e["title"], e["date"], e["time"], e["venue"], e["category"]) == ("Agam Live in Mumbai", "2027-03-20", "19:30", "The Grand Theatre", "music")
     assert labelled_event(html.replace("March 20, 2027", "Coming soon"), "NMACC", "Mumbai", None, "u") is None   # no date shown: no show
+
+
+def test_concerts_and_dance_described_without_the_usual_words_are_kept():
+    from scrapers.base import guess_category
+    assert guess_category("Aditya Gadhvi Live. One of India's most celebrated folk voices brings the sounds of Gujarat") == "music"
+    assert guess_category("Playback singer Sayli Kamble celebrates the voices of women") == "music"
+    assert guess_category("Two dance interpretations: a Kathak choreography and a Bharatanatyam piece") == "theatre"
+    assert guess_category("Bollywood dance night with DJ Rohit") == "music"     # plain "dance" stays a club night
