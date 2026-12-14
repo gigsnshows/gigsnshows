@@ -1681,6 +1681,20 @@ def llms_txt(events, shows, by_city, today, pages=()):
 HOME_START, HOME_END = "<!--seo-intro-->", "<!--/seo-intro-->"
 
 
+# The site's main sections, linked from the home page with plain names so Google can pick them as sitelinks under the
+# home page in brand searches. Only sections that exist are linked.
+EXPLORE = [("mumbai/this-weekend/", "This weekend in Mumbai"), ("bengaluru/this-weekend/", "This weekend in Bengaluru"),
+           ("delhi/this-weekend/", "This weekend in Delhi"), ("artists/", "Artists on tour"), ("movies/", "Movies in cinemas"),
+           ("new-years-eve/", "New Year's Eve parties"), ("christmas/", "Christmas events"), ("cities/", "All cities"),
+           ("about/", "About gigsnshows"), ("contact.html", "Contact us")]
+
+
+def explore_nav(root):
+    links = [f'<a href="/{p}">{esc(t)}</a>' for p, t in EXPLORE
+             if (Path(root) / p / "index.html").exists() or (Path(root) / p).is_file()]
+    return f'<nav class="fine seo-explore" aria-label="Explore gigsnshows"><b>Explore:</b> {" · ".join(links)}</nav>' if links else ""
+
+
 def inject_home_intro(root, n_shows, n_cities, sellers, today):
     """The home page is drawn by script, which many AI crawlers do not run. This one paragraph in its footer, kept current
     here, tells them (and people) what the site is and how big it is."""
@@ -1693,7 +1707,8 @@ def inject_home_intro(root, n_shows, n_cities, sellers, today):
     para = (f'{HOME_START}<p class="fine seo-intro">gigsnshows (Gigs and Shows) is a free guide to live music, stand-up comedy, theatre and sports in India: '
             f'{n_shows:,} upcoming shows in {n_cities} cities as of {today.day} {today:%B %Y}, gathered from {esc(human_list(sellers))}. '
             f'Each show links to the site that sells its tickets; gigsnshows does not sell tickets. '
-            f'<a href="/insights/">Live-show numbers for India</a> · <a href="/about/">About</a> · <a href="/llms.txt">Guide for AI assistants</a></p>{HOME_END}')
+            f'<a href="/insights/">Live-show numbers for India</a> · <a href="/about/">About</a> · <a href="/llms.txt">Guide for AI assistants</a></p>'
+            f'{explore_nav(root)}{HOME_END}')
     new = re.sub(re.escape(HOME_START) + ".*?" + re.escape(HOME_END), lambda m: para, text, flags=re.S)
     if new != text:
         f.write_text(new)
