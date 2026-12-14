@@ -1114,6 +1114,9 @@
   };
   let data = { events: [], cities: [], genres: {} };
 
+  // The bare address (gigsnshows.com/) stays bare while the view is just a city's full listing: rewriting it to
+  // ?city=…&tab=all on load made Bing treat the home page as a redirect and drop it from its index (Dec 2026).
+  const urlWasBare = !location.search;
   function syncUrl() {
     const p = new URLSearchParams();
     p.set("city", state.city.toLowerCase());
@@ -1125,7 +1128,9 @@
     if (state.sharedId) p.set("event", state.sharedId);
     if (state.planId) p.set("plan", state.planId);
     if (state.listId) p.set("list", state.listId);
-    history.replaceState(null, "", "?" + p.toString());
+    const plain = [...p.keys()].every(k => k === "city" || k === "tab") && state.tab === "all";
+    if (plain && urlWasBare && !location.search) return;
+    history.replaceState(null, "", plain && urlWasBare ? location.pathname : "?" + p.toString());
   }
 
   // ---------- analytics: page views plus named events, e.g. filter_genre {genre: "jazz"} ----------
