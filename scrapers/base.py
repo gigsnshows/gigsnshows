@@ -510,6 +510,47 @@ def _offer_list(offers):
     return out
 
 
+_MONTH = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?"
+
+
+def labelled_event(html, source, city, category, page_url, default=None):
+    """Last resort for a show page that names its date only once its scripts have run, as labelled fields on the page:
+    "Date / March 20, 2027", "Showtime / 19:30", "Venue / The Grand Theatre" (NMACC's newest pages carry no JSON-LD
+    until later; 'Agam Live in Mumbai' was missed this way in Dec 2026). Reads the rendered page's text, never guesses:
+    no labelled date, no show. A range ('January 21 - 31, 2027') gives its first day."""
+    soup = BeautifulSoup(html, "lxml")
+    for t in soup(["script", "style", "noscript"]):
+        t.decompose()
+    lines = [l.strip() for l in soup.get_text("\n").split("\n") if l.strip()]
+
+    def after(*labels):
+        for i, l in enumerate(lines[:-1]):
+            if l.rstrip(":").lower() in labels:
+                return lines[i + 1]
+        return ""
+    raw = after("date", "dates", "event date")
+    m = re.search(rf"({_MONTH})\s+(\d{{1,2}})(?:\s*[-–]\s*(?:{_MONTH}\s+)?\d{{1,2}})?,?\s+(20\d{{2}})", raw, re.I) or \
+        re.search(rf"(\d{{1,2}})(?:\s*[-–]\s*\d{{1,2}})?\s+({_MONTH}),?\s+(20\d{{2}})", raw, re.I)
+    if not m:
+        return None
+    a, b, y = m.groups()
+    day, _ = parse_date(f"{a} {b} {y}")
+    tm = re.search(r"\b(\d{1,2}:\d{2})(\s*[AP]M)?", after("showtime", "time", "show time", "timing", "timings"), re.I)
+    time = ""
+    if tm:
+        _, time = parse_date(f"{day} {tm.group(0)}") if tm.group(2) else (None, tm.group(1).zfill(5))
+    venue = after("venue", "location")
+    og = lambda k: (soup.find("meta", property=k) or soup.find("meta", attrs={"name": k}) or {}).get("content")  # noqa: E731
+    h1 = soup.find("h1")
+    title = (h1.get_text(" ", strip=True) if h1 else "") or og("og:title") or ""
+    title = re.sub(r"\s*[|·-]\s*(Performing Arts|Nita Mukesh Ambani|NMACC|thumpN|SkillBox|District|BookMyShow).*$", "", title, flags=re.I)
+    title = title.strip().strip("'\"‘’“”").strip()
+    desc = og("og:description") or og("description") or ""
+    body = " ".join(lines[lines.index(raw) + 1:][:40]) if raw in lines else ""
+    return event(title, day, source, city, category, venue, time, None, page_url, og("og:image"),
+                 hint=f"{desc} {body}", default=default, place=venue, about=body[:1200] or None)
+
+
 def meta_event(html, source, city, category, page_url, default=None):
     """Fallback for detail pages without JSON-LD: og:title + a date in the description."""
     soup = BeautifulSoup(html, "lxml")

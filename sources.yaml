@@ -109,6 +109,7 @@
   render: true
   link_pattern: /performing-arts/
   max_pages: 130            # its sitemap lists about 110 show pages; the calendar page alone showed only part of them (Ajay-Atul Live was missing)
+  render_fallback: 20       # a new show page has no JSON-LD and shows its date only once its scripts run: open up to 20 such pages fully per run (Agam, Dec 2026)
   urls:
     - {url: https://www.nmacc.com/calendar/, city: Mumbai}
     - {url: https://www.nmacc.com/sitemap.xml, city: Mumbai}

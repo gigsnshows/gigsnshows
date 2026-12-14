@@ -525,3 +525,13 @@ def test_trending_adds_up_signals_from_the_counter():
     assert t["shows"] == {sa: 6.0, sb: 9.0}                   # 2 bookings x3; 3 opens x1 + 4 bookings x3 halved after 3 days
     assert t["movies"] == {run.film_sig(film): 3.0}
     assert t["pairs"] == {sa: {sb: 2.0}, sb: {sa: 2.0}}       # unknown shows and seller totals are left out
+
+
+def test_a_show_page_that_shows_its_date_only_once_loaded_is_read_from_its_labelled_fields():
+    from scrapers.base import labelled_event
+    html = ("<html><head><meta property='og:title' content='Agam Live In Mumbai | Performing Arts | Nita Mukesh Ambani Cultural Centre'>"
+            "</head><body><h1>'Agam Live in Mumbai'</h1><div>MUSIC</div><span>Venue</span><span>The Grand Theatre</span>"
+            "<span>Date</span><span>March 20, 2027</span><span>Showtime</span><span>19:30</span><p>Carnatic progressive rock.</p></body></html>")
+    e = labelled_event(html, "NMACC", "Mumbai", None, "https://www.nmacc.com/performing-arts/agam-live-in-mumbai/")
+    assert (e["title"], e["date"], e["time"], e["venue"], e["category"]) == ("Agam Live in Mumbai", "2027-03-20", "19:30", "The Grand Theatre", "music")
+    assert labelled_event(html.replace("March 20, 2027", "Coming soon"), "NMACC", "Mumbai", None, "u") is None   # no date shown: no show

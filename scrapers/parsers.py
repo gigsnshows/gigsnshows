@@ -17,7 +17,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 
 from .base import (collect_links, event, extract_jsonld_events, fetch, get_html, make_id, reset_browser, guess_category,
-                   jsonld_to_event, meta_event, parse_date, summary)
+                   jsonld_to_event, labelled_event, meta_event, parse_date, summary)
 from .cities import detect_city, nearest_city
 from .genres import language
 
@@ -71,6 +71,7 @@ def parse_detail_pages(html, page_url, src, entry):
     memory = _detail_memory() if keep_days else {}
     today = date.today()
     reused = 0
+    renders, misses = 0, (_render_misses() if src.get("render_fallback") else {})
     for link in links[:limit]:
         _visited.add(link)
         seen = memory.get(link)
@@ -89,6 +90,21 @@ def parse_detail_pages(html, page_url, src, entry):
             ev = meta_event(page, src["name"], entry.get("city"), entry.get("category"), link,
                             default=src.get("default_category"))
             evs = [ev] if ev else []
+        if not evs and src.get("render_fallback") and renders < src.get("render_fallback") and \
+                misses.get(link, "") < (today - timedelta(days=7)).isoformat():
+            # The page names its date only once its scripts run (no JSON-LD yet): open it fully and read its labelled fields.
+            renders += 1
+            full = get_html(link, True, src.get("wait_ms", 2500) * 2, scroll=False, delay=src.get("crawl_delay", 0)) or ""
+            evs = parse_jsonld(full, link, src, entry) if full else []
+            if full and not evs:
+                ev = labelled_event(full, src["name"], entry.get("city"), entry.get("category"), link,
+                                    default=src.get("default_category"))
+                evs = [ev] if ev else []
+            if evs:
+                misses.pop(link, None)
+                print(f"      read once fully loaded: {evs[0]['title']} ({evs[0]['date']})")
+            else:
+                misses[link] = today.isoformat()
         if keep_days and evs:
             memory[link] = {"t": today.isoformat(), "e": evs}
         out.extend(evs)
@@ -96,7 +112,30 @@ def parse_detail_pages(html, page_url, src, entry):
         if reused:
             print(f"      {reused} of these read in the last {keep_days} days; their shows reused")
         _save_detail_memory(memory)
+    if src.get("render_fallback"):
+        _save_render_misses(misses, today)
     return out
+
+
+# Show pages that, even fully loaded, named no date: not opened again for a week, so past shows still in a sitemap don't
+# use up the fallback's few slow page loads every run.
+def _render_misses_path():
+    return BMS_PAGES.with_name("render-misses.json")
+
+
+def _render_misses():
+    try:
+        return json.loads(_render_misses_path().read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def _save_render_misses(misses, today):
+    keep = (today - timedelta(days=30)).isoformat()
+    try:
+        _render_misses_path().write_text(json.dumps({k: v for k, v in misses.items() if v >= keep}, sort_keys=True, indent=0))
+    except OSError:
+        pass
 
 
 # Shows read off BookMyShow's event pages (plays, sports), kept next to the sitemap's memory: a page read in the last few days
