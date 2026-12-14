@@ -72,6 +72,7 @@ def parse_detail_pages(html, page_url, src, entry):
     today = date.today()
     reused = 0
     renders, misses = 0, (_render_misses() if src.get("render_fallback") else {})
+    fallback_hits = misses.pop("__read__", {}) if src.get("render_fallback") else {}
     for link in links[:limit]:
         _visited.add(link)
         seen = memory.get(link)
@@ -90,6 +91,10 @@ def parse_detail_pages(html, page_url, src, entry):
             ev = meta_event(page, src["name"], entry.get("city"), entry.get("category"), link,
                             default=src.get("default_category"))
             evs = [ev] if ev else []
+        kept = fallback_hits.get(link) if not evs and src.get("render_fallback") else None
+        if kept and (today - date.fromisoformat(kept["t"])).days < 3:
+            # read fully loaded in the last 3 days: reuse it, so known pages don't take the few page loads a run has
+            evs = [e for e in kept["e"] if e.get("date", "") >= today.isoformat()]
         if not evs and src.get("render_fallback") and renders < src.get("render_fallback") and \
                 misses.get(link, "") < (today - timedelta(days=7)).isoformat():
             # The page names its date only once its scripts run (no JSON-LD yet): open it fully and read its labelled fields.
@@ -102,6 +107,7 @@ def parse_detail_pages(html, page_url, src, entry):
                 evs = [ev] if ev else []
             if evs:
                 misses.pop(link, None)
+                fallback_hits[link] = {"t": today.isoformat(), "e": evs}
                 print(f"      read once fully loaded: {evs[0]['title']} ({evs[0]['date']})")
             else:
                 misses[link] = today.isoformat()
@@ -113,6 +119,8 @@ def parse_detail_pages(html, page_url, src, entry):
             print(f"      {reused} of these read in the last {keep_days} days; their shows reused")
         _save_detail_memory(memory)
     if src.get("render_fallback"):
+        live = (today - timedelta(days=14)).isoformat()
+        misses["__read__"] = {k: v for k, v in fallback_hits.items() if v["t"] >= live}
         _save_render_misses(misses, today)
     return out
 
@@ -133,7 +141,8 @@ def _render_misses():
 def _save_render_misses(misses, today):
     keep = (today - timedelta(days=30)).isoformat()
     try:
-        _render_misses_path().write_text(json.dumps({k: v for k, v in misses.items() if v >= keep}, sort_keys=True, indent=0))
+        _render_misses_path().write_text(json.dumps({k: v for k, v in misses.items() if k == "__read__" or v >= keep},
+                                                    sort_keys=True, indent=0))
     except OSError:
         pass
 

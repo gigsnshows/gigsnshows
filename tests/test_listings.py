@@ -543,3 +543,26 @@ def test_concerts_and_dance_described_without_the_usual_words_are_kept():
     assert guess_category("Playback singer Sayli Kamble celebrates the voices of women") == "music"
     assert guess_category("Two dance interpretations: a Kathak choreography and a Bharatanatyam piece") == "theatre"
     assert guess_category("Bollywood dance night with DJ Rohit") == "music"     # plain "dance" stays a club night
+
+
+def test_render_fallback_reuses_pages_it_has_read_so_new_ones_get_the_slots(tmp_path, monkeypatch):
+    from scrapers import parsers
+    monkeypatch.setattr(parsers, "BMS_PAGES", tmp_path / "bms_pages.json")
+    links = [f"https://www.nmacc.com/performing-arts/show-{i}/" for i in range(3)]
+    page = lambda n: (f"<html><head><meta property='og:title' content='Show {n} concert'></head><body><h1>Show {n} concert</h1>"
+                      "<span>Date</span><span>March 20, 2030</span></body></html>")
+    loads = []
+    monkeypatch.setattr(parsers, "collect_links", lambda html, url, pat: links)
+    def fake_get(url, render=False, *a, **k):
+        if render:
+            loads.append(url)
+            return page(url.rstrip("/")[-1])
+        return "<html><body>Loading...</body></html>"
+    monkeypatch.setattr(parsers, "get_html", fake_get)
+    src = {"name": "NMACC", "link_pattern": "/performing-arts/", "render_fallback": 2}
+    parsers._visited.clear()
+    first = parsers.parse_detail_pages("", "https://www.nmacc.com/calendar/", src, {"city": "Mumbai"})
+    assert len(first) == 2 and len(loads) == 2          # the limit: two fully loaded pages a run
+    parsers._visited.clear(); loads.clear()
+    second = parsers.parse_detail_pages("", "https://www.nmacc.com/calendar/", src, {"city": "Mumbai"})
+    assert loads == [links[2]] and len(second) == 3      # the two already read are reused; the third gets a slot
