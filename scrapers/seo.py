@@ -783,7 +783,7 @@ def city_page(city, shows, category=None, today=None, other_cities=()):
     pool = [s for s in shows if category is None or s.category == category]
     pool.sort(key=lambda s: (s.first["date"], s.first.get("time") or ""))
     noun = NOUN[category]
-    h1 = f"Events and live shows in {city}" if category is None else f"{SEARCH_NAME[category]} in {city}"
+    h1 = f"Gigs, shows and events in {city}" if category is None else f"{SEARCH_NAME[category]} in {city}"
     tonight, week, wk, (a, b) = soon_counts(pool, today)
     lead = f"{len(pool)} upcoming {noun} in {city}, soonest first, from BookMyShow, District and the other ticketing sites and venues."
     if week:
@@ -798,8 +798,11 @@ def city_page(city, shows, category=None, today=None, other_cities=()):
         if len(desc + tail) <= 158:
             desc += tail
             break
-    title_core = f"{SEARCH_NAME[category]} in {city}{' this week' if week else ''}"
-    title = f"{title_core}: {len(pool)} upcoming, tickets | gigsnshows" if len(pool) > 1 else f"{title_core} | gigsnshows"
+    # The all-shows city page also answers "gigs and shows" searches, which Google localises to the searcher's city.
+    what = "Events, gigs & shows" if category is None else SEARCH_NAME[category]
+    title_core = f"{what} in {city}{' this week' if week else ''}"
+    tail = ": {} upcoming | gigsnshows" if category is None else ": {} upcoming, tickets | gigsnshows"
+    title = f"{title_core}{tail.format(len(pool))}" if len(pool) > 1 else f"{title_core} | gigsnshows"
     counts = defaultdict(int)
     for s in shows:
         counts[s.category] += 1

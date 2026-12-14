@@ -1806,8 +1806,11 @@
     citySearch.hidden = data.cities.length <= 8;
     renderCityOptions();
     document.getElementById("cityLabel").textContent = state.city;
-    document.getElementById("pageTitle").textContent = `Gigs & shows in ${state.city}`;
-    document.title = `Gigs and shows in ${state.city}: live music, stand-up & theatre · gigsnshows`;
+    document.getElementById("pageTitle").textContent = `gigsnshows: gigs and shows in ${state.city}`;
+    // Only once a visitor has picked a city does the tab name it; a first visit (and Google, which renders the page
+    // without one) keeps the home page's own title, so search results show the brand rather than "…in Mumbai".
+    let picked = false; try { picked = !!localStorage.getItem(LS_CITY); } catch (e) {}
+    if (picked) document.title = `Gigs and shows in ${state.city} · gigsnshows (Gigs and Shows)`;
   }
 
   function openCityMenu() {
