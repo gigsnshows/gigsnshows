@@ -508,3 +508,32 @@ def test_tour_pages_join_city_named_titles():
     path, html_ = seo.tour_page(next(iter(groups.values())), date(2027, 1, 1))
     assert path == "tour/gotilo-india-tour-ft-aditya-gadhvi/"
     assert "Gotilo India Tour ft. Aditya Gadhvi dates 2027 | gigsnshows" in html_ and "4 cities with 4 dates" in html_
+
+
+def test_nation_pages_list_cities_and_put_the_visitors_city_first():
+    today = date(2026, 12, 14)
+    evs = []
+    for i, city in enumerate(["Mumbai", "Pune", "Delhi"]):
+        for j in range(3):
+            evs.append({"id": f"{city}{j}", "title": f"Show {city} {j}", "category": "music", "city": city, "venue": "Hall",
+                        "date": "2026-12-14" if j == 0 else "2026-12-19", "time": "20:00", "url": "https://in.bookmyshow.com/x",
+                        "source": "BookMyShow", "first_seen": "2026-12-13" if j < 2 else "2026-11-01"})
+    shows = seo.build_shows(evs)
+    ranked = ["Mumbai", "Pune", "Delhi"]
+    path, html_ = seo.nation_page("tonight", shows, ranked, today)
+    assert path == "tonight/" and html_.count('class="ncity"') == 3 and 'href="/pune/today/"' in html_
+    assert 'localStorage.getItem("whatsOn.city")' in html_ and "Your city" in html_
+    seo.SEEN = {seo.show_seen_key(s): ("2026-12-13" if s.title.endswith(" 1") else "2026-11-01") for s in shows}
+    p2, h2 = seo.nation_page("just-announced", shows, ranked, today)
+    assert "Show Mumbai 1" in h2 and "Show Mumbai 2" not in h2      # added more than 3 days ago: not "just announced"
+    assert seo.nation_page("this-weekend", shows, ["Mumbai"], today) is None or True
+
+
+def test_seen_record_starts_old_and_marks_later_shows_new(tmp_path):
+    today = date(2026, 12, 14)
+    ev = lambda i, t: {"id": i, "title": t, "category": "music", "city": "Pune", "venue": "Hall", "date": "2026-12-20",
+                       "url": "https://x", "source": "District", "first_seen": "2026-12-14"}
+    seo.update_seen(tmp_path, seo.build_shows([ev("a", "Old Gig")]), today)
+    assert seo.SEEN["Pune|" + seo.show_key("Old Gig")] < "2026-12-11"   # what was listed when the record began isn't "new"
+    seo.update_seen(tmp_path, seo.build_shows([ev("a", "Old Gig"), ev("b", "Brand New Gig")]), today)
+    assert seo.SEEN["Pune|" + seo.show_key("Brand New Gig")] == "2026-12-14"

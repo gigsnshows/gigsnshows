@@ -142,6 +142,7 @@ h1{font-family:var(--brand);font-size:2rem;line-height:1.15;margin:0 0 8px}h2{fo
 .cities{columns:2;list-style:none;padding:0}.cities li{margin:6px 0}.cities a{text-decoration:none}.cities small{color:var(--ink3)}
 .stats{width:100%;border-collapse:collapse;margin:8px 0 20px;font-size:.95rem}.stats th,.stats td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line,rgba(128,128,128,.25))}.stats th{color:var(--ink3);font-weight:600}.stats td:not(:first-child),.stats th:not(:first-child){text-align:right}.stats td:nth-child(2):last-child{text-align:left}
 footer{border-top:1px solid var(--line);padding:22px 0;color:var(--ink3);font-size:.85rem}footer a{color:var(--ink2);margin-right:16px;text-decoration:none}
+.ncity h2 small{color:var(--ink3);font-weight:400}.ncity .mine{margin-left:10px;padding:2px 9px;border-radius:999px;background:var(--glow);color:#fff;font-size:.72rem;font-weight:700;vertical-align:middle}.ncity p a{color:var(--ink2);font-size:.9rem}
 @media(max-width:560px){h1{font-size:1.6rem}.cities{columns:1}.dates li{flex-direction:column;align-items:flex-start}}
 """.replace("GRADIENT", GRADIENT)
 
@@ -1077,6 +1078,125 @@ def day_page(city, shows, today, which, other_cities=()):
     return path, page(f"{head} ({day.day} {day:%b}): {len(pool)} {'show' if len(pool) == 1 else 'shows'} | gigsnshows", clip(desc, 158), path, body, ld=ld)
 
 
+# Pages for the whole country that answer "what's on" without a city: /tonight/, /this-weekend/, /trending/,
+# /just-announced/. Google shows one link for everyone (they are the home page's natural sitelinks), so each page lists
+# the biggest cities in sections and, in the visitor's browser, moves the city they last picked on the site to the top.
+NATION = {
+    "tonight": ("Tonight", "What's on tonight across India", "today/"),
+    "this-weekend": ("This weekend", "Things to do this weekend across India", "this-weekend/"),
+    "trending": ("Trending", "Trending shows across India", ""),
+    "just-announced": ("Just announced", "Just announced: new shows across India", ""),
+}
+NATION_CITIES, NATION_PER_CITY, NEW_DAYS = 16, 6, 3
+MINE_JS = """<script>
+(function () {
+  var c = ""; try { c = localStorage.getItem("whatsOn.city") || ""; } catch (e) {}
+  if (!c) return;
+  var s = document.querySelector('section.ncity[data-city="' + (window.CSS && CSS.escape ? CSS.escape(c) : c) + '"]'), at = document.getElementById("ncities");
+  if (!s || !at) return;
+  at.insertBefore(s, at.firstChild);
+  var tag = document.createElement("span"); tag.className = "mine"; tag.textContent = "Your city";
+  s.querySelector("h2").appendChild(tag);
+})();
+</script>"""
+
+
+SEEN = {}            # "<city>|<show key>" -> the day the show was first listed (data/seen_shows.json)
+SEEN_FILE = "data/seen_shows.json"
+
+
+def show_seen_key(s):
+    return f"{s.city}|{show_key(s.title)}"
+
+
+def update_seen(root, shows, today):
+    """When each show first appeared, kept apart from events.json, whose first_seen restarts when a source misses a
+    run or changes its ids, so "just announced" lists shows that really are new. Started from what is listed now, all
+    counted as older than the "just announced" window; shows gone for over a year are forgotten."""
+    global SEEN
+    f = Path(root) / SEEN_FILE
+    try:
+        seen = json.loads(f.read_text())
+    except (OSError, ValueError):
+        seen = None
+    t = today.isoformat()
+    if seen is None:
+        cap = (today - timedelta(days=NEW_DAYS + 1)).isoformat()
+        seen = {}
+        for s in shows:
+            seen[show_seen_key(s)] = min([cap] + [e.get("first_seen") or cap for e in s.events])
+    for s in shows:
+        seen.setdefault(show_seen_key(s), t)
+    live = {show_seen_key(s) for s in shows}
+    old = (today - timedelta(days=400)).isoformat()
+    seen = {k: v for k, v in seen.items() if k in live or v >= old}
+    try:
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(json.dumps(seen, ensure_ascii=False, sort_keys=True, separators=(",", ":")))
+    except OSError:
+        pass
+    SEEN = seen
+
+
+def nation_pool(kind, shows, today):
+    if kind == "tonight":
+        d = today.isoformat()
+        return shows_between(shows, d, d)
+    if kind == "this-weekend":
+        a, b = weekend_window(today)
+        return shows_between(shows, a.isoformat(), b.isoformat())
+    if kind == "trending":
+        trend = _trend_scores()
+        live = [s for s in shows if trend.get(_sig(s), 0) > 0]
+        return sorted(live, key=lambda s: -trend.get(_sig(s), 0))
+    since = (today - timedelta(days=NEW_DAYS)).isoformat()
+    fresh = [s for s in shows if SEEN.get(show_seen_key(s), "0") >= since]
+    return sorted(fresh, key=lambda s: (SEEN.get(show_seen_key(s), ""), s.first["date"]), reverse=True)
+
+
+def nation_page(kind, shows, ranked, today):
+    """/<kind>/ : the biggest cities' shows for tonight, this weekend, trending or just announced. None when fewer than
+    two cities have any."""
+    label, h1, city_tail = NATION[kind]
+    pool = nation_pool(kind, shows, today)
+    by = defaultdict(list)
+    for s in pool:
+        by[s.city].append(s)
+    cities = [c for c in ranked if c != "Unknown" and by.get(c)][:NATION_CITIES]
+    if len(cities) < 2:
+        return None
+    path = f"{kind}/"
+    n = sum(len(by[c]) for c in cities)
+    when_txt = {"tonight": f"tonight, {today:%A} {today.day} {today:%B}",
+                "this-weekend": f"this weekend ({weekend_label(*weekend_window(today))})",
+                "trending": "most opened and booked on gigsnshows this week",
+                "just-announced": f"added in the last {NEW_DAYS} days"}[kind]
+    lead = f"{n} shows {when_txt}, in {len(cities)} cities: concerts, stand-up, theatre and sports. Pick your city on gigsnshows and it comes first here."
+    if kind in ("trending", "just-announced"):
+        lead = f"{n} shows {when_txt}, in {len(cities)} cities. Pick your city on gigsnshows and it comes first here."
+    sections = "".join(
+        f'<section class="ncity" data-city="{esc(c)}" id="{slug(c)}"><h2>{esc(c)} <small>({len(by[c])})</small></h2>'
+        f'<ul class="list">{listing(by[c][:NATION_PER_CITY])}</ul>'
+        f'<p><a href="/{slug(c)}/{city_tail}">All {esc(label.lower())} in {esc(c)} →</a></p></section>' for c in cities)
+    others = "".join(f'<li><a href="/{k}/">{esc(v[0])}</a></li>' for k, v in NATION.items() if k != kind)
+    body = f"""<p class="crumbs"><a href="/">Home</a> › {esc(label)}</p>
+<h1>{esc(h1)}</h1><p class="lead">{esc(lead)}</p>
+<p class="upd">Updated {today.day} {today:%B %Y}. Listings are refreshed several times a day.</p>
+<div id="ncities">{sections}</div>
+<h2>More on gigsnshows</h2><ul class="more">{others}<li><a href="/cities/">All cities</a></li></ul>
+{MINE_JS}"""
+    top = [s for c in cities for s in by[c][:3]][:50]
+    ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": h1,
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{s.path}", "name": s.title} for i, s in enumerate(top)]},
+          breadcrumb_ld([("Home", ""), (label, path)])]
+    title = {"tonight": f"What's on tonight in India ({today.day} {today:%b}): {n} shows by city | gigsnshows",
+             "this-weekend": f"Things to do this weekend in India: {n} shows by city | gigsnshows",
+             "trending": f"Trending shows in India this week, by city | gigsnshows",
+             "just-announced": f"Just announced: {n} new shows in India by city | gigsnshows"}[kind]
+    desc = f"{label} on gigsnshows: {human_list([f'{c} ({len(by[c])})' for c in cities[:4]])} and more. Dates, venues and ticket links."
+    return path, page(title, clip(desc, 158), path, body, ld=ld)
+
+
 # Satellite towns of a metro. The data files them under the metro (cities.py: Gurgaon -> Delhi), so show pages stay
 # at /delhi/...; these extra pages let people searching "events in Gurugram" land on a page about just that town.
 AREAS = {
@@ -1683,8 +1803,8 @@ HOME_START, HOME_END = "<!--seo-intro-->", "<!--/seo-intro-->"
 
 # The site's main sections, linked from the home page with plain names so Google can pick them as sitelinks under the
 # home page in brand searches. Only sections that exist are linked.
-EXPLORE = [("mumbai/this-weekend/", "This weekend in Mumbai"), ("bengaluru/this-weekend/", "This weekend in Bengaluru"),
-           ("delhi/this-weekend/", "This weekend in Delhi"), ("artists/", "Artists on tour"), ("movies/", "Movies in cinemas"),
+EXPLORE = [("tonight/", "Tonight"), ("this-weekend/", "This weekend"), ("trending/", "Trending"), ("just-announced/", "Just announced"),
+           ("artists/", "Artists on tour"), ("movies/", "Movies in cinemas"),
            ("new-years-eve/", "New Year's Eve parties"), ("christmas/", "Christmas events"), ("cities/", "All cities"),
            ("about/", "About gigsnshows"), ("contact.html", "Contact us")]
 
@@ -2013,6 +2133,11 @@ def write(events, root, today=None):
             if (city, k) in last_month_cities and (city, k, months[0]) in month_live:
                 gp = month_gone_page(city, last_month, months[0], k)
                 out[gp[0] + "index.html"] = gp[1]
+    update_seen(root, shows, today_d)
+    for kind in NATION:
+        np_ = nation_page(kind, shows, ranked, today_d)
+        if np_:
+            out[np_[0] + "index.html"] = np_[1]
     for okey in OCCASIONS:
         hp = occasion_hub(okey, shows, by_city, [c for c in ranked if c in occ_cities[okey]], today_d)
         if hp:
