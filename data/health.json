@@ -1,7 +1,7 @@
 {
  "coverage": {
   "BookMyShow": {
-   "at": "2026-12-14T09:57:03Z",
+   "at": "2026-12-15T06:00:41Z",
    "listed": 6197,
    "unread": 0,
    "watched_unread": 0
@@ -16,12 +16,11 @@
  "sources": {
   "BookMyShow": {
    "by": "proxy",
-   "count": 585,
+   "count": 586,
    "failed_cities": [],
-   "last_ok": "2026-12-15T02:03:47Z",
-   "last_run": "2026-12-15T02:03:47Z",
+   "last_ok": "2026-12-15T06:00:41Z",
+   "last_run": "2026-12-15T06:00:41Z",
    "recent": [
-    723,
     724,
     724,
     726,
@@ -34,27 +33,20 @@
     562,
     612,
     647,
-    585
+    585,
+    586
    ]
   },
   "BookMyShow Plays": {
    "by": "proxy",
-   "count": 147,
+   "count": 262,
    "failed_cities": [
-    "Bengaluru",
     "Bhopal",
-    "Chandigarh",
-    "Chennai",
-    "Delhi",
-    "Goa",
-    "Hyderabad",
-    "Jaipur",
-    "Kolkata"
+    "Goa"
    ],
-   "last_ok": "2026-12-15T02:03:47Z",
-   "last_run": "2026-12-15T02:03:47Z",
+   "last_ok": "2026-12-15T06:00:41Z",
+   "last_run": "2026-12-15T06:00:41Z",
    "recent": [
-    275,
     231,
     295,
     291,
@@ -67,22 +59,20 @@
     233,
     259,
     248,
-    147
+    147,
+    262
    ]
   },
   "BookMyShow Sports": {
    "by": "proxy",
-   "count": 101,
+   "count": 107,
    "failed_cities": [
-    "Bhopal",
     "Chandigarh",
-    "Goa",
-    "Jaipur"
+    "Goa"
    ],
-   "last_ok": "2026-12-15T02:03:47Z",
-   "last_run": "2026-12-15T02:03:47Z",
+   "last_ok": "2026-12-15T06:00:41Z",
+   "last_run": "2026-12-15T06:00:41Z",
    "recent": [
-    107,
     101,
     111,
     111,
@@ -95,7 +85,8 @@
     51,
     92,
     95,
-    101
+    101,
+    107
    ]
   },
   "District": {
@@ -312,10 +303,9 @@
   }
  },
  "total": {
-  "at": "2026-12-15T05:01:21Z",
-  "count": 2428,
+  "at": "2026-12-15T06:00:41Z",
+  "count": 2458,
   "recent": [
-   2525,
    2502,
    2609,
    2602,
@@ -334,8 +324,9 @@
    2458,
    2514,
    2390,
-   2428
+   2428,
+   2458
   ]
  },
- "updated_at": "2026-12-15T05:01:21Z"
+ "updated_at": "2026-12-15T06:00:41Z"
 }
