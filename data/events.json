@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T06:03:50Z",
+  "updated_at": "2026-12-15T08:49:25Z",
   "cities": [
     "Abu Dhabi",
     "Agra",
@@ -274,7 +274,7 @@
       "Other Indian languages"
     ]
   ],
-  "count": 2466,
+  "count": 2477,
   "events": [
     {
       "id": "d0f6828f35b9",
@@ -325,6 +325,31 @@
       "first_seen": "2026-11-09"
     },
     {
+      "id": "3f9204f1368e",
+      "title": "LAID NIGHT Standup Comedy Show",
+      "category": "comedy",
+      "genres": [
+        "standup"
+      ],
+      "lang": [],
+      "city": "Mumbai",
+      "venue": "Ink A Laugh Standup Comedy Club vile parle west",
+      "date": "2026-12-15",
+      "time": "00:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/are-you-wet-a-standup-comedy-show-jun12-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9AWXJ8YBH3109DBXXWBPDNN.jpg",
+      "source": "District",
+      "about": "Leave your sensitivities at the door and get ready for ARE YOU WET? --- a standup comedy show that goes exactly where it shouldn't. Featuring a killer lineup of the city’s funniest, most fearless comedians, this show dives headfirst into the hilariously taboo, the aggressively relatable, and the beautifully inappropriate. From dating disasters and bedroom blunders to the intrusive thoughts we all have but never say…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/are-you-wet-a-standup-comedy-show-jun12-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "eb178e975797",
       "title": "DROP OUT - Stand Up Comedy Show",
       "category": "comedy",
@@ -346,31 +371,6 @@
       ],
       "links": {
         "District": "https://www.district.in/events/drop-out-stand-up-comedy-show-dec23-2025-buy-tickets"
-      },
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "c9f13151b002",
-      "title": "Controversial Comedy",
-      "category": "comedy",
-      "genres": [
-        "standup"
-      ],
-      "lang": [],
-      "city": "Mumbai",
-      "venue": "Ink A Laugh Standup Comedy Club vile parle west",
-      "date": "2026-12-15",
-      "time": "00:00",
-      "price_from": null,
-      "url": "https://www.district.in/events/controversial-comedy-dec10-2025-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01KZBHXKSS06S7VZQP45GSF2J7.png",
-      "source": "District",
-      "about": "No topic is off limits at Controversial Comedy, the fearless stand-up night where the city’s sharpest comics unpack everything from politics and filmi gossip to office scandals and wedding secrets. Those “chhupa rustam” truths that most people only dare to whisper become punchlines as our performers bring fresh, honest, and witty takes to the spotlight. Walk in with an open mind, and you will walk out with new…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/controversial-comedy-dec10-2025-buy-tickets"
       },
       "first_seen": "2026-12-15"
     },
@@ -400,8 +400,8 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "3f9204f1368e",
-      "title": "LAID NIGHT Standup Comedy Show",
+      "id": "c9f13151b002",
+      "title": "Controversial Comedy",
       "category": "comedy",
       "genres": [
         "standup"
@@ -412,15 +412,15 @@
       "date": "2026-12-15",
       "time": "00:00",
       "price_from": null,
-      "url": "https://www.district.in/events/are-you-wet-a-standup-comedy-show-jun12-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9AWXJ8YBH3109DBXXWBPDNN.jpg",
+      "url": "https://www.district.in/events/controversial-comedy-dec10-2025-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01KZBHXKSS06S7VZQP45GSF2J7.png",
       "source": "District",
-      "about": "Leave your sensitivities at the door and get ready for ARE YOU WET? --- a standup comedy show that goes exactly where it shouldn't. Featuring a killer lineup of the city’s funniest, most fearless comedians, this show dives headfirst into the hilariously taboo, the aggressively relatable, and the beautifully inappropriate. From dating disasters and bedroom blunders to the intrusive thoughts we all have but never say…",
+      "about": "No topic is off limits at Controversial Comedy, the fearless stand-up night where the city’s sharpest comics unpack everything from politics and filmi gossip to office scandals and wedding secrets. Those “chhupa rustam” truths that most people only dare to whisper become punchlines as our performers bring fresh, honest, and witty takes to the spotlight. Walk in with an open mind, and you will walk out with new…",
       "sources": [
         "District"
       ],
       "links": {
-        "District": "https://www.district.in/events/are-you-wet-a-standup-comedy-show-jun12-2026-buy-tickets"
+        "District": "https://www.district.in/events/controversial-comedy-dec10-2025-buy-tickets"
       },
       "first_seen": "2026-12-15"
     },
@@ -519,27 +519,27 @@
       "first_seen": "2026-12-11"
     },
     {
-      "id": "2affa817a52e",
-      "title": "Comedy Mayhem at Connaught Place",
+      "id": "ad524c1439dd",
+      "title": "All Star Lineup - A Curated Stand Up Comedy Show",
       "category": "comedy",
       "genres": [
         "standup"
       ],
       "lang": [],
       "city": "Delhi",
-      "venue": "The Connaught Laugh Palace",
+      "venue": "The Comedy Theatre - Hauz Khass Village",
       "date": "2026-12-15",
       "time": "00:00",
       "price_from": null,
-      "url": "https://www.district.in/events/comedy-mayhem-at-connaught-place-nov24-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M88Q0R3NF36ZEV2T5JDPTXW5.jpg",
+      "url": "https://www.district.in/events/all-star-lineup-a-curated-stand-up-comedy-show-may1-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M1HYCM3GJ795EV3J8ZDH5ZZV.jpg",
       "source": "District",
-      "about": "Get ready for COMEDY MAYHEM – Non-Stop Laughter! Join us at Laugh Palace, Connaught Place, for an exciting stand-up comedy experience featuring a surprise lineup of talented comedians every day. Expect hilarious stories, relatable jokes, unexpected punchlines, and an evening full of laughter. Whether it's a date night, a friends' outing, or a quick escape from your routine, Comedy Mayhem promises a great time. Book…",
+      "about": "The poster does not provide any indication or suggestion of who will be in the lineup. It is a surprising lineup, and depending on your luck, you may get to see your favourite artist. You may find some famous acts, including these, on the poster in the show, and you might not.A curated stand-up comedy show, in which you get a chance to witness some of the best comics from all over India. The poster does not provide…",
       "sources": [
         "District"
       ],
       "links": {
-        "District": "https://www.district.in/events/comedy-mayhem-at-connaught-place-nov24-2026-buy-tickets"
+        "District": "https://www.district.in/events/all-star-lineup-a-curated-stand-up-comedy-show-may1-2026-buy-tickets"
       },
       "first_seen": "2026-12-15"
     },
@@ -567,52 +567,50 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "ad524c1439dd",
-      "title": "All Star Lineup - A Curated Stand Up Comedy Show",
+      "id": "2affa817a52e",
+      "title": "Comedy Mayhem at Connaught Place",
       "category": "comedy",
       "genres": [
         "standup"
       ],
       "lang": [],
       "city": "Delhi",
-      "venue": "The Comedy Theatre - Hauz Khass Village",
+      "venue": "The Connaught Laugh Palace",
       "date": "2026-12-15",
       "time": "00:00",
       "price_from": null,
-      "url": "https://www.district.in/events/all-star-lineup-a-curated-stand-up-comedy-show-may1-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M1HYCM3GJ795EV3J8ZDH5ZZV.jpg",
+      "url": "https://www.district.in/events/comedy-mayhem-at-connaught-place-nov24-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M88Q0R3NF36ZEV2T5JDPTXW5.jpg",
       "source": "District",
-      "about": "The poster does not provide any indication or suggestion of who will be in the lineup. It is a surprising lineup, and depending on your luck, you may get to see your favourite artist. You may find some famous acts, including these, on the poster in the show, and you might not.A curated stand-up comedy show, in which you get a chance to witness some of the best comics from all over India. The poster does not provide…",
+      "about": "Get ready for COMEDY MAYHEM – Non-Stop Laughter! Join us at Laugh Palace, Connaught Place, for an exciting stand-up comedy experience featuring a surprise lineup of talented comedians every day. Expect hilarious stories, relatable jokes, unexpected punchlines, and an evening full of laughter. Whether it's a date night, a friends' outing, or a quick escape from your routine, Comedy Mayhem promises a great time. Book…",
       "sources": [
         "District"
       ],
       "links": {
-        "District": "https://www.district.in/events/all-star-lineup-a-curated-stand-up-comedy-show-may1-2026-buy-tickets"
+        "District": "https://www.district.in/events/comedy-mayhem-at-connaught-place-nov24-2026-buy-tickets"
       },
       "first_seen": "2026-12-15"
     },
     {
-      "id": "d86900023e10",
-      "title": "Delhi's Finest Standup",
+      "id": "5f857cee1f2b",
+      "title": "Comedy In Hauz Khas : A Multi Comic Lineup Show",
       "category": "comedy",
-      "genres": [
-        "standup"
-      ],
+      "genres": [],
       "lang": [],
       "city": "Delhi",
       "venue": "LIGHT ROOM",
       "date": "2026-12-15",
       "time": "00:00",
       "price_from": 299,
-      "url": "https://www.district.in/events/sunday-standup-comedy-may5-2024-buy-tickets",
-      "image": "https://cdn.district.in/events/cd-media/image/upload/v1733668437/q6ums8njwyww8sall2ww.jpg",
+      "url": "https://www.district.in/events/comedy-in-hauz-khas-a-multi-comic-lineup-show-oct31-2025-buy-tickets",
+      "image": "https://cdn.district.in/events/cd-media/image/upload/v1761813946/qjqcv8w67k2g8oetws3g.png",
       "source": "District",
-      "about": "Best Sunday Plans have laughter in them, that's why you need to be here for a laughter ride with the best comics from Delhi Comedy Circuit, who will be performing in this lineup.Buckle up for an unforgettable evening of hilarious jokes and side-splitting laughter as the best comics in town come together for one epic comedy night in the hub of Hauz Khas Village just above Social. You can take the lane with pink…",
+      "about": "Join us in the heart of Hauz Khas for a night filled with laughter, featuring a stellar handpicked lineup of the very best in comedy. This multi-comic show brings together a blend of seasoned and upcoming comedians, all showcasing their craft. Join us in the heart of Hauz Khas for a night filled with laughter, featuring a stellar handpicked lineup of the very best in comedy. This multi-comic show brings together a…",
       "sources": [
         "District"
       ],
       "links": {
-        "District": "https://www.district.in/events/sunday-standup-comedy-may5-2024-buy-tickets"
+        "District": "https://www.district.in/events/comedy-in-hauz-khas-a-multi-comic-lineup-show-oct31-2025-buy-tickets"
       },
       "first_seen": "2026-12-15"
     },
@@ -736,6 +734,31 @@
       ],
       "links": {
         "District": "https://www.district.in/events/sex-jokes-night-sep29-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "9940571fbf33",
+      "title": "All Star Lineup - A Curated Stand Up Comedy Show",
+      "category": "comedy",
+      "genres": [
+        "standup"
+      ],
+      "lang": [],
+      "city": "Hyderabad",
+      "venue": "The comedy Theatre - Hyderabad",
+      "date": "2026-12-15",
+      "time": "00:00",
+      "price_from": 299,
+      "url": "https://www.district.in/events/all-star-lineup-a-curated-stand-up-comedy-show-mar9-2026-buy-tickets",
+      "image": "https://cdn.district.in/events/cd-media/image/upload/v1773060826/knxnnhw6cniwbaygsfrf.jpg",
+      "source": "District",
+      "about": "The poster does not provide any indication or suggestion of who will be in the lineup. It is a surprising lineup, and depending on your luck, you may get to see your favourite artist. You may find some famous acts, including these, on the poster in the show, and you might not.A curated stand-up comedy show, in which you get a chance to witness some of the best comics from all over India. The lineup for the show is…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/all-star-lineup-a-curated-stand-up-comedy-show-mar9-2026-buy-tickets"
       },
       "first_seen": "2026-12-15"
     },
@@ -1043,29 +1066,6 @@
       }
     },
     {
-      "id": "571fa98e2ccd",
-      "title": "Urvashi Rautela Meet and Greet Party",
-      "category": "theatre",
-      "genres": [],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "The Leela Palace, New Delhi",
-      "date": "2026-12-15",
-      "time": "12:00",
-      "price_from": null,
-      "url": "https://www.district.in/events/urvashi-rautela-meet-and-greet-party-dec15-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9AQXG650CYAQHW2N035YNQE.jpg",
-      "source": "District",
-      "about": "Bringing Urvashi Rautela for an exclusive fan meet and greet at The Leela Palace, Delhi, as she celebrates a new chapter in her journey as a singer.Get a chance to meet Urvashi in person, interact with her, and enjoy a memorable time together with unlimited barbeque and loud music party. With a promise to meet her fans and party with them, the event brings an exciting opportunity for fans to connect with the star…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/urvashi-rautela-meet-and-greet-party-dec15-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-11"
-    },
-    {
       "id": "1392057182fb",
       "title": "Experience Bowling at Club Fenicia",
       "category": "music",
@@ -1225,6 +1225,32 @@
         "thumpN": "https://thumpn.com/event/EPY5ZL/lunch-sessions-with-raghav"
       },
       "end": "2026-12-16T00:00",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "ddcfc122c3d2",
+      "title": "Lunch Sessions with Shivangi & Anubhav",
+      "category": "music",
+      "genres": [
+        "jazz"
+      ],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "The Piano Man Jazz Club",
+      "date": "2026-12-15",
+      "time": "13:30",
+      "price_from": null,
+      "url": "https://thumpn.com/event/TPRPWL/lunch-sessions-with-shivangi-anubhav",
+      "image": "https://www.thepianoman.in/admin/uploads/events/thumpn/event_5417_600x600.jpg",
+      "source": "thumpN",
+      "about": "Bring someone you love and dedicate a song to them. Gather the friends who’ve seen you through every chapter, and make a Monday night of it. Or come on your own and let the music keep you company. There’s room for nostalgia, laughter and whatever you’re feeling. Whether you’re falling in love, finding your way out of it, or simply here for good music and good company, you’re welcome at the club. Take what resonates…",
+      "end": "2026-12-16T00:00",
+      "sources": [
+        "thumpN"
+      ],
+      "links": {
+        "thumpN": "https://thumpn.com/event/TPRPWL/lunch-sessions-with-shivangi-anubhav"
+      },
       "first_seen": "2026-12-15"
     },
     {
@@ -1485,32 +1511,6 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "aa59d887ecec",
-      "title": "Kathakali Experience in Kochi – Live Show 5:30–7:00 PM",
-      "category": "theatre",
-      "genres": [
-        "dance",
-        "drama"
-      ],
-      "lang": [],
-      "city": "Kochi",
-      "venue": "Cochin Cultural Centre (Kathakali, Kalaripayattu, Mohiniyattam, Bharatanatyam)",
-      "date": "2026-12-15",
-      "time": "17:30",
-      "price_from": null,
-      "url": "https://www.district.in/events/kathakali-experience-in-kochi-live-show-530700-pm-mar3-2026-buy-tickets",
-      "image": "https://cdn.district.in/events/cd-media/image/upload/v1772535742/xcwd0uwt6xvkhmdjqbmx.png",
-      "source": "District",
-      "about": "Enjoy a captivating Kathakali cultural experience at Cochin Cultural Centre in Kochi, Kerala. The live performance takes place daily from 5:30 PM to 7:00 PM, presenting the beauty of Kerala’s classical dance-drama through expressive facial movements, symbolic hand gestures, and vibrant traditional costumes. The show narrates powerful stories from Indian epics, accompanied by rhythmic percussion and soulful vocals…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/kathakali-experience-in-kochi-live-show-530700-pm-mar3-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-15"
-    },
-    {
       "id": "cb8ce1c6445b",
       "title": "Experience Kerala – Kathakali and Kalari",
       "category": "theatre",
@@ -1533,6 +1533,32 @@
       ],
       "links": {
         "District": "https://www.district.in/events/experience-kerala-kathakali-and-kalari-nov17-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "aa59d887ecec",
+      "title": "Kathakali Experience in Kochi – Live Show 5:30–7:00 PM",
+      "category": "theatre",
+      "genres": [
+        "dance",
+        "drama"
+      ],
+      "lang": [],
+      "city": "Kochi",
+      "venue": "Cochin Cultural Centre (Kathakali, Kalaripayattu, Mohiniyattam, Bharatanatyam)",
+      "date": "2026-12-15",
+      "time": "17:30",
+      "price_from": null,
+      "url": "https://www.district.in/events/kathakali-experience-in-kochi-live-show-530700-pm-mar3-2026-buy-tickets",
+      "image": "https://cdn.district.in/events/cd-media/image/upload/v1772535742/xcwd0uwt6xvkhmdjqbmx.png",
+      "source": "District",
+      "about": "Enjoy a captivating Kathakali cultural experience at Cochin Cultural Centre in Kochi, Kerala. The live performance takes place daily from 5:30 PM to 7:00 PM, presenting the beauty of Kerala’s classical dance-drama through expressive facial movements, symbolic hand gestures, and vibrant traditional costumes. The show narrates powerful stories from Indian epics, accompanied by rhythmic percussion and soulful vocals…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/kathakali-experience-in-kochi-live-show-530700-pm-mar3-2026-buy-tickets"
       },
       "first_seen": "2026-12-15"
     },
@@ -2287,31 +2313,6 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "575042d16e07",
-      "title": "Afro Grooves. Tech Drops. Untamed Energy",
-      "category": "music",
-      "genres": [
-        "electronic"
-      ],
-      "lang": [],
-      "city": "Mumbai",
-      "venue": "TAP | Times Square, Marol",
-      "date": "2026-12-15",
-      "time": "21:00",
-      "price_from": 499,
-      "url": "https://www.district.in/events/afro-grooves-tech-drops-untamed-energy-dec15-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M8R7B0DAEEEENAF97GCE6N24.jpg",
-      "source": "District",
-      "about": "This Tuesday, get ready to switch up your usual party scene as TAP Sakinaka brings you an electrifying Afro & Tech Night!Expect hypnotic Afro rhythms, infectious house grooves, deep electronic beats and pulsating sounds that'll keep your feet moving and your energy soaring.",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/afro-grooves-tech-drops-untamed-energy-dec15-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-15"
-    },
-    {
       "id": "1fb4ed49ab33",
       "title": "Verse and Worse Karaoke with Aashish Paul || 15th December 2026",
       "category": "music",
@@ -2643,59 +2644,6 @@
         "District": "https://www.district.in/events/sufiyana-wednesday-nov11-2026-buy-tickets"
       },
       "first_seen": "2026-12-10"
-    },
-    {
-      "id": "7ea2a2b2f144",
-      "title": "SXX & Savage Comedy Show",
-      "category": "comedy",
-      "genres": [
-        "standup"
-      ],
-      "lang": [],
-      "city": "Pune",
-      "venue": "Laugh and Vibe Club",
-      "date": "2026-12-16",
-      "time": "",
-      "price_from": 150,
-      "url": "https://www.district.in/events/sxx-savage-comedy-show-apr3-2026-buy-tickets",
-      "image": "https://cdn.district.in/events/cd-media/image/upload/v1775212757/q8wvpr0tjunc6ftmlabb.jpg",
-      "source": "District",
-      "about": "Brace yourself for a night where nothing is off-limits.Sxx & Savage Comedy Night (18+) is where bold humor, raw storytelling, and unfiltered punchlines take center stage. This isn’t your polite, PG comedy show. It’s loud, edgy, and just a little bit reckless—in the best way.Expect a lineup of fearless comedians who say what everyone’s thinking (but wouldn’t dare say out loud). From cheeky observations to savage…",
-      "sources": [
-        "District",
-        "thumpN"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/sxx-savage-comedy-show-apr3-2026-buy-tickets",
-        "thumpN": "https://thumpn.com/event/QBL8B2/sxx-savage-comedy-show-pune"
-      },
-      "end": "2026-12-16T22:30",
-      "first_seen": "2026-12-14"
-    },
-    {
-      "id": "29173245f607",
-      "title": "18+ Stand-Up सूत्र – Standup Comedy @Koregaon Park",
-      "category": "comedy",
-      "genres": [
-        "standup"
-      ],
-      "lang": [],
-      "city": "Pune",
-      "venue": "Laugh and Vibe Club",
-      "date": "2026-12-16",
-      "time": "",
-      "price_from": 150,
-      "url": "https://www.district.in/events/laughs-galore-standup-comedy-koregaon-park-apr26-2025-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M88W3G0DR8QWVX4QX3ZZ3F0F.jpeg",
-      "source": "District",
-      "about": "Looking for a comedy night that’s as wild as your group chat?Mic & Mischief isn’t your regular open mic — it’s where Pune’s boldest comics and sharpest minds take the stage and drop punchlines that go way beyond.Laugh and Vibe is Pune’s dedicated comedy studio, located in Koregaon Park. We bring you the best in stand-up comedy, improv, and open mic nights, offering a platform for both seasoned and emerging…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/laughs-galore-standup-comedy-koregaon-park-apr26-2025-buy-tickets"
-      },
-      "first_seen": "2026-12-15"
     },
     {
       "id": "c65c710337ec",
@@ -3315,31 +3263,6 @@
       }
     },
     {
-      "id": "32d2fabfbbe5",
-      "title": "Wednesday Unplugged ft. Sumit",
-      "category": "music",
-      "genres": [
-        "indie"
-      ],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "Cé La Vie Kitchen & Bar",
-      "date": "2026-12-16",
-      "time": "20:00",
-      "price_from": null,
-      "url": "https://www.district.in/events/the-celavie-valentine-royale-ft-sunny-bhaat-feb14-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M0CW1SXF0W3GZYRKANJRJDPA.jpeg",
-      "source": "District",
-      "about": "Wednesday UnpluggedAn evening of love, music & magicVibes curated by Sumit",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/the-celavie-valentine-royale-ft-sunny-bhaat-feb14-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-14"
-    },
-    {
       "id": "ca36201cff57",
       "title": "A Very Indie Christmas ft. Bharat Chandak & Friends",
       "category": "music",
@@ -3363,6 +3286,31 @@
         "District": "https://www.district.in/events/a-very-indie-christmas-feat-bharat-chandak-friends-dec16-2026-buy-tickets"
       },
       "first_seen": "2026-12-05"
+    },
+    {
+      "id": "32d2fabfbbe5",
+      "title": "Wednesday Unplugged ft. Sumit",
+      "category": "music",
+      "genres": [
+        "indie"
+      ],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "Cé La Vie Kitchen & Bar",
+      "date": "2026-12-16",
+      "time": "20:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/the-celavie-valentine-royale-ft-sunny-bhaat-feb14-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M0CW1SXF0W3GZYRKANJRJDPA.jpeg",
+      "source": "District",
+      "about": "Wednesday UnpluggedAn evening of love, music & magicVibes curated by Sumit",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/the-celavie-valentine-royale-ft-sunny-bhaat-feb14-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-14"
     },
     {
       "id": "3c3adf8692be",
@@ -3857,6 +3805,32 @@
       "first_seen": "2026-12-03"
     },
     {
+      "id": "7ea2a2b2f144",
+      "title": "SXX & Savage Comedy Show",
+      "category": "comedy",
+      "genres": [
+        "standup"
+      ],
+      "lang": [],
+      "city": "Pune",
+      "venue": "Laugh and Vibe Club",
+      "date": "2026-12-16",
+      "time": "21:00",
+      "price_from": null,
+      "url": "https://thumpn.com/event/QBL8B2/sxx-savage-comedy-show-pune",
+      "image": "https://media.thumpn.com/event/evt-QBL8B2/cover-image/evt-qbl8b2-f484d206.webp",
+      "source": "thumpN",
+      "about": "Brace yourself for a night where nothing is off-limits.Sxx & Savage Comedy Night (18+) is where bold humor, raw storytelling, and unfiltered punchlines take center stage. This isn’t your polite, PG comedy show. It’s loud, edgy, and just a little bit reckless—in the best way.Expect a lineup of fearless comedians who say what everyone’s thinking (but wouldn’t dare say out loud). From cheeky observations to savage…",
+      "end": "2026-12-16T22:30",
+      "sources": [
+        "thumpN"
+      ],
+      "links": {
+        "thumpN": "https://thumpn.com/event/QBL8B2/sxx-savage-comedy-show-pune"
+      },
+      "first_seen": "2026-12-14"
+    },
+    {
       "id": "08ea445e64b7",
       "title": "FCUK UP COMDEY SHOW",
       "category": "comedy",
@@ -4225,6 +4199,31 @@
       "first_seen": "2026-11-12"
     },
     {
+      "id": "8fe9ac42ae91",
+      "title": "Unprofessional Thursdays Stand Up Comedy Show",
+      "category": "comedy",
+      "genres": [
+        "standup"
+      ],
+      "lang": [],
+      "city": "Pune",
+      "venue": "Laugh and Vibe Club",
+      "date": "2026-12-17",
+      "time": "00:00",
+      "price_from": 150,
+      "url": "https://www.district.in/events/thursday-release-youve-earned-the-laugh-oct22-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M775XT88KJPX73129RCQ412A.jpeg",
+      "source": "District",
+      "about": "Why wait for Friday to have fun when Thursday can be just as crazyUnprofessional Thursdays brings you an evening of hilarious stand up comedy featuring four talented comedians ready to turn your weekday stress into nonstop laughterFrom office drama and workplace struggles to relationships and everyday life expect relatable jokes unexpected punchlines and hilarious audience interactionsForget your deadlines leave…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/thursday-release-youve-earned-the-laugh-oct22-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "4a853493f95e",
       "title": "Salsa Socials at Mohali SOCIAL",
       "category": "music",
@@ -4282,7 +4281,7 @@
       "category": "music",
       "genres": [],
       "lang": [],
-      "city": "Chandigarh",
+      "city": "Goa",
       "venue": "To Be Announced",
       "date": "2026-12-17",
       "time": "04:15",
@@ -4645,8 +4644,8 @@
       "first_seen": "2026-11-23"
     },
     {
-      "id": "7bf449864d9f",
-      "title": "Talk Show - Whats The Matter With You at The Calcutta Listening Show",
+      "id": "263907bab750",
+      "title": "Talk Show - Whats The Matter With You at The Calcutta Listening Club",
       "category": "music",
       "genres": [],
       "lang": [],
@@ -4658,7 +4657,7 @@
       "url": "https://www.skillboxes.com/events/talk-show-whats-the-matter-with-you-at-the-calcutta-listening-show-sbbunsil",
       "image": "https://1840729241.rsc.cdn77.org/media/event_cover/bURkVmVxakM2OWtkWjdYL1JnL2NiUT09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797310930dsAkhhKGfRrkcTsk.jpg.webp",
       "source": "Skillbox",
-      "about": "Talk Show - What's The Matter With You at The Calcutta Listening ShowNormal people go to Goa, Thailand, or Bali for their winter break. Suvojit Bagchi packed his bags for Afghanistan.Honestly, we just have one",
+      "about": "Talk Show - What's The Matter With You at The Calcutta Listening ClubNormal people go to Goa, Thailand, or Bali for their winter break. Suvojit Bagchi packed his bags for Afghanistan.Honestly, we just have one",
       "end": "2026-12-17T23:59",
       "sources": [
         "Skillbox"
@@ -5785,6 +5784,32 @@
       "first_seen": "2026-12-04"
     },
     {
+      "id": "a9677fdaef1b",
+      "title": "Dion Queens - A new Thursdays Techno affair",
+      "category": "music",
+      "genres": [
+        "electronic"
+      ],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "D-Dion",
+      "date": "2026-12-17",
+      "time": "22:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/dion-queens-a-new-thursdays-techno-affair-sbcspooq",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TG9vcnBSNVBPOXY3RW9qcnAzb1Y3dz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797320669qnc1ENiPmT3UDgiH.jpg.webp",
+      "source": "Skillbox",
+      "about": "Delhi, your Thursdays are getting a new identity!Introducing DION QUEENS, a fresh weekly experience by ARTBUZZZ at D-Dion, New Delhi.",
+      "end": "2026-12-17T23:59",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/dion-queens-a-new-thursdays-techno-affair-sbcspooq"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "453eeb0f0a94",
       "title": "BAKI b2b 34EMOTIONS ALL NIGHT LONG",
       "category": "music",
@@ -6148,6 +6173,31 @@
       "first_seen": "2026-12-15"
     },
     {
+      "id": "60e21c31da8f",
+      "title": "Sex Jokes Only - A Stand-Up Comedy Show",
+      "category": "comedy",
+      "genres": [
+        "standup"
+      ],
+      "lang": [],
+      "city": "Pune",
+      "venue": "Revive Social Rooftop Cafe & Lounge",
+      "date": "2026-12-18",
+      "time": "",
+      "price_from": null,
+      "url": "https://www.district.in/events/sex-jokes-only-a-standup-comedy-show-oct13-2025-buy-tickets",
+      "image": "https://cdn.district.in/events/cd-media/image/upload/v1760284257/ptnan6juchsu2ykggzee.png",
+      "source": "District",
+      "about": "SEX JOKES ONLY is not your average comedy show — it’s bold, unapologetic, and deliciously adult.No filters. No rules. Just raw, hilarious stand-up where comedians say everything you’re not supposed to say out loud.From awkward bedroom stories to brutally honest takes on dating, love, and desire — this show is for the ones who can handle a little heat with their humor.So cancel sad. Book funny.Your laugh break starts…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/sex-jokes-only-a-standup-comedy-show-oct13-2025-buy-tickets"
+      },
+      "first_seen": "2026-12-14"
+    },
+    {
       "id": "1aef9b7ab338",
       "title": "Comedy Jam: Learn Stand-Up From the Inside",
       "category": "comedy",
@@ -6176,56 +6226,6 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "60e21c31da8f",
-      "title": "Sex Jokes Only - A Stand-Up Comedy Show",
-      "category": "comedy",
-      "genres": [
-        "standup"
-      ],
-      "lang": [],
-      "city": "Pune",
-      "venue": "Revive Social Rooftop Cafe & Lounge",
-      "date": "2026-12-18",
-      "time": "",
-      "price_from": null,
-      "url": "https://www.district.in/events/sex-jokes-only-a-standup-comedy-show-oct13-2025-buy-tickets",
-      "image": "https://cdn.district.in/events/cd-media/image/upload/v1760284257/ptnan6juchsu2ykggzee.png",
-      "source": "District",
-      "about": "SEX JOKES ONLY is not your average comedy show — it’s bold, unapologetic, and deliciously adult.No filters. No rules. Just raw, hilarious stand-up where comedians say everything you’re not supposed to say out loud.From awkward bedroom stories to brutally honest takes on dating, love, and desire — this show is for the ones who can handle a little heat with their humor.So cancel sad. Book funny.Your laugh break starts…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/sex-jokes-only-a-standup-comedy-show-oct13-2025-buy-tickets"
-      },
-      "first_seen": "2026-12-14"
-    },
-    {
-      "id": "c5f45d9b8b2d",
-      "title": "Open Mic - The Artist Circle",
-      "category": "music",
-      "genres": [
-        "open-jam"
-      ],
-      "lang": [],
-      "city": "Chandigarh",
-      "venue": "North Studio Live",
-      "date": "2026-12-18",
-      "time": "",
-      "price_from": null,
-      "url": "https://www.district.in/events/open-mic-the-artist-circle-nov13-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M74T6HVQB0ZQRKYZD1YJ2ZC6.png",
-      "source": "District",
-      "about": "🎤 FRIDAYS ARE FOR THE ARTISTS!Introducing THE ARTIST CIRCLE – Weekly Open Mic at North Studio Live! ❤️A space to perform, experiment, express, connect and discover your creative side.Whether you're a comedian, poet, singer, musician, storyteller or someone with a story to share, there's a place for you on our stage.✨ Comedy | Poetry | Music | Storytelling | And More!🎟️ WANT TO PERFORM?Please arrive 15 minutes before…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/open-mic-the-artist-circle-nov13-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-11"
-    },
-    {
       "id": "0546f5700053",
       "title": "Friday Night at Radisson Red Indore",
       "category": "music",
@@ -6247,29 +6247,6 @@
         "District": "https://www.district.in/events/friday-night-at-radisson-red-indore-dec4-2026-buy-tickets"
       },
       "first_seen": "2026-12-12"
-    },
-    {
-      "id": "0268deb4e0b9",
-      "title": "Clubbers Friday",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Bengaluru",
-      "venue": "Big Pitcher | Old Airport Road, Bangalore",
-      "date": "2026-12-18",
-      "time": "",
-      "price_from": 1000,
-      "url": "https://www.district.in/events/clubbers-friday-feb6-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01KXK0RJM8H3HH76P26YATGEZD.jpg",
-      "source": "District",
-      "about": "Sip, spin, dance, repeat! Clubbers Friday at Big Pitcher is your ultimate weekend kickoff. Sip, spin, dance, repeat! Clubbers Friday at Big Pitcher is your ultimate weekend kickoff.",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/clubbers-friday-feb6-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-15"
     },
     {
       "id": "9837e347483f",
@@ -7234,6 +7211,31 @@
       "first_seen": "2026-12-08"
     },
     {
+      "id": "0727d241b6fb",
+      "title": "Trial Show ft. Sharon Verma",
+      "category": "comedy",
+      "genres": [
+        "comedy-open-mic"
+      ],
+      "lang": [],
+      "city": "Mumbai",
+      "venue": "Khar Comedy Club",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "price_from": null,
+      "url": "https://in.bookmyshow.com/events/trial-show-ft-sharon-verma-kcc/ET00510987",
+      "image": null,
+      "source": "Khar Comedy Club",
+      "about": "Solos Stand-up",
+      "sources": [
+        "Khar Comedy Club"
+      ],
+      "links": {
+        "Khar Comedy Club": "https://in.bookmyshow.com/events/trial-show-ft-sharon-verma-kcc/ET00510987"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "85e837ab23a2",
       "title": "Jeremy Zucker Live in Delhi NCR – Debut India Tour 2026",
       "category": "theatre",
@@ -8082,29 +8084,6 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "bbca3ae18a14",
-      "title": "TAARA – Live Band Experience at RACCHA",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Hyderabad",
-      "venue": "Raccha Klub & Kitchen",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "price_from": null,
-      "url": "https://www.district.in/events/taara-live-band-experience-at-raccha-dec18-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9CVNFSC8M469REJX4WDZ36X.png",
-      "source": "District",
-      "about": "Get ready for an unforgettable evening of music, energy, and good vibes with TAARA, performing live at RACCHA Klub & Kitchen, Malakpet!Experience the magic of live music as TAARA brings together soulful vocals, captivating guitar melodies, electrifying keyboard performances, and dynamic beats. Gather your friends, soak in the music, and make it a night filled with rhythm, connection, and unforgettable…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/taara-live-band-experience-at-raccha-dec18-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-11"
-    },
-    {
       "id": "bb9308811a34",
       "title": "Canopy Frequency ft. Novlik & Mrityunjay – TOS Club Hyderabad",
       "category": "music",
@@ -8128,6 +8107,29 @@
         "District": "https://www.district.in/events/canopy-frequency-ft-novlik-sonix-universe-mrityunjay-tos-club-dec18-2026-buy-tickets"
       },
       "first_seen": "2026-12-12"
+    },
+    {
+      "id": "bbca3ae18a14",
+      "title": "TAARA – Live Band Experience at RACCHA",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Hyderabad",
+      "venue": "Raccha Klub & Kitchen",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/taara-live-band-experience-at-raccha-dec18-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9CVNFSC8M469REJX4WDZ36X.png",
+      "source": "District",
+      "about": "Get ready for an unforgettable evening of music, energy, and good vibes with TAARA, performing live at RACCHA Klub & Kitchen, Malakpet!Experience the magic of live music as TAARA brings together soulful vocals, captivating guitar melodies, electrifying keyboard performances, and dynamic beats. Gather your friends, soak in the music, and make it a night filled with rhythm, connection, and unforgettable…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/taara-live-band-experience-at-raccha-dec18-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-11"
     },
     {
       "id": "5f48d8f279d4",
@@ -8166,7 +8168,7 @@
       "venue": "Cé La Vie Kitchen & Bar",
       "date": "2026-12-18",
       "time": "20:00",
-      "price_from": 199,
+      "price_from": null,
       "url": "https://www.district.in/events/bollywood-night-ft-sumit-jan23-2026-buy-tickets",
       "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M5ENZHVPCMF00MR78Y9G7SRV.jpg",
       "source": "District",
@@ -8178,6 +8180,31 @@
         "District": "https://www.district.in/events/bollywood-night-ft-sumit-jan23-2026-buy-tickets"
       },
       "first_seen": "2026-12-14"
+    },
+    {
+      "id": "1f55d571a8d5",
+      "title": "Live Performance by The S Factor – Tall Tales",
+      "category": "music",
+      "genres": [
+        "electronic"
+      ],
+      "lang": [],
+      "city": "Kolkata",
+      "venue": "Tall Tales | Theatre Road, Kolkata",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "price_from": 1000,
+      "url": "https://www.district.in/events/live-performance-by-the-s-factor-on-friday-at-tall-tales-dec18-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9SZ38P6GATKJ0A09HTDVYR5.png",
+      "source": "District",
+      "about": "✨ FRIDAY NIGHTS AT TALL TALES! ✨Get ready for a Friday filled with music, madness and unforgettable vibes! 🥂🍹 Happy Hours – THE ENTIRE DAY!🎤 Live Performance by The S Factor🎧 DJ Neil setting the vibe on the deck!Make your Friday count with great music, great drinks and even better company.WE’RE OPEN TILL 1 AM! 🌙",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/live-performance-by-the-s-factor-on-friday-at-tall-tales-dec18-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "a3c75a5f22eb",
@@ -8588,6 +8615,33 @@
         "thumpN": "https://thumpn.com/event/M8L9PC/fantasy-friday-ladies-night-bengaluru"
       },
       "first_seen": "2026-12-13"
+    },
+    {
+      "id": "812f9b0056a3",
+      "title": "Sufi Night - Cubbon Jam Live",
+      "category": "music",
+      "genres": [
+        "sufi",
+        "open-jam"
+      ],
+      "lang": [],
+      "city": "Bengaluru",
+      "venue": "BOHO Sarjapura",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "price_from": null,
+      "url": "https://thumpn.com/event/4GANLA/sufi-night-cubbon-jam-live-bengaluru",
+      "image": "https://media.thumpn.com/event/evt-4GANLA/cover-image/evt-4ganla-f535065a.webp",
+      "source": "thumpN",
+      "about": "Let the music slow down your weekend. Cubbon Jam brings an evening of soothing Sufi melodies and soulful live songs - the perfect night out for music lovers, friends, and family.A Bollywood and Sufi Night, you don't want to miss.",
+      "end": "2026-12-18T22:00",
+      "sources": [
+        "thumpN"
+      ],
+      "links": {
+        "thumpN": "https://thumpn.com/event/4GANLA/sufi-night-cubbon-jam-live-bengaluru"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "474c01e057b8",
@@ -9143,7 +9197,7 @@
       "venue": "Nines by The Evren",
       "date": "2026-12-18",
       "time": "21:00",
-      "price_from": null,
+      "price_from": 0,
       "url": "https://www.district.in/events/18th-dec-dj-aqeel-fizaa-at-the-nines-goa-dec18-2026-buy-tickets",
       "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9QAYGM7T46AQVY2B2A7KNCA.png",
       "source": "District",
@@ -9155,31 +9209,6 @@
         "District": "https://www.district.in/events/18th-dec-dj-aqeel-fizaa-at-the-nines-goa-dec18-2026-buy-tickets"
       },
       "first_seen": "2026-12-13"
-    },
-    {
-      "id": "ec2d4de02c7c",
-      "title": "Office to Club Night",
-      "category": "music",
-      "genres": [
-        "electronic"
-      ],
-      "lang": [],
-      "city": "Mumbai",
-      "venue": "TAP | Times Square, Marol",
-      "date": "2026-12-18",
-      "time": "21:00",
-      "price_from": 499,
-      "url": "https://www.district.in/events/clock-out-glow-up-garry-takes-over-dec18-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M8XVXT08MHV64MTB50YW66Z4.jpg",
-      "source": "District",
-      "about": "Emails can wait, deadlines can chill and those office shoes are ready for a dance-floor upgrade!This Friday, DJ Regal takes over TAP Sakinaka for OFFICE TO CLUB, a high-energy VDJ night packed with banging beats, crazy mashups and larger-than-life visuals!",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/clock-out-glow-up-garry-takes-over-dec18-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-15"
     },
     {
       "id": "af86b7173ebb",
@@ -10055,29 +10084,6 @@
       "first_seen": "2026-12-13"
     },
     {
-      "id": "f288991570f7",
-      "title": "Sonic Saturday",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Bengaluru",
-      "venue": "Big Pitcher | Old Airport Road, Bangalore",
-      "date": "2026-12-19",
-      "time": "",
-      "price_from": 1000,
-      "url": "https://www.district.in/events/sonic-saturday-jan24-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01KXK0TVQ0YDYCZR6K3W29CBHM.jpg",
-      "source": "District",
-      "about": "Bass up, lights low—it’s Sonic Saturday at Big Pitcher.A high-energy night built around immersive sound and late-night vibes—made to move, feel, and stay in the moment till the night fades. Bass up, lights low—it’s Sonic Saturday at Big Pitcher.A high-energy night built around immersive sound and late-night vibes—made to move, feel, and stay in the moment till the night fades.",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/sonic-saturday-jan24-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-15"
-    },
-    {
       "id": "0c1dfa51b45f",
       "title": "Full English and No Inglis",
       "category": "theatre",
@@ -10106,31 +10112,6 @@
       "first_seen": "2026-12-13"
     },
     {
-      "id": "df22d3df771e",
-      "title": "Hyrox Simulation",
-      "category": "sports",
-      "genres": [
-        "fitness"
-      ],
-      "lang": [],
-      "city": "Bengaluru",
-      "venue": "The Fit Ground",
-      "date": "2026-12-19",
-      "time": "",
-      "price_from": null,
-      "url": "https://www.district.in/events/hyrox-simulation-aug9-2025-buy-tickets",
-      "image": null,
-      "source": "District",
-      "about": "🔥 Hyrox Simulation at The Fit Ground 🔥🎯 Learn. Simulate. Conquer.💡 Session Flow:⏱️ 30 min – Technique Masterclass⏱️ 60 min – HYROX Simulation⏱️ 15 min – Cool Down & Recovery✅ Learn all key movements:Running | SkiErg | Sled Push | Sled PullBurpee Broad Jumps | RowingFarmer’s Carry | Lunges | Wall Balls 🔥 Hyrox Simulation at The Fit Ground 🔥🎯 Learn. Simulate. Conquer.💡 Session Flow:⏱️ 30 min – Technique Masterclass⏱️…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/hyrox-simulation-aug9-2025-buy-tickets"
-      },
-      "first_seen": "2026-12-12"
-    },
-    {
       "id": "3fb90b55f9fb",
       "title": "Hyrox Adda",
       "category": "sports",
@@ -10154,6 +10135,31 @@
         "District": "https://www.district.in/events/hyrox-adda-dec14-2025-buy-tickets"
       },
       "first_seen": "2026-12-15"
+    },
+    {
+      "id": "df22d3df771e",
+      "title": "Hyrox Simulation",
+      "category": "sports",
+      "genres": [
+        "fitness"
+      ],
+      "lang": [],
+      "city": "Bengaluru",
+      "venue": "The Fit Ground",
+      "date": "2026-12-19",
+      "time": "",
+      "price_from": null,
+      "url": "https://www.district.in/events/hyrox-simulation-aug9-2025-buy-tickets",
+      "image": null,
+      "source": "District",
+      "about": "🔥 Hyrox Simulation at The Fit Ground 🔥🎯 Learn. Simulate. Conquer.💡 Session Flow:⏱️ 30 min – Technique Masterclass⏱️ 60 min – HYROX Simulation⏱️ 15 min – Cool Down & Recovery✅ Learn all key movements:Running | SkiErg | Sled Push | Sled PullBurpee Broad Jumps | RowingFarmer’s Carry | Lunges | Wall Balls 🔥 Hyrox Simulation at The Fit Ground 🔥🎯 Learn. Simulate. Conquer.💡 Session Flow:⏱️ 30 min – Technique Masterclass⏱️…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/hyrox-simulation-aug9-2025-buy-tickets"
+      },
+      "first_seen": "2026-12-12"
     },
     {
       "id": "bb52c36ac2ed",
@@ -10192,9 +10198,9 @@
       "venue": "Laugh and Vibe Club",
       "date": "2026-12-19",
       "time": "",
-      "price_from": null,
+      "price_from": 150,
       "url": "https://www.district.in/events/-saturday-night-lols-latenight-laughs-at-950-pm-aug9-2025-buy-tickets",
-      "image": null,
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01KTBB2QNKGN38K90F2PPK2VB7.jpg",
       "source": "District",
       "about": "Not a Clean Show | Adult Comedy NightThis is comedy with the gloves off. Not a Clean Show is an unapologetically adult stand-up night where comics speak their minds without filters. Expect bold punchlines, dark humour, relatable adult chaos, and jokes that definitely aren’t meant for kids.The material covers mature themes, strong language, and the kind of humour that lives somewhere between “I shouldn’t laugh at…",
       "sources": [
@@ -10279,30 +10285,29 @@
       "first_seen": "2026-12-14"
     },
     {
-      "id": "6862aaf8d02a",
-      "title": "Bollywood Night Collective ft. DJ Bob",
+      "id": "3944001b7793",
+      "title": "Houseful Sunday",
       "category": "music",
       "genres": [
-        "bollywood",
         "electronic"
       ],
       "lang": [],
-      "city": "Ludhiana",
-      "venue": "Underdoggs Ludhiana | Aggar Nagar, Ludhiana",
+      "city": "Bengaluru",
+      "venue": "Big Pitcher | Old Airport Road, Bangalore",
       "date": "2026-12-19",
       "time": "",
-      "price_from": null,
-      "url": "https://www.district.in/events/bollywood-night-collective-ft-dj-bob-dec5-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9STXXF3KEPB2X9XF5E9TJKG.png",
+      "price_from": 1000,
+      "url": "https://www.district.in/events/houseful-sunday-jan24-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01KXK0SQ6N4HDVZYE1S7FMJRYD.jpg",
       "source": "District",
-      "about": "You're not sitting this one out—get ready for a high-energy Saturday night Bollywood takeover in Ludhiana! Underdoggs Ludhiana presents Bollywood Night Collective, bringing you non-stop desi chartbusters, high-energy remixes, and dance floor anthems all night long.Hit the floor as DJ Bob takes over the console, spinning blockbuster Bollywood beats that keep the crowd grooving from start to finish. Pair the…",
+      "about": "Full house, full vibes, full-on fun—Houseful Sunday at Big Pitcher.Dance, drink, laugh, and repeat as the weekend wraps up with lively energy and good times. Full house, full vibes, full-on fun—Houseful Sunday at Big Pitcher.Dance, drink, laugh, and repeat as the weekend wraps up with lively energy and good times.",
       "sources": [
         "District"
       ],
       "links": {
-        "District": "https://www.district.in/events/bollywood-night-collective-ft-dj-bob-dec5-2026-buy-tickets"
+        "District": "https://www.district.in/events/houseful-sunday-jan24-2026-buy-tickets"
       },
-      "first_seen": "2026-12-14"
+      "first_seen": "2026-12-15"
     },
     {
       "id": "50f128acb31e",
@@ -10719,31 +10724,6 @@
       "links": {
         "BookMyShow Sports": "https://in.bookmyshow.com/sports/chess-tournament-on-every-saturday/et27b7q3l1"
       }
-    },
-    {
-      "id": "8d8b300a96fd",
-      "title": "Vroom Drag Meet |14th Edition",
-      "category": "sports",
-      "genres": [
-        "motorsport"
-      ],
-      "lang": [],
-      "city": "Bengaluru",
-      "venue": "Taneja Aerospace",
-      "date": "2026-12-19",
-      "time": "10:00",
-      "price_from": 599,
-      "url": "https://www.district.in/events/vroom-drag-meet-14th-edition-dec19-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M8DZS6CBCXZ8HNFAGZ4BNH0H.png",
-      "source": "District",
-      "about": "Vroom Drag Meet 14th Edition + FMSCI Indian National Drag Racing Championship - 4 WheelerIndia’s most thrilling motorsport weekend is here! Witness two major events — the iconic Vroom Drag Meet 14th Edition, featuring open drag racing, superbikes, stunt shows, and tuned performance machines, along with the official FMSCI National Drag Racing Championship 4 wheeler, hosting India’s top race cars, teams, and…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/vroom-drag-meet-14th-edition-dec19-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-13"
     },
     {
       "id": "ee466d8b1358",
@@ -12090,7 +12070,7 @@
       "venue": "Koramangala SOCIAL | Koramangala 7th Block, Bangalore",
       "date": "2026-12-19",
       "time": "15:00",
-      "price_from": null,
+      "price_from": 699,
       "url": "https://www.district.in/events/the-chess-nexus-curated-chess-social-experience-social-koramangala-dec19-2026-buy-tickets",
       "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M8RJ4MZBBG9Q8MFZVWDTSD7W.jpg",
       "source": "District",
@@ -13706,30 +13686,6 @@
       "first_seen": "2026-11-25"
     },
     {
-      "id": "0fcda943b2a8",
-      "title": "1111",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "RESET NETWORKS STUDIOS रीसेट नेटवर्क्स स्टूडियोज",
-      "date": "2026-12-19",
-      "time": "18:00",
-      "price_from": null,
-      "url": "https://www.skillboxes.com/events/1111-sbumdtso",
-      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TW5ROG1jaE5FME45bGhjZDRRendoQT09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797150019yeH1CvpRmtz5RGJg.jpg.webp",
-      "source": "Skillbox",
-      "about": "1111. WE’RE BACK.Delhi, we’re bringing the underground together.Live performances, raw energy, washrooms stocked with sanitizers, and beer cheaper than water (thanks to @beeyoungbeer).",
-      "end": "2026-12-19T23:00",
-      "sources": [
-        "Skillbox"
-      ],
-      "links": {
-        "Skillbox": "https://www.skillboxes.com/events/1111-sbumdtso"
-      },
-      "first_seen": "2026-12-13"
-    },
-    {
       "id": "3f0dbffe16ce",
       "title": "JUSTPLUGGED (Under The Radar) – 19th December",
       "category": "music",
@@ -13752,6 +13708,30 @@
         "Skillbox": "https://www.skillboxes.com/events/justplugged-under-the-radar-19th-december-sbfvfant"
       },
       "first_seen": "2026-12-09"
+    },
+    {
+      "id": "0fcda943b2a8",
+      "title": "1111",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "RESET NETWORKS STUDIOS रीसेट नेटवर्क्स स्टूडियोज",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/1111-sbumdtso",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TW5ROG1jaE5FME45bGhjZDRRendoQT09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797150019yeH1CvpRmtz5RGJg.jpg.webp",
+      "source": "Skillbox",
+      "about": "1111. WE’RE BACK.Delhi, we’re bringing the underground together.Live performances, raw energy, washrooms stocked with sanitizers, and beer cheaper than water (thanks to @beeyoungbeer).",
+      "end": "2026-12-19T23:00",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/1111-sbumdtso"
+      },
+      "first_seen": "2026-12-13"
     },
     {
       "id": "e602795bc2b3",
@@ -14674,6 +14654,30 @@
       "first_seen": "2026-12-01"
     },
     {
+      "id": "f7665bbfa7f0",
+      "title": "Pavnii b2b Gauri Who Kytes Rooftop, Dehradun",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Dehradun",
+      "venue": "Kytes Kitchen",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/pavnii-b2b-gauri-who-kytes-rooftop-dehradun-sbchrccj",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TG9vcnBSNVBPOXY3RW9qcnAzb1Y3dz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797317609kZcPlTK8eLRcww2V.jpg.webp",
+      "source": "Skillbox",
+      "about": "Pavnii b2b Gauri Who Kytes Rooftop, Dehradun",
+      "end": "2026-12-19T23:59",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/pavnii-b2b-gauri-who-kytes-rooftop-dehradun-sbchrccj"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "6e46cf3b2c5c",
       "title": "Easy Crawl - One Last Time 2026",
       "category": "music",
@@ -15301,6 +15305,31 @@
       }
     },
     {
+      "id": "fc2f9205d1b5",
+      "title": "Unplugged Saturday ft. Sunny Bhaat",
+      "category": "music",
+      "genres": [
+        "indie"
+      ],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "Cé La Vie Kitchen & Bar",
+      "date": "2026-12-19",
+      "time": "20:00",
+      "price_from": 199,
+      "url": "https://www.district.in/events/unplugged-saturday-ft-sunny-bhaat-jan24-2026-buy-tickets",
+      "image": "https://cdn.district.in/events/cd-media/image/upload/v1769057916/lvvxvs0ugpaevpetbd7v.png",
+      "source": "District",
+      "about": "Unplugged vibes, pure music, real feels.Saturday nights hit different with raw melodies at Unplugged Saturday featuring Sunny Bhaat.",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/unplugged-saturday-ft-sunny-bhaat-jan24-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "ec7a4220712b",
       "title": "Pratyush Chaubey Live",
       "category": "comedy",
@@ -15312,7 +15341,7 @@
       "venue": "The comedy Theatre - Hyderabad",
       "date": "2026-12-19",
       "time": "20:00",
-      "price_from": 499,
+      "price_from": null,
       "url": "https://www.district.in/events/pratyush-chaubey-live-sep13-2025-buy-tickets",
       "image": "https://cdn.district.in/events/cd-media/image/upload/v1753943444/xxbvbcobllli06u6qhox.jpg",
       "source": "District",
@@ -16706,29 +16735,6 @@
       }
     },
     {
-      "id": "b438d0d1afad",
-      "title": "Tribute to Scorpions ft. Blackout Riot",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Bengaluru",
-      "venue": "Hard Rock Cafe | Ascendas Park Square, Whitefield",
-      "date": "2026-12-19",
-      "time": "21:00",
-      "price_from": 249,
-      "url": "https://www.district.in/events/tribute-to-scorpions-ft-blackout-riot-dec19-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9DFPPBZ9CEE4BMEGNT1CYPM.jpg",
-      "source": "District",
-      "about": "Get ready for a night of legendary rock anthems as Blackout Riot pays tribute to the iconic Scorpions! Relive the magic of one of rock music's greatest bands with powerful guitar riffs, thunderous drums, and unforgettable classics. From hard-hitting rock numbers to timeless melodies, expect an electrifying live performance that will have every rock fan singing along. Turn up the volume, feel the adrenaline, and…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/tribute-to-scorpions-ft-blackout-riot-dec19-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-14"
-    },
-    {
       "id": "9ca976461e7c",
       "title": "The Back Bencher show",
       "category": "comedy",
@@ -16825,6 +16831,31 @@
       "first_seen": "2026-12-12"
     },
     {
+      "id": "52c24e20c60e",
+      "title": "Doomsday Drop Night 2.0 – Mohali",
+      "category": "music",
+      "genres": [
+        "electronic"
+      ],
+      "lang": [],
+      "city": "Chandigarh",
+      "venue": "PartyDay By Hopup",
+      "date": "2026-12-19",
+      "time": "21:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/doomsday-drop-night-20-mohali-dec19-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9SPS2EMB4TR8S7M2PBJ1QM0.jpeg",
+      "source": "District",
+      "about": "Get ready for an even bigger, louder and more electrifying experience at DOOMSDAY DROP NIGHT 2.0, hosted at PartyDay by HopUp! 🔥Experience an unforgettable night of music, madness and unstoppable energy with power-packed DJ performances by DJ Duff & DJ Hennessy, electrifying beats, high-energy vibes and an energetic party atmosphere. Gather your squad, hit the dance floor and get ready for a next-level nightlife…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/doomsday-drop-night-20-mohali-dec19-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "8953c9f1eb33",
       "title": "Kanchan Daniel - Live at High Note",
       "category": "music",
@@ -16878,6 +16909,30 @@
       "first_seen": "2026-12-14"
     },
     {
+      "id": "0910c0079824",
+      "title": "KOCA PRESENTS WALTER SCALZONE",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "KOCA",
+      "date": "2026-12-19",
+      "time": "21:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/koca-presents-walter-scalzone-sbfbruvx",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/S2xyTk1oUHRPK1B6cEFwTlpTb3VnZz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1796731528DgbvgtaL1B7fnTmG.jpg.webp",
+      "source": "Skillbox",
+      "about": "Get ready for an unforgettable night as KOCA welcomes Walter Scalz​​one for an electrifying music experience. Experience incredible beats, an energetic atmosphere and a night filled with great music and unforgettable moments.Fea",
+      "end": "2026-12-19T23:59",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/koca-presents-walter-scalzone-sbfbruvx"
+      },
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "c735f937c97c",
       "title": "Sahil Gulati",
       "category": "music",
@@ -16903,30 +16958,6 @@
         "Skillbox": "https://www.skillboxes.com/events/sahil-gulati-sbvszfdj"
       },
       "first_seen": "2026-12-14"
-    },
-    {
-      "id": "0910c0079824",
-      "title": "KOCA PRESENTS WALTER SCALZONE",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "KOCA",
-      "date": "2026-12-19",
-      "time": "21:00",
-      "price_from": null,
-      "url": "https://www.skillboxes.com/events/koca-presents-walter-scalzone-sbfbruvx",
-      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/S2xyTk1oUHRPK1B6cEFwTlpTb3VnZz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1796731528DgbvgtaL1B7fnTmG.jpg.webp",
-      "source": "Skillbox",
-      "about": "Get ready for an unforgettable night as KOCA welcomes Walter Scalz​​one for an electrifying music experience. Experience incredible beats, an energetic atmosphere and a night filled with great music and unforgettable moments.Fea",
-      "end": "2026-12-19T23:59",
-      "sources": [
-        "Skillbox"
-      ],
-      "links": {
-        "Skillbox": "https://www.skillboxes.com/events/koca-presents-walter-scalzone-sbfbruvx"
-      },
-      "first_seen": "2026-12-09"
     },
     {
       "id": "f7729d80e23b",
@@ -17067,31 +17098,6 @@
       }
     },
     {
-      "id": "f295ba319197",
-      "title": "ZAR THE STAR: CALL CENTRE REVENGE – India Tour 2026",
-      "category": "comedy",
-      "genres": [
-        "standup"
-      ],
-      "lang": [],
-      "city": "Bengaluru",
-      "venue": "The Comedy Theatre - Indiranagar, Bangalore",
-      "date": "2026-12-19",
-      "time": "21:30",
-      "price_from": null,
-      "url": "https://www.district.in/events/zar-the-star-call-centre-revenge-india-tour-2026-bengaluru-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M2VT8ENDTT998R5K73E3GQDD.png",
-      "source": "District",
-      "about": "For the first time ever, Zar the Star is bringing her unapologetic humor from the streets of New York City to India. Known for her fearless humor, wild pranks and unfiltered approach, Zar is ready to take the country by storm. Expect outrageous stand-up, surprising moments and maybe even a few prank phone calls too.",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/zar-the-star-call-centre-revenge-india-tour-2026-bengaluru-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-15"
-    },
-    {
       "id": "2ab3a1011eca",
       "title": "S*X Jokes Only - An Adult Comedy Show",
       "category": "comedy",
@@ -17115,6 +17121,31 @@
         "District": "https://www.district.in/events/sx-jokes-only-an-adult-comedy-show-aug1-2026-buy-tickets"
       },
       "first_seen": "2026-12-14"
+    },
+    {
+      "id": "4714d7645c99",
+      "title": "ZAR THE STAR: CALL CENTRE REVENGE – India Tour 2026",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Bengaluru",
+      "venue": "The Comedy Theatre - Indiranagar, Bangalore",
+      "date": "2026-12-19",
+      "time": "21:30",
+      "price_from": 799,
+      "url": "https://www.district.in/events/zar-the-star-call-centre-revenge-india-tour-2026-bengaluru-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M2VT841XF4AAGN7V3K55ZW37.jpg",
+      "source": "District",
+      "about": "For the first time ever, Zar the Star is bringing her unapologetic humor from the streets of New York City to India. Known for her fearless humor, wild pranks and unfiltered approach, Zar is ready to take the country by storm. Expect outrageous stand-up, surprising moments and maybe even a few prank phone calls too.",
+      "end": "2026-12-19T23:00",
+      "organizer": "Fukra entertainment",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/zar-the-star-call-centre-revenge-india-tour-2026-bengaluru-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "dede3d8ca662",
@@ -17458,6 +17489,32 @@
         "Skillbox": "https://www.skillboxes.com/events/ufo-ft-aayna-more-sbxkohbk"
       },
       "first_seen": "2026-12-14"
+    },
+    {
+      "id": "ae3268e2554a",
+      "title": "JUSTIN YANU - BOLLYTECH WEEKENDER – KALPANIC GOA",
+      "category": "music",
+      "genres": [
+        "electronic"
+      ],
+      "lang": [],
+      "city": "Goa",
+      "venue": "Kalpanic",
+      "date": "2026-12-19",
+      "time": "22:30",
+      "price_from": null,
+      "url": "https://thumpn.com/event/7J9L6S/justin-yanu-bollytech-weekender-kalpanic-goa-goa",
+      "image": "https://media.thumpn.com/event/evt-7J9L6S/cover-image/evt-7j9l6s-1c3193b7.webp",
+      "source": "thumpN",
+      "about": "KALPANIC presents JUSTIN YANU performing live, alongside RANJHA. The reign gets louder. 👑Beneath a pyramid and a rising moon, two torches burn and the doors open. Kalpanic's Egyptian halls were built for nights like this: gold-lit, a little mysterious, and impossible to leave early.Justin Yanu has spent nearly two decades learning what a dance floor wants before it knows itself. He is a DJ, producer and remixer who…",
+      "end": "2026-12-20T03:30",
+      "sources": [
+        "thumpN"
+      ],
+      "links": {
+        "thumpN": "https://thumpn.com/event/7J9L6S/justin-yanu-bollytech-weekender-kalpanic-goa-goa"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "53d56a80102e",
@@ -17965,6 +18022,30 @@
       "links": {
         "BookMyShow Sports": "https://in.bookmyshow.com/sports/5k-run/et08k0233z"
       }
+    },
+    {
+      "id": "e80e8f7ad00c",
+      "title": "The Classic Collection Ft. Soundarya Jayaram",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Bengaluru",
+      "venue": "The Fat Chef",
+      "date": "2026-12-20",
+      "time": "07:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/the-classic-collection-ft-soundarya-jayaram-sbcfmeus",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/L2sySnRhTFpvQ3BCbDEwaGplWklPdz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797316591YxlHzNd8pMAXmqNK.jpg.webp",
+      "source": "Skillbox",
+      "about": "Step into an evening of nostalgia, romance and timeless music with Soundarya Jayaram at The Classic Collection.Experience beautiful melodies, unforgettable classics and songs that have stood the",
+      "end": "2026-12-20T10:00",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/the-classic-collection-ft-soundarya-jayaram-sbcfmeus"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "b452ece295ad",
@@ -19663,6 +19744,32 @@
       "first_seen": "2026-12-03"
     },
     {
+      "id": "feaf183f29b1",
+      "title": "Kommune Odisha Open Mic Kataka Chapter",
+      "category": "comedy",
+      "genres": [
+        "comedy-open-mic"
+      ],
+      "lang": [],
+      "city": "Goa",
+      "venue": "The Aadvika Cafe",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/kommune-odisha-open-mic-kataka-chapter-sbfbmyww",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TG9vcnBSNVBPOXY3RW9qcnAzb1Y3dz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1796104164gRccKW3xvEEuprF1.jpg.webp",
+      "source": "Skillbox",
+      "about": "Hello, Aadab, Namaskar Doston!Kommune is back with another Open Mic in Kataka , a stage and a platform for you all to experiment with your latest pieces of writings & music.",
+      "end": "2026-12-20T23:59",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/kommune-odisha-open-mic-kataka-chapter-sbfbmyww"
+      },
+      "first_seen": "2026-12-01"
+    },
+    {
       "id": "d3e20b995dda",
       "title": "CHERNOBYL: CHAPTER 1",
       "category": "music",
@@ -19685,32 +19792,6 @@
         "Skillbox": "https://www.skillboxes.com/events/chernobyl-chapter-1-sbkjeoma"
       },
       "first_seen": "2026-11-26"
-    },
-    {
-      "id": "feaf183f29b1",
-      "title": "Kommune Odisha Open Mic Kataka Chapter",
-      "category": "comedy",
-      "genres": [
-        "comedy-open-mic"
-      ],
-      "lang": [],
-      "city": "Chandigarh",
-      "venue": "The Aadvika Cafe",
-      "date": "2026-12-20",
-      "time": "15:00",
-      "price_from": null,
-      "url": "https://www.skillboxes.com/events/kommune-odisha-open-mic-kataka-chapter-sbfbmyww",
-      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TG9vcnBSNVBPOXY3RW9qcnAzb1Y3dz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1796104164gRccKW3xvEEuprF1.jpg.webp",
-      "source": "Skillbox",
-      "about": "Hello, Aadab, Namaskar Doston!Kommune is back with another Open Mic in Kataka , a stage and a platform for you all to experiment with your latest pieces of writings & music.",
-      "end": "2026-12-20T23:59",
-      "sources": [
-        "Skillbox"
-      ],
-      "links": {
-        "Skillbox": "https://www.skillboxes.com/events/kommune-odisha-open-mic-kataka-chapter-sbfbmyww"
-      },
-      "first_seen": "2026-12-01"
     },
     {
       "id": "61fad2d6961f",
@@ -19967,6 +20048,34 @@
         "District": "https://www.district.in/events/litmic-bengaluru-open-mic-poetry-stories-comedy-music-edition-107-dec20-2026-buy-tickets"
       },
       "first_seen": "2026-12-14"
+    },
+    {
+      "id": "146a13f2402f",
+      "title": "लई भारी Marathi Stand-Up Comedy at Koregaon Park",
+      "category": "comedy",
+      "genres": [
+        "standup",
+        "comedy-regional"
+      ],
+      "lang": [
+        "marathi"
+      ],
+      "city": "Pune",
+      "venue": "Laugh and Vibe Club",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/-marathi-standup-comedy-koregaon-park-jun13-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01KTXBGNRW0DHNZ12APFKC32N3.jpeg",
+      "source": "District",
+      "about": "Get ready for an unforgettable evening of laughter, entertainment, and pure Marathi madness with लई भारी | Marathi Stand-Up Comedy @ Koregaon Park!If you enjoy sharp observations, relatable stories, hilarious takes on everyday life, and comedy that feels close to home, this show is made for you. From family drama and friendship dynamics to office life, social media trends, relationships, travel experiences, and the…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/-marathi-standup-comedy-koregaon-park-jun13-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "8ec4739d875a",
@@ -21308,31 +21417,6 @@
       "first_seen": "2026-10-30"
     },
     {
-      "id": "a8b682c80cd1",
-      "title": "Ami Ek Jajabor – Bhupen Hazarika Centenary Tribute Live in Kolkata",
-      "category": "music",
-      "genres": [
-        "tribute"
-      ],
-      "lang": [],
-      "city": "Kolkata",
-      "venue": "Kala Mandir",
-      "date": "2026-12-20",
-      "time": "18:00",
-      "price_from": null,
-      "url": "https://www.district.in/events/ami-ek-jajabor-bhupen-hazarika-centenary-tribute-live-in-kolkata-dec20-2026-buy-tickets",
-      "image": null,
-      "source": "District",
-      "about": "Join us for a special musical evening celebrating the 100th birth anniversary of legendary singer, composer and Bharat Ratna Dr. Bhupen Hazarika.Presented by Bengal Web Solution, Ami Ek Jajabor is a musical tribute honouring the extraordinary contribution of Bhupen Hazarika to Indian music and culture.Performing Artists:Lopamudra Mitra, Manomay Bhattacharya, Raghab Chatterjee, Ambarish Bhattacharya, Swakkhar Basu…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/ami-ek-jajabor-bhupen-hazarika-centenary-tribute-live-in-kolkata-dec20-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-14"
-    },
-    {
       "id": "dabefcac1562",
       "title": "Baithak - A Musical Jamming Evening",
       "category": "music",
@@ -21412,6 +21496,33 @@
         "Khar Comedy Club": "https://www.kharcomedyclub.com/#/booking"
       },
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "41d8244389e4",
+      "title": "Ami Ek Jajabor – Bhupen Hazarika Centenary Tribute Live in Kolkata",
+      "category": "music",
+      "genres": [
+        "tribute"
+      ],
+      "lang": [],
+      "city": "Kolkata",
+      "venue": "Kala Mandir",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "price_from": 299,
+      "url": "https://www.district.in/events/ami-ek-jajabor-bhupen-hazarika-centenary-tribute-live-in-kolkata-dec20-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M8Y0Z7D82G52MJ5RFK38VYET.jpeg",
+      "source": "District",
+      "about": "Join us for a special musical evening celebrating the 100th birth anniversary of legendary singer, composer and Bharat Ratna Dr. Bhupen Hazarika.Presented by Bengal Web Solution, Ami Ek Jajabor is a musical tribute honouring the extraordinary contribution of Bhupen Hazarika to Indian music and culture.Performing Artists:Lopamudra Mitra, Manomay Bhattacharya, Raghab Chatterjee, Ambarish Bhattacharya, Swakkhar Basu…",
+      "end": "2026-12-20T21:00",
+      "organizer": "BAISAKHI BHATTACHARYYA",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/ami-ek-jajabor-bhupen-hazarika-centenary-tribute-live-in-kolkata-dec20-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "13dfe6f7261d",
@@ -23485,7 +23596,7 @@
       "venue": "Cé La Vie Kitchen & Bar",
       "date": "2026-12-20",
       "time": "20:00",
-      "price_from": 199,
+      "price_from": null,
       "url": "https://www.district.in/events/acoustic-sunday-ft-sunny-bhaat-jan25-2026-buy-tickets",
       "image": "https://cdn.district.in/events/cd-media/image/upload/v1769059959/b2ldooxgefmmxytva87u.png",
       "source": "District",
@@ -23705,31 +23816,6 @@
         "District": "https://www.district.in/events/nyx-presents-karwaan-live-20th-dec-guwahati-dec20-2026-buy-tickets"
       },
       "first_seen": "2026-11-30"
-    },
-    {
-      "id": "69591044034d",
-      "title": "Sargam – Sufi Night Live Performance on Sunday at Tall Tales",
-      "category": "music",
-      "genres": [
-        "sufi"
-      ],
-      "lang": [],
-      "city": "Kolkata",
-      "venue": "Tall Tales | Theatre Road, Kolkata",
-      "date": "2026-12-20",
-      "time": "20:00",
-      "price_from": 1000,
-      "url": "https://www.district.in/events/sargam-sufi-night-live-performance-on-sunday-at-tall-tales-dec20-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9T1524SH6X0BTM8NB1BF8C4.png",
-      "source": "District",
-      "about": "🌙 SARGAM – SUFI NIGHT 🌙Let the soulful melodies, enchanting rhythms, and magical Sufi vibes take over your Sunday evening!Join us for a mesmerising night of music, energy, and unforgettable moments as Sargam sets the stage for an evening filled with soulful performances.🎧 DJ Neel on the Deck – Keeping the vibes alive all night!✨ Gather your favourite people, soak in the music, and make your Sunday truly special.A…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/sargam-sufi-night-live-performance-on-sunday-at-tall-tales-dec20-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-14"
     },
     {
       "id": "ae4350360637",
@@ -24474,6 +24560,56 @@
       }
     },
     {
+      "id": "66cc0553a848",
+      "title": "Ministry Of Comedy, Bengaluru",
+      "category": "theatre",
+      "genres": [
+        "comedy-play"
+      ],
+      "lang": [],
+      "city": "Bengaluru",
+      "venue": "",
+      "date": "2026-12-20",
+      "time": "21:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/toxic-pyaar-at-ministry-of-comedy-nov8-2023-buy-tickets",
+      "image": null,
+      "source": "District",
+      "about": "\"PROBLEM? PROBLEM YEH HAI KI WOH LADKI HAI\" --- really? tired of this same old take on relationships? Come for Toxic Pyaar — a stand-up comedy show based on the complexities of the most emotionally draining relationship on the face of this earth: love.From hilarious dating mishaps to the art of surviving heartbreak with a smile, this show promises a rollercoaster of emotions and, of course, hassi ke fuware :D Love…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/toxic-pyaar-at-ministry-of-comedy-nov8-2023-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "bd8809eb8271",
+      "title": "The Ninth Take ft. DJ Alex",
+      "category": "music",
+      "genres": [
+        "electronic"
+      ],
+      "lang": [],
+      "city": "Goa",
+      "venue": "Nines by The Evren",
+      "date": "2026-12-20",
+      "time": "21:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/20th-dec-the-ninth-take-ft-dj-alex-dec20-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9QC7PNGBZSBS4APEAASWMJE.jpg",
+      "source": "District",
+      "about": "20th Dec - The Ninth Take ft. DJ Alex 🔥❤️‍🔥Get ready for an exclusive Bollywood night as *DJ ALEX takes over The Nines!* Alongside DJ HIJACK 🎧 Experience the biggest Bollywood hits, infectious beats, high-energy music, signature cocktails and an unforgettable Sunday night party! 🪩🥂",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/20th-dec-the-ninth-take-ft-dj-alex-dec20-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-13"
+    },
+    {
       "id": "34b275c2e17b",
       "title": "Goya Goes Sufi ft. Vandana Ki Sufi Bethak",
       "category": "music",
@@ -24497,31 +24633,6 @@
         "District": "https://www.district.in/events/goya-goes-sufi-ft-vandana-ki-sufi-bethak-dec20-2026-buy-tickets"
       },
       "first_seen": "2026-12-14"
-    },
-    {
-      "id": "bd8809eb8271",
-      "title": "The Ninth Take ft. DJ Alex",
-      "category": "music",
-      "genres": [
-        "electronic"
-      ],
-      "lang": [],
-      "city": "Goa",
-      "venue": "Nines by The Evren",
-      "date": "2026-12-20",
-      "time": "21:00",
-      "price_from": 0,
-      "url": "https://www.district.in/events/20th-dec-the-ninth-take-ft-dj-alex-dec20-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9QC7PNGBZSBS4APEAASWMJE.jpg",
-      "source": "District",
-      "about": "20th Dec - The Ninth Take ft. DJ Alex 🔥❤️‍🔥Get ready for an exclusive Bollywood night as *DJ ALEX takes over The Nines!* Alongside DJ HIJACK 🎧 Experience the biggest Bollywood hits, infectious beats, high-energy music, signature cocktails and an unforgettable Sunday night party! 🪩🥂",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/20th-dec-the-ninth-take-ft-dj-alex-dec20-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-13"
     },
     {
       "id": "57d23156cfec",
@@ -24956,33 +25067,6 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "6244c58c531c",
-      "title": "Lunch Sessions with Ameet",
-      "category": "music",
-      "genres": [
-        "jazz",
-        "rock"
-      ],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "The Piano Man Jazz Club",
-      "date": "2026-12-21",
-      "time": "13:30",
-      "price_from": null,
-      "url": "https://thumpn.com/event/NWU89G/lunch-sessions-with-ameet",
-      "image": "https://www.thepianoman.in/admin/uploads/events/thumpn/event_5284_600x600.jpg",
-      "source": "thumpN",
-      "about": "Ameet Mayanglambam, a young guitarist from Manipur started his journey with his brother's beat-up acoustic guitar and has come a long way from rock music to blues and jazz where he finds himself discovering a new shade of the instrument everyday. Heavily inspired by artists such as Stevie Ray Vaughan, George Benson and Lee Ritenour to name a few, Ameet Mayanglambam in less than a decade of picking up the guitar is…",
-      "end": "2026-12-22T00:00",
-      "sources": [
-        "thumpN"
-      ],
-      "links": {
-        "thumpN": "https://thumpn.com/event/NWU89G/lunch-sessions-with-ameet"
-      },
-      "first_seen": "2026-12-15"
-    },
-    {
       "id": "1b0ed904c41d",
       "title": "Big, Green & Misunderstood",
       "category": "music",
@@ -25053,30 +25137,6 @@
       "links": {
         "BookMyShow": "https://in.bookmyshow.com/events/sudha-ragunathan-presents-classical-concert/ET00525040"
       }
-    },
-    {
-      "id": "7b830ed79375",
-      "title": "The burning dunes",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Chandigarh",
-      "venue": "Sam",
-      "date": "2026-12-21",
-      "time": "19:00",
-      "price_from": null,
-      "url": "https://www.skillboxes.com/events/the-burning-dunes-sbrmliql",
-      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TVZzNnEzSzVnb0FVUWI3dEVMVVRWUT09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1796031595q2qS4EnercCatVrW.jpg.webp",
-      "source": "Skillbox",
-      "about": "THE BURNING DUNES JAISALMERDESERT NIGHTS. UNDERGROUND BEATS. NO ORDINARY VIBES.Welcome to THE BURNING DUNES, an exclusive desert music experience in the heart of Jaisalmer.",
-      "end": "2026-12-31T02:00",
-      "sources": [
-        "Skillbox"
-      ],
-      "links": {
-        "Skillbox": "https://www.skillboxes.com/events/the-burning-dunes-sbrmliql"
-      },
-      "first_seen": "2026-12-13"
     },
     {
       "id": "65cc205f01c4",
@@ -25183,59 +25243,6 @@
         "Skillbox": "https://www.skillboxes.com/events/the-longest-night-christin-goes-live-at-hod-club-sblsjtdn"
       },
       "first_seen": "2026-12-14"
-    },
-    {
-      "id": "f58b10aaf52d",
-      "title": "Allan Martyr",
-      "category": "comedy",
-      "genres": [
-        "comedy-open-mic"
-      ],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "The Piano Man Gurugram",
-      "date": "2026-12-21",
-      "time": "20:30",
-      "price_from": null,
-      "url": "https://thumpn.com/event/LWAG8T/allan-martyr",
-      "image": "https://www.thepianoman.in/admin/uploads/events/thumpn/event_5359_600x600.jpg",
-      "source": "thumpN",
-      "about": "Allan Martyr is a singer‑songwriter from Gurgaon whose music sits at the intersection of acoustic, folk, and soft‑country influences. His songs are built around intimate storytelling, gentle melodies, and honest lyrics that capture the quiet moments of everyday life. Allan has shared the stage with artists like Vir Das, bringing his songs into more mainstream and comedy‑aligned spaces while holding on to his…",
-      "end": "2026-12-22T00:00",
-      "sources": [
-        "thumpN"
-      ],
-      "links": {
-        "thumpN": "https://thumpn.com/event/LWAG8T/allan-martyr"
-      },
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "a66e26ed24c7",
-      "title": "Simit Ahuja",
-      "category": "music",
-      "genres": [
-        "jazz",
-        "pop"
-      ],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "The Piano Man New Delhi (Eldeco Centre)",
-      "date": "2026-12-21",
-      "time": "20:30",
-      "price_from": null,
-      "url": "https://thumpn.com/event/L2K44M/simit-ahuja",
-      "image": "https://www.thepianoman.in/admin/uploads/events/thumpn/event_5370_600x600.jpg",
-      "source": "thumpN",
-      "about": "Simit Ahuja is a Delhi based Singer-Songwriter known for his versatility, including genres like pop, pop rock, blues and soul. He draws inspiration from artists like John Mayer, Eric Clapton and The Local Train giving his music depth and soul. His music resonates with listeners through honest lyrics and soulful melodies.",
-      "end": "2026-12-22T00:00",
-      "sources": [
-        "thumpN"
-      ],
-      "links": {
-        "thumpN": "https://thumpn.com/event/L2K44M/simit-ahuja"
-      },
-      "first_seen": "2026-12-15"
     },
     {
       "id": "2d3541be8303",
@@ -25530,7 +25537,7 @@
       "venue": "Pandit Jawaharlal Nehru Stadium",
       "date": "2026-12-22",
       "time": "19:30",
-      "price_from": 99,
+      "price_from": null,
       "url": "https://www.district.in/events/isl-2026-27-fc-goa-vs-mohun-bagan-super-giant-buy-tickets",
       "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M6TFSWMYM3RGYNZCV9FCZEYT.png",
       "source": "District",
@@ -25580,7 +25587,7 @@
       "time": "20:00",
       "price_from": null,
       "url": "https://www.skillboxes.com/events/afro-yoki-tour-mumbai-sbehuxfz",
-      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/STJTQlp1Q25mekRBMnhqRno2czM4Zz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1796049558qqiWMLbPkewscPeb.jpeg.webp",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/STJTQlp1Q25mekRBMnhqRno2czM4Zz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797319043MREkSPKTCoomUM4J.png.webp",
       "source": "Skillbox",
       "about": "AFRO YOKI TOUR - Mumbai - G5A The AFRO YOKI tour has been moving from city to city, and now Bombay gets to close it out. Tsumyoki brings his Goan Bounce to the city for the final stop: Konkani roots, Afrobeat groov",
       "end": "2026-12-22T23:55",
@@ -27495,30 +27502,28 @@
       "first_seen": "2026-12-14"
     },
     {
-      "id": "396f0a740ca2",
-      "title": "X MOON GATHERING – SUPER FULL MOON EDITION",
+      "id": "469657534899",
+      "title": "Skopòs presents 4thechaos",
       "category": "music",
-      "genres": [
-        "electronic"
-      ],
+      "genres": [],
       "lang": [],
-      "city": "Goa",
-      "venue": "House of Chapora",
+      "city": "Delhi",
+      "venue": "Auro Kitchen Bar",
       "date": "2026-12-24",
       "time": "20:00",
       "price_from": null,
-      "url": "https://www.skillboxes.com/events/x-moon-gathering-super-full-moon-edition-sbjwkwqe",
-      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TG9vcnBSNVBPOXY3RW9qcnAzb1Y3dz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1796805818wJ8kB00v1M43TbD6.jpg.webp",
+      "url": "https://www.skillboxes.com/events/skopos-presents-4thechaos-sbbyxmxt",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TG9vcnBSNVBPOXY3RW9qcnAzb1Y3dz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797313417R9nQPsNK86WcJViC.jpg.webp",
       "source": "Skillbox",
-      "about": "🌕 X MOON GATHERING – SUPER FULL MOON EDITION 🌕 An Outdoor Experience | 24th December 2026 Get ready for a magical night under the full moon as X Moon Gathering brings together powerful music, immers",
+      "about": "Skopòs presents 4thechaos",
       "end": "2026-12-24T23:59",
       "sources": [
         "Skillbox"
       ],
       "links": {
-        "Skillbox": "https://www.skillboxes.com/events/x-moon-gathering-super-full-moon-edition-sbjwkwqe"
+        "Skillbox": "https://www.skillboxes.com/events/skopos-presents-4thechaos-sbbyxmxt"
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-15"
     },
     {
       "id": "8251ed436a6b",
@@ -27547,6 +27552,32 @@
       "first_seen": "2026-12-03"
     },
     {
+      "id": "396f0a740ca2",
+      "title": "X MOON GATHERING – SUPER FULL MOON EDITION",
+      "category": "music",
+      "genres": [
+        "electronic"
+      ],
+      "lang": [],
+      "city": "Goa",
+      "venue": "House of Chapora",
+      "date": "2026-12-24",
+      "time": "20:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/x-moon-gathering-super-full-moon-edition-sbjwkwqe",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TG9vcnBSNVBPOXY3RW9qcnAzb1Y3dz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1796805818wJ8kB00v1M43TbD6.jpg.webp",
+      "source": "Skillbox",
+      "about": "🌕 X MOON GATHERING – SUPER FULL MOON EDITION 🌕 An Outdoor Experience | 24th December 2026 Get ready for a magical night under the full moon as X Moon Gathering brings together powerful music, immers",
+      "end": "2026-12-24T23:59",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/x-moon-gathering-super-full-moon-edition-sbjwkwqe"
+      },
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "37769bff815f",
       "title": "New Year Carnival 2026 ft. Shiva Choudhary",
       "category": "music",
@@ -27569,30 +27600,6 @@
         "Skillbox": "https://www.skillboxes.com/events/new-year-carnival-2026-ft-shiva-choudhary-sbwmrgug"
       },
       "first_seen": "2026-12-14"
-    },
-    {
-      "id": "469657534899",
-      "title": "Skopòs presents 4thechaos",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "Auro Kitchen Bar",
-      "date": "2026-12-24",
-      "time": "20:00",
-      "price_from": null,
-      "url": "https://www.skillboxes.com/events/skopos-presents-4thechaos-sbbyxmxt",
-      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TG9vcnBSNVBPOXY3RW9qcnAzb1Y3dz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797313417R9nQPsNK86WcJViC.jpg.webp",
-      "source": "Skillbox",
-      "about": "Skopòs presents 4thechaos",
-      "end": "2026-12-24T23:59",
-      "sources": [
-        "Skillbox"
-      ],
-      "links": {
-        "Skillbox": "https://www.skillboxes.com/events/skopos-presents-4thechaos-sbbyxmxt"
-      },
-      "first_seen": "2026-12-15"
     },
     {
       "id": "5678fb8a7bb7",
@@ -28029,6 +28036,32 @@
       "first_seen": "2026-12-10"
     },
     {
+      "id": "4a96f571ef62",
+      "title": "Christmas Eve Party at Basko ft. DJ Sandy",
+      "category": "music",
+      "genres": [
+        "electronic"
+      ],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "Basko",
+      "date": "2026-12-24",
+      "time": "21:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/christmas-eve-party-at-basko-ft-dj-sandy-sbcuulwh",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/bEFNYlRBV0diTDhmWkVTbk1RQXBrUT09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797321084N0kdLEgFI4SnS6i1.jpg.webp",
+      "source": "Skillbox",
+      "about": "Christmas Eve just got a whole lot merrier. Step onto the Basko rooftop for a festive night of music, celebration and holiday cheer, with DJ Sandy on the console.On Thursday, 24th December, from 9 PM onwards, our open-a",
+      "end": "2026-12-24T23:59",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/christmas-eve-party-at-basko-ft-dj-sandy-sbcuulwh"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "4492b08c5935",
       "title": "Christmas Eve Dinner",
       "category": "music",
@@ -28171,7 +28204,7 @@
       "venue": "Epitome | The Mills, Bund Garden Road",
       "date": "2026-12-24",
       "time": "22:00",
-      "price_from": null,
+      "price_from": 500,
       "url": "https://www.district.in/events/the-christmas-eve-biggest-celebration-at-epitome-pune-dec24-2026-buy-tickets",
       "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M96HK4MYV99AMQJD206G0YYF.jpeg",
       "source": "District",
@@ -28284,6 +28317,31 @@
         "Skillbox": "https://www.skillboxes.com/events/royal-bikaner-getaway-sbgzlwsv"
       },
       "first_seen": "2026-11-17"
+    },
+    {
+      "id": "1dce4ab05294",
+      "title": "Voices in my head by Rohit Swain",
+      "category": "comedy",
+      "genres": [
+        "standup"
+      ],
+      "lang": [],
+      "city": "Hyderabad",
+      "venue": "The comedy Theatre - Hyderabad",
+      "date": "2026-12-25",
+      "time": "",
+      "price_from": 499,
+      "url": "https://www.district.in/events/voices-in-my-head-by-rohit-swain-aug30-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M0SBM7Z05B9QVA4BP8NC9VHP.jpg",
+      "source": "District",
+      "about": "Rohit Swain is back with his fresh comedy special, \"Voices in my head.\" He's famous for being a guy with a voice recorder inside him, and he's super excited to share everything packed into this one show.Renowned for his musical comedy and sharp observational humor, this is definitely a performance you won't want to miss. It's taking place at one of the city's most vibrant and stunning venues. Rohit Swain is back…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/voices-in-my-head-by-rohit-swain-aug30-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "8deca7519ce1",
@@ -28623,6 +28681,30 @@
         "Prithvi Theatre": "https://prithvitheatre.org/booktickets"
       },
       "first_seen": "2026-11-25"
+    },
+    {
+      "id": "07e38c66c713",
+      "title": "Christmas Brunch at Basko with Live Music",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "Basko",
+      "date": "2026-12-25",
+      "time": "12:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/christmas-brunch-at-basko-with-live-music-sbcwzjdy",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/bEFNYlRBV0diTDhmWkVTbk1RQXBrUT09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797321383oNJU4QDxL68VtZQU.jpg.webp",
+      "source": "Skillbox",
+      "about": "Celebrate the magic of Christmas with a festive brunch at Basko, where seasonal flavours, live music and a beautifully dressed rooftop come together for the perfect Christmas afternoon.On Friday, 25th December, from 12 PM to 4 PM",
+      "end": "2026-12-25T16:00",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/christmas-brunch-at-basko-with-live-music-sbcwzjdy"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "57e91b916278",
@@ -29601,6 +29683,32 @@
       "first_seen": "2026-12-12"
     },
     {
+      "id": "08108a4afdb0",
+      "title": "Red Noël",
+      "category": "music",
+      "genres": [
+        "electronic"
+      ],
+      "lang": [],
+      "city": "Guwahati",
+      "venue": "The Lawn at The Residency",
+      "date": "2026-12-25",
+      "time": "18:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/the-residency-cp808-patent-pending-sbsseynv",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TG9vcnBSNVBPOXY3RW9qcnAzb1Y3dz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797084093iJDolOURlnGgkPfc.jpg.webp",
+      "source": "Skillbox",
+      "about": "This Christmas, we’re getting together on the lawn at The Residency for an evening of house and electronic music, familiar faces and a few new ones. Nine artists will take turns behind the decks as we ease into the",
+      "end": "2026-12-25T23:59",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/the-residency-cp808-patent-pending-sbsseynv"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "4f3d1c3193f6",
       "title": "Adag Atal",
       "category": "theatre",
@@ -29698,7 +29806,7 @@
       "venue": "Kala Mandir",
       "date": "2026-12-25",
       "time": "18:30",
-      "price_from": 1499,
+      "price_from": null,
       "url": "https://www.district.in/events/ranjana-ft-anjan-dutt-band-live-dec25-2026-buy-tickets",
       "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M8NYADRKBR17NKTFB35TX7WN.jpg",
       "source": "District",
@@ -29912,7 +30020,7 @@
       "category": "music",
       "genres": [],
       "lang": [],
-      "city": "Chandigarh",
+      "city": "Goa",
       "venue": "Blackout Club",
       "date": "2026-12-25",
       "time": "19:00",
@@ -30468,6 +30576,30 @@
         "Skillbox": "https://www.skillboxes.com/events/mumbai-life-s-a-romantic-night-out-sbpecmfi"
       },
       "first_seen": "2026-12-04"
+    },
+    {
+      "id": "8cb8fc4aca68",
+      "title": "Its X Mas Ritual with Arjuna and Atriom",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Goa",
+      "venue": "Ocean Pirate's Cafe",
+      "date": "2026-12-25",
+      "time": "20:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/its-x-mas-ritual-with-arjuna-and-atriom-sbcbckfk",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TG9vcnBSNVBPOXY3RW9qcnAzb1Y3dz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797316183M2vJW3fOwsVZaU6b.jpg.webp",
+      "source": "Skillbox",
+      "about": "​🎄 Skip the usual holiday routine and spend Christmas night by the Anjuna shoreline. On 25th December, Active Wave Entertainment, Pandora, and Digital Dialogue take over Ocean Pirates Café for Xmas Ritual.",
+      "end": "2026-12-25T23:59",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/its-x-mas-ritual-with-arjuna-and-atriom-sbcbckfk"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "7464f5e22c4e",
@@ -31094,6 +31226,32 @@
       "first_seen": "2026-12-12"
     },
     {
+      "id": "3c00d5910ecc",
+      "title": "Christmas Dinner at Basko ft. Live Band & DJ Sandy",
+      "category": "music",
+      "genres": [
+        "electronic"
+      ],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "Basko",
+      "date": "2026-12-25",
+      "time": "21:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/christmas-dinner-at-basko-ft-live-band-dj-sandy-sbczeglp",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/bEFNYlRBV0diTDhmWkVTbk1RQXBrUT09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797321592HVSpC9GyfcDgOxzJ.jpg.webp",
+      "source": "Skillbox",
+      "about": "This Christmas night, settle into a dinner made to be savoured slowly. Christmas Dinner at Basko brings together festive flavours, glowing lights and live music for an elegant evening celebration on the rooftop.On Friday, 25th December",
+      "end": "2026-12-25T23:59",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/christmas-dinner-at-basko-ft-live-band-dj-sandy-sbczeglp"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "f5e314e7c0dc",
       "title": "Final Vinyl: A tribute to Frank Sinatra feat. Diptangshu and Special Guests",
       "category": "music",
@@ -31252,11 +31410,13 @@
       "venue": "The Comedy Theatre - Indiranagar, Bangalore",
       "date": "2026-12-25",
       "time": "21:15",
-      "price_from": null,
+      "price_from": 699,
       "url": "https://www.district.in/events/abijit-ganguly-live-dec12-2026-buy-tickets",
-      "image": null,
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M7YCPG8CG25A98TPM1TZSH2H.png",
       "source": "District",
       "about": "It's 2026, and you've indeed made it if you're still standing. To quote the apostles Chumbawamba, 'I get knocked down, but I get up again. You are never gonna keep me down.' Thoda dramatic ho gaya nai? Toh let's keep it simple. This is a stand-up comedy show in which Abijit talks about 30s, performing in cities such as Kanpur & Chandigarh, a lot about married life, becoming a new dad and of course, a little about…",
+      "end": "2026-12-25T22:45",
+      "organizer": "Abijit Ganguly",
       "sources": [
         "District"
       ],
@@ -31506,21 +31666,17 @@
       "venue": "The Grand Theatre",
       "date": "2026-12-26",
       "time": "",
-      "price_from": 1500,
+      "price_from": null,
       "url": "https://www.nmacc.com/performing-arts/aditya-gadhvi-live-the-sounds-of-gujarat/",
       "image": "https://www.nmacc.com/assets/nmacc/home/adtiya1920.webp",
       "source": "NMACC",
       "about": "One of India’s most celebrated folk voices, Aditya Gadhvi brings the sounds, stories and spirit of Gujarat to life on stage.",
       "sources": [
-        "NMACC",
-        "BookMyShow"
+        "NMACC"
       ],
       "links": {
-        "NMACC": "https://www.nmacc.com/performing-arts/aditya-gadhvi-live-the-sounds-of-gujarat/",
-        "BookMyShow": "https://in.bookmyshow.com/events/aditya-gadhvi-live-the-sounds-of-gujarat/et0w1b7wg7"
+        "NMACC": "https://www.nmacc.com/performing-arts/aditya-gadhvi-live-the-sounds-of-gujarat/"
       },
-      "end": "2026-12-26T21:55",
-      "on_sale": "2026-09-16T00:00",
       "first_seen": "2026-12-15"
     },
     {
@@ -32402,6 +32558,31 @@
       }
     },
     {
+      "id": "3ca7f93257f0",
+      "title": "The Boibhob Show",
+      "category": "comedy",
+      "genres": [
+        "standup"
+      ],
+      "lang": [],
+      "city": "Bengaluru",
+      "venue": "The Comedy Theatre - Indiranagar, Bangalore",
+      "date": "2026-12-26",
+      "time": "17:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/vaibhav-sethia-experimental-show-apr12-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M7XA31KEFF8GN7QHBMPKGAQ1.jpg",
+      "source": "District",
+      "about": "An interactive stand up comedy show by Boibhob - the unhinged, unfiltered and unabashed alter ego from Kolkata, of Vaibhav Sethia.",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/vaibhav-sethia-experimental-show-apr12-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "1d6408e82e04",
       "title": "Kanika Kapoor Live",
       "category": "music",
@@ -32765,31 +32946,6 @@
       "first_seen": "2026-12-10"
     },
     {
-      "id": "753b94553700",
-      "title": "Prajwal Raj Live",
-      "category": "comedy",
-      "genres": [
-        "standup"
-      ],
-      "lang": [],
-      "city": "Hyderabad",
-      "venue": "The comedy Theatre - Hyderabad",
-      "date": "2026-12-26",
-      "time": "18:00",
-      "price_from": null,
-      "url": "https://www.district.in/events/prajwal-raj-live-dec26-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M79Q80X7C7EBY2CCGX2F37DN.jpg",
-      "source": "District",
-      "about": "LIVE COMEDY WITH PRAJWALGet ready for an evening of laughter with Prajwal, one of the funniest comedians from the Delhi comedy circuit, known for his raw, relatable and humorous take on everyday life experiences.Having performed across cities such as Mumbai, Delhi, Chennai, Kolkata, Goa, Pondicherry, Kochi, Nagpur, Patna and Guwahati, Prajwal brings a wealth of stage experience and a unique comedic perspective.He…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/prajwal-raj-live-dec26-2026-buy-tickets"
-      },
-      "first_seen": "2026-11-14"
-    },
-    {
       "id": "34ac2631420e",
       "title": "Palace After Hours",
       "category": "music",
@@ -32865,6 +33021,33 @@
         "District": "https://www.district.in/events/shreya-ghoshal-the-unstoppable-india-tour-kolkata-buy-tickets"
       },
       "first_seen": "2026-12-09"
+    },
+    {
+      "id": "753b94553700",
+      "title": "Prajwal Raj Live",
+      "category": "comedy",
+      "genres": [
+        "standup"
+      ],
+      "lang": [],
+      "city": "Hyderabad",
+      "venue": "The comedy Theatre - Hyderabad",
+      "date": "2026-12-26",
+      "time": "18:00",
+      "price_from": 399,
+      "url": "https://www.district.in/events/prajwal-raj-live-dec26-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M79Q7GXFMJM87Q7161NGX3YJ.jpg",
+      "source": "District",
+      "about": "LIVE COMEDY WITH PRAJWALGet ready for an evening of laughter with Prajwal, one of the funniest comedians from the Delhi comedy circuit, known for his raw, relatable and humorous take on everyday life experiences.Having performed across cities such as Mumbai, Delhi, Chennai, Kolkata, Goa, Pondicherry, Kochi, Nagpur, Patna and Guwahati, Prajwal brings a wealth of stage experience and a unique comedic perspective.He…",
+      "end": "2026-12-26T20:00",
+      "organizer": "Gigs Live Entertainment Private Limited",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/prajwal-raj-live-dec26-2026-buy-tickets"
+      },
+      "first_seen": "2026-11-14"
     },
     {
       "id": "d4a459426fc8",
@@ -34102,6 +34285,32 @@
       "first_seen": "2026-12-07"
     },
     {
+      "id": "087b956cc691",
+      "title": "Boxing Day – World Champion Skipster spins the night at HOD CLUB",
+      "category": "music",
+      "genres": [
+        "electronic"
+      ],
+      "lang": [],
+      "city": "Bengaluru",
+      "venue": "HOD - House Of Dopamine Brewery LLP",
+      "date": "2026-12-26",
+      "time": "20:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/boxing-day-world-champion-skipster-spins-the-night-at-hod-club-sbmbdiid",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/cW9uTmtGaWJTZmh4bW82ditXR1Zzdz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1796230323MTIx7QRGFSDkbBfA.jpg.webp",
+      "source": "Skillbox",
+      "about": "Boxing Day | Skipster spins the night at HOD CLUBAn evening of refined celebration, elevated sound and magnetic holiday spirit.Featuring: SKIPSTER (Live)Date: Saturday, 26 Dec 2026Time: 8 PM",
+      "end": "2026-12-27T01:00",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/boxing-day-world-champion-skipster-spins-the-night-at-hod-club-sbmbdiid"
+      },
+      "first_seen": "2026-12-03"
+    },
+    {
       "id": "ac47ffa7e0f5",
       "title": "ParaDisco, Goa",
       "category": "music",
@@ -34127,32 +34336,6 @@
         "Skillbox": "https://www.skillboxes.com/events/paradisco-goa-sbeqtijq"
       },
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "087b956cc691",
-      "title": "Boxing Day – World Champion Skipster spins the night at HOD CLUB",
-      "category": "music",
-      "genres": [
-        "electronic"
-      ],
-      "lang": [],
-      "city": "Bengaluru",
-      "venue": "HOD - House Of Dopamine Brewery LLP",
-      "date": "2026-12-26",
-      "time": "20:00",
-      "price_from": null,
-      "url": "https://www.skillboxes.com/events/boxing-day-world-champion-skipster-spins-the-night-at-hod-club-sbmbdiid",
-      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/cW9uTmtGaWJTZmh4bW82ditXR1Zzdz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1796230323MTIx7QRGFSDkbBfA.jpg.webp",
-      "source": "Skillbox",
-      "about": "Boxing Day | Skipster spins the night at HOD CLUBAn evening of refined celebration, elevated sound and magnetic holiday spirit.Featuring: SKIPSTER (Live)Date: Saturday, 26 Dec 2026Time: 8 PM",
-      "end": "2026-12-27T01:00",
-      "sources": [
-        "Skillbox"
-      ],
-      "links": {
-        "Skillbox": "https://www.skillboxes.com/events/boxing-day-world-champion-skipster-spins-the-night-at-hod-club-sbmbdiid"
-      },
-      "first_seen": "2026-12-03"
     },
     {
       "id": "99628d8394c5",
@@ -36142,34 +36325,6 @@
       "first_seen": "2026-12-10"
     },
     {
-      "id": "b1596ea6b9bc",
-      "title": "Bibidho Bhander",
-      "category": "comedy",
-      "genres": [
-        "standup",
-        "comedy-regional"
-      ],
-      "lang": [
-        "other"
-      ],
-      "city": "Kolkata",
-      "venue": "Laughing Hyena Comedy Club",
-      "date": "2026-12-27",
-      "time": "17:00",
-      "price_from": 149,
-      "url": "https://www.district.in/events/bibidho-bhander-nov1-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M3MRZ2P8T4SYPBNAJ737Q06Y.png",
-      "source": "District",
-      "about": "Ever stepped into a classic neighborhood ‘Bibidho Bhander’ where every shelf holds an unexpected treat? Bringing that exact variety store charm to the stage, Bibidho Bhander is Pramit Mitra’s debut solo stand-up comedy special packed with relatable Bengali quirks, awkward tales, and everyday hilarity. A regular face in Kolkata’s vibrant comedy circuit with numerous live performances under his belt, Pramit brings…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/bibidho-bhander-nov1-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-15"
-    },
-    {
       "id": "300cc66906f5",
       "title": "DJ Suketu Live at Verre - The Finale Weekender",
       "category": "music",
@@ -36936,6 +37091,32 @@
         "Khar Comedy Club": "https://in.bookmyshow.com/events/namaste-trump-a-comedy-show-by-avinash-agarwal/ET00515824"
       },
       "first_seen": "2026-12-13"
+    },
+    {
+      "id": "0d3e36545006",
+      "title": "LITJAM Hyderabad: Year End Special Live Music Jam",
+      "category": "music",
+      "genres": [
+        "open-jam"
+      ],
+      "lang": [],
+      "city": "Hyderabad",
+      "venue": "RAASTA",
+      "date": "2026-12-27",
+      "time": "18:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/litjam-hyderabad-year-end-special-live-music-jam-sbcoftzi",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TGxIMWlaeG12R0I5Q2ZhUmtwRUhVQT09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797318858WpeUPxqvH3Eg2UoF.jpg.webp",
+      "source": "Skillbox",
+      "about": "There's no better way to end the year than with good music, great people and a room full of voices singing together! LITJAM: Year End Special",
+      "end": "2026-12-27T20:00",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/litjam-hyderabad-year-end-special-live-music-jam-sbcoftzi"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "b01450b46d01",
@@ -38029,6 +38210,30 @@
       "first_seen": "2026-12-07"
     },
     {
+      "id": "284ed8661d5f",
+      "title": "Shots Fired || Jaipur",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Jaipur",
+      "venue": "Jackson's Warehouse",
+      "date": "2026-12-27",
+      "time": "20:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/shots-fired-jaipur-sbcwunex",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TG9vcnBSNVBPOXY3RW9qcnAzb1Y3dz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1796711155SJFJjIwYSpCfGp8F.jpeg.webp",
+      "source": "Skillbox",
+      "about": "JAIPUR, ROUND TWO. LET’S END THE YEAR LOUD!!! SHOTS FIRED by Shotgun is back in the Pink City, and this time we're taking over Jacksons Warehouse with Naam Sujal!",
+      "end": "2026-12-27T23:59",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/shots-fired-jaipur-sbcwunex"
+      },
+      "first_seen": "2026-12-08"
+    },
+    {
       "id": "8fd18cedd7ea",
       "title": "TECHNOLOGIC 35.0",
       "category": "music",
@@ -38053,30 +38258,6 @@
         "Skillbox": "https://www.skillboxes.com/events/technologic-35-0-sbnmdsjf"
       },
       "first_seen": "2026-11-25"
-    },
-    {
-      "id": "284ed8661d5f",
-      "title": "Shots Fired || Jaipur",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Jaipur",
-      "venue": "Jackson's Warehouse",
-      "date": "2026-12-27",
-      "time": "20:00",
-      "price_from": null,
-      "url": "https://www.skillboxes.com/events/shots-fired-jaipur-sbcwunex",
-      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/TG9vcnBSNVBPOXY3RW9qcnAzb1Y3dz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1796711155SJFJjIwYSpCfGp8F.jpeg.webp",
-      "source": "Skillbox",
-      "about": "JAIPUR, ROUND TWO. LET’S END THE YEAR LOUD!!! SHOTS FIRED by Shotgun is back in the Pink City, and this time we're taking over Jacksons Warehouse with Naam Sujal!",
-      "end": "2026-12-27T23:59",
-      "sources": [
-        "Skillbox"
-      ],
-      "links": {
-        "Skillbox": "https://www.skillboxes.com/events/shots-fired-jaipur-sbcwunex"
-      },
-      "first_seen": "2026-12-08"
     },
     {
       "id": "bd8f07f64084",
@@ -38651,6 +38832,31 @@
       "links": {
         "BookMyShow Plays": "https://in.bookmyshow.com/plays/marathi-drama-jara-nayane/eth2c09mo1"
       }
+    },
+    {
+      "id": "559f9b6ec859",
+      "title": "Commercial & EDM Night ft. DJ Regal",
+      "category": "music",
+      "genres": [
+        "electronic"
+      ],
+      "lang": [],
+      "city": "Mumbai",
+      "venue": "TAP | Times Square, Marol",
+      "date": "2026-12-28",
+      "time": "21:00",
+      "price_from": 499,
+      "url": "https://www.district.in/events/desi-favourites-meet-electric-drops--dec28-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M8XBZSZXHXFCQY89NM1SSPNH.jpg",
+      "source": "District",
+      "about": "One night, two sounds and a whole lot of madness! DJ Regal is taking over TAP Sakinaka with the best of commercial hits and high-voltage EDM drops. Expect insane beats, hands-in-the-air moments and a dance floor that doesn't know how to quit. Bring your crew, because this one's going LOUD! 🎧🪩",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/desi-favourites-meet-electric-drops--dec28-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "63f78fe4f04e",
@@ -40210,6 +40416,29 @@
       }
     },
     {
+      "id": "545a02987d04",
+      "title": "Technical Hitch - Live in Chennai – New Year 2026",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Chennai",
+      "venue": "VGP Golden Beach Resort",
+      "date": "2026-12-31",
+      "time": "17:00",
+      "price_from": 500,
+      "url": "https://www.district.in/events/technical-hitch-live-in-chennai-new-year-2026-dec31-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9JH0E1ZC26MSQ6PC7WFQ8CA.jpg",
+      "source": "District",
+      "about": "GENESIS 2027 - NEW YEAR NIGHTWelcome 2027 with an unforgettable New Year's Eve celebration featuring TECHNICAL HITCH live in Chennai!Get ready for an electrifying night of music, immersive vibes and non-stop celebration as we count down to the new year. More artists to be announced.Let's make this New Year's Eve unforgettable!",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/technical-hitch-live-in-chennai-new-year-2026-dec31-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "e7ccb3222045",
       "title": "ALL IN KOCHI 2027 NEW YEAR CELEBRATION",
       "category": "music",
@@ -40285,31 +40514,6 @@
         "District": "https://www.district.in/events/nikhil-d-souza-new-year-eve-guwahati-live-concert-dec31-2026-buy-tickets"
       },
       "first_seen": "2026-12-07"
-    },
-    {
-      "id": "9cc4a23fc5cd",
-      "title": "Technical Hitch - Live in Chennai – New Year 2026",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Chennai",
-      "venue": "VGP Golden Beach Resort",
-      "date": "2026-12-31",
-      "time": "17:00",
-      "price_from": 1499,
-      "url": "https://www.district.in/events/technical-hitch-live-in-chennai-new-year-2026-dec31-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M9JH09ETF76QXZ6NYVE5HXD3.jpg",
-      "source": "District",
-      "about": "GENESIS 2027 - NEW YEAR NIGHTWelcome 2027 with an unforgettable New Year's Eve celebration featuring TECHNICAL HITCH live in Chennai!Get ready for an electrifying night of music, immersive vibes and non-stop celebration as we count down to the new year. More artists to be announced.Let's make this New Year's Eve unforgettable!",
-      "end": "2027-01-01T01:00",
-      "organizer": "RAVISHANKAR N",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/technical-hitch-live-in-chennai-new-year-2026-dec31-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-14"
     },
     {
       "id": "eac5647906d9",
@@ -40478,7 +40682,7 @@
       "venue": "Marvel Adventures",
       "date": "2026-12-31",
       "time": "18:00",
-      "price_from": 500,
+      "price_from": null,
       "url": "https://www.district.in/events/new-years-event-at-banur-dec31-2026-buy-tickets",
       "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9QD3K7V446FGMNTQQ1S2RHS.jpeg",
       "source": "District",
@@ -40777,33 +40981,6 @@
       "first_seen": "2026-12-11"
     },
     {
-      "id": "5700149d8b3e",
-      "title": "Bhal Hobo Tour 2026 || Dima Hasao",
-      "category": "music",
-      "genres": [
-        "rock",
-        "indie"
-      ],
-      "lang": [],
-      "city": "Chandigarh",
-      "venue": "Mahur Playgroung",
-      "date": "2026-12-31",
-      "time": "18:00",
-      "price_from": null,
-      "url": "https://www.skillboxes.com/events/bhal-hobo-tour-2026-dima-hasao-sbzfttsp",
-      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/STJTQlp1Q25mekRBMnhqRno2czM4Zz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1792326100ldgKAKbWwJsdaGyH.jpg.webp",
-      "source": "Skillbox",
-      "about": "Five Stack Height | Bhal Hobo Tour 2026 October-December 2026 | Northeast India Five Stack Height (FSH), a Guwahati-based alternative emo and punk rock band, is taking its music across the Nort",
-      "end": "2026-12-31T23:55",
-      "sources": [
-        "Skillbox"
-      ],
-      "links": {
-        "Skillbox": "https://www.skillboxes.com/events/bhal-hobo-tour-2026-dima-hasao-sbzfttsp"
-      },
-      "first_seen": "2026-12-12"
-    },
-    {
       "id": "353b0fa0650a",
       "title": "NYE 2027 - Biggest Tamil Night, Porur Dining Room",
       "category": "music",
@@ -41057,29 +41234,6 @@
       "first_seen": "2026-12-07"
     },
     {
-      "id": "fbc3ec66f30c",
-      "title": "The Final Countdown 2027 - Indranagar Biggest New Year's Eve Party",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Bengaluru",
-      "venue": "Pulse",
-      "date": "2026-12-31",
-      "time": "19:00",
-      "price_from": null,
-      "url": "https://www.district.in/events/the-final-countdown-2027-indranagar-biggest-new-year-eve-party-dec31-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M88T5Z89440HDH9DHVTPN3CW.jpg",
-      "source": "District",
-      "about": "THE FINAL COUNTDOWN – NYE 2027 (SEASON 7)Indiranagar's Biggest Open-Air New Year PartyOne Night. Endless Magic. Under the Stars.Get ready for an extraordinary New Year's Eve celebration as THE FINAL COUNTDOWN – NYE 2027, Season 7 brings you a spectacular night of music, entertainment, glamour and unforgettable moments!Step into a magical world of golden lights, electrifying music and breathtaking rooftop and club…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/the-final-countdown-2027-indranagar-biggest-new-year-eve-party-dec31-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-12"
-    },
-    {
       "id": "3419de6b5048",
       "title": "PARADISE 2027 - Indranagar Biggest New Year Eve's Party",
       "category": "music",
@@ -41103,6 +41257,29 @@
       "first_seen": "2026-12-12"
     },
     {
+      "id": "fbc3ec66f30c",
+      "title": "The Final Countdown 2027 - Indranagar Biggest New Year's Eve Party",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Bengaluru",
+      "venue": "Pulse",
+      "date": "2026-12-31",
+      "time": "19:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/the-final-countdown-2027-indranagar-biggest-new-year-eve-party-dec31-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M88T5Z89440HDH9DHVTPN3CW.jpg",
+      "source": "District",
+      "about": "THE FINAL COUNTDOWN – NYE 2027 (SEASON 7)Indiranagar's Biggest Open-Air New Year PartyOne Night. Endless Magic. Under the Stars.Get ready for an extraordinary New Year's Eve celebration as THE FINAL COUNTDOWN – NYE 2027, Season 7 brings you a spectacular night of music, entertainment, glamour and unforgettable moments!Step into a magical world of golden lights, electrifying music and breathtaking rooftop and club…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/the-final-countdown-2027-indranagar-biggest-new-year-eve-party-dec31-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-12"
+    },
+    {
       "id": "96caace08030",
       "title": "The Final Showdown NYE 2027",
       "category": "music",
@@ -41122,6 +41299,57 @@
       ],
       "links": {
         "District": "https://www.district.in/events/the-final-showdown-nye-2027-dec31-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "f29f1b2bfd00",
+      "title": "Carnival Under the Sky NYE 2027 at Le Royal Meridien Chennai",
+      "category": "music",
+      "genres": [
+        "electronic"
+      ],
+      "lang": [],
+      "city": "Chennai",
+      "venue": "Le Royal Méridien Chennai",
+      "date": "2026-12-31",
+      "time": "19:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/carnival-under-the-skynye-2027-le-royal-meridien-chennai-dec31-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M8P7V5QF67RRT4YDQSFB0JV2.jpeg",
+      "source": "District",
+      "about": "CHENNAI, GET READY FOR THE BIGGEST NIGHT OF THE YEAR!CARNIVAL UNDER THE SKY - NYE 2027One Night. Open Sky. Massive Celebrations!Experience a grand open-air carnival at the stunning poolside gardens of Le Royal Meridien Chennai, featuring breath-taking fireworks, electrifying music, premium food and beverages, spectacular visual DJ performances, live entertainment and an unforgettable midnight countdown to welcome…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/carnival-under-the-skynye-2027-le-royal-meridien-chennai-dec31-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "7d2822515d9a",
+      "title": "Glow NYE 2027 at Le Flame Club – Le Royal Meridien",
+      "category": "music",
+      "genres": [
+        "electronic",
+        "bollywood"
+      ],
+      "lang": [],
+      "city": "Chennai",
+      "venue": "Flame Le Club",
+      "date": "2026-12-31",
+      "time": "19:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/glow-nye-2027-le-flame-club-le-royal-meridien-dec31-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M8Q2RT16Y9BRD48XV651KVRV.jpeg",
+      "source": "District",
+      "about": "GLOW NYE 2027 CHENNAI`S BIGGEST NEON THEME NEW YEAR PARTYGet ready to light up the night and welcome 2027 in the most electrifying way!Step into a world of neon lights, vibrant colours, pulsating beats and unforgettable nightlife at GLOW NYE 2027, happening at the iconic Le Flame Club, Le Royal Meridien, Chennai.Dance your way into the New Year with DJ RIZZ, bringing you an incredible mix of party anthems…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/glow-nye-2027-le-flame-club-le-royal-meridien-dec31-2026-buy-tickets"
       },
       "first_seen": "2026-12-12"
     },
@@ -41153,84 +41381,6 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "7d2822515d9a",
-      "title": "Glow NYE 2027 at Le Flame Club – Le Royal Meridien",
-      "category": "music",
-      "genres": [
-        "electronic",
-        "bollywood"
-      ],
-      "lang": [],
-      "city": "Chennai",
-      "venue": "Flame Le Club",
-      "date": "2026-12-31",
-      "time": "19:00",
-      "price_from": null,
-      "url": "https://www.district.in/events/glow-nye-2027-le-flame-club-le-royal-meridien-dec31-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M8Q2RT16Y9BRD48XV651KVRV.jpeg",
-      "source": "District",
-      "about": "GLOW NYE 2027 CHENNAI`S BIGGEST NEON THEME NEW YEAR PARTYGet ready to light up the night and welcome 2027 in the most electrifying way!Step into a world of neon lights, vibrant colours, pulsating beats and unforgettable nightlife at GLOW NYE 2027, happening at the iconic Le Flame Club, Le Royal Meridien, Chennai.Dance your way into the New Year with DJ RIZZ, bringing you an incredible mix of party anthems…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/glow-nye-2027-le-flame-club-le-royal-meridien-dec31-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-12"
-    },
-    {
-      "id": "f29f1b2bfd00",
-      "title": "Carnival Under the Sky NYE 2027 at Le Royal Meridien Chennai",
-      "category": "music",
-      "genres": [
-        "electronic"
-      ],
-      "lang": [],
-      "city": "Chennai",
-      "venue": "Le Royal Méridien Chennai",
-      "date": "2026-12-31",
-      "time": "19:00",
-      "price_from": null,
-      "url": "https://www.district.in/events/carnival-under-the-skynye-2027-le-royal-meridien-chennai-dec31-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M8P7V5QF67RRT4YDQSFB0JV2.jpeg",
-      "source": "District",
-      "about": "CHENNAI, GET READY FOR THE BIGGEST NIGHT OF THE YEAR!CARNIVAL UNDER THE SKY - NYE 2027One Night. Open Sky. Massive Celebrations!Experience a grand open-air carnival at the stunning poolside gardens of Le Royal Meridien Chennai, featuring breath-taking fireworks, electrifying music, premium food and beverages, spectacular visual DJ performances, live entertainment and an unforgettable midnight countdown to welcome…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/carnival-under-the-skynye-2027-le-royal-meridien-chennai-dec31-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-12"
-    },
-    {
-      "id": "f9965dfd5df9",
-      "title": "Chennai's Biggest Tamil Tech Masquerade Night",
-      "category": "music",
-      "genres": [
-        "electronic"
-      ],
-      "lang": [
-        "other"
-      ],
-      "city": "Chennai",
-      "venue": "Highloft Bar & Kitchen | Saidapet, Chennai",
-      "date": "2026-12-31",
-      "time": "19:00",
-      "price_from": null,
-      "url": "https://www.district.in/events/chennais-biggest-masquerade-night-dec31-2026-buy-tickets",
-      "image": null,
-      "source": "District",
-      "about": "Celebrate New Year's Eve with Chennai's biggest Tamil Tech masquerade night!Get ready for an unforgettable evening of masks, music and non-stop celebration as we welcome 2027 in style.Featuring a Live DJ, unlimited drinks and food, and a night of mystery, glamour and madness at one of Chennai's most loved restobars.One night, one mask, and a celebration that carries you into 2027.",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/chennais-biggest-masquerade-night-dec31-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-14"
-    },
-    {
       "id": "add0a5cbc2a2",
       "title": "The One NYE 2026 – After Hours",
       "category": "music",
@@ -41242,7 +41392,7 @@
       "venue": "After Hours",
       "date": "2026-12-31",
       "time": "19:00",
-      "price_from": 500,
+      "price_from": null,
       "url": "https://www.district.in/events/the-one-nye-2026-after-hours-dec31-2026-buy-tickets",
       "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9CQ8W6FBGDD8WS2W1RVRH9P.jpg",
       "source": "District",
@@ -41307,31 +41457,6 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "20a25eec259f",
-      "title": "Hey Gandhinagar Fest - New Year Party Night with DJ Tarang",
-      "category": "music",
-      "genres": [
-        "electronic"
-      ],
-      "lang": [],
-      "city": "Ahmedabad",
-      "venue": "Janvi Farm",
-      "date": "2026-12-31",
-      "time": "19:00",
-      "price_from": null,
-      "url": "https://www.district.in/events/hey-gandhinagar-fest-new-year-party-night-with-dj-tarang-dec31-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M8VKB3D3AP73A3G9PAJ7CFP0.png",
-      "source": "District",
-      "about": "Three blockbuster years. Thousands of memories. One massive celebration!Hey Gandhinagar Fest is back with its fourth edition, bringing you an electrifying New Year's Eve celebration packed with music, dance, entertainment and unforgettable experiences. Get ready to bid farewell to 2026 and welcome 2027 with the entire city!🎧 What's Waiting for You?DJ Tarang – Dance your way into 2027!Live band performanceHigh-energy…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/hey-gandhinagar-fest-new-year-party-night-with-dj-tarang-dec31-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-04"
-    },
-    {
       "id": "7fe6fb9f5226",
       "title": "The Royal Jackpot – New Year Party Welcome 2027 - Ahmedabad’s Ultimate Luxury Casino Night",
       "category": "music",
@@ -41355,6 +41480,31 @@
         "District": "https://www.district.in/events/the-royal-jackpot-welcome-2027-ahmedabads-ultimate-luxury-casino-night-dec31-2026-buy-tickets"
       },
       "first_seen": "2026-12-12"
+    },
+    {
+      "id": "20a25eec259f",
+      "title": "Hey Gandhinagar Fest - New Year Party Night with DJ Tarang",
+      "category": "music",
+      "genres": [
+        "electronic"
+      ],
+      "lang": [],
+      "city": "Ahmedabad",
+      "venue": "Janvi Farm",
+      "date": "2026-12-31",
+      "time": "19:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/hey-gandhinagar-fest-new-year-party-night-with-dj-tarang-dec31-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M8VKB3D3AP73A3G9PAJ7CFP0.png",
+      "source": "District",
+      "about": "Three blockbuster years. Thousands of memories. One massive celebration!Hey Gandhinagar Fest is back with its fourth edition, bringing you an electrifying New Year's Eve celebration packed with music, dance, entertainment and unforgettable experiences. Get ready to bid farewell to 2026 and welcome 2027 with the entire city!🎧 What's Waiting for You?DJ Tarang – Dance your way into 2027!Live band performanceHigh-energy…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/hey-gandhinagar-fest-new-year-party-night-with-dj-tarang-dec31-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-04"
     },
     {
       "id": "2a1e0fe5125e",
@@ -41407,31 +41557,6 @@
       "first_seen": "2026-12-12"
     },
     {
-      "id": "f7a06385ae89",
-      "title": "Chapter 27 - New Year's Eve 2027",
-      "category": "music",
-      "genres": [
-        "electronic"
-      ],
-      "lang": [],
-      "city": "Chandigarh",
-      "venue": "Orchid Farms, wedding hall in Mohali, wedding Palace in Mohali, Banquet hall Mohali",
-      "date": "2026-12-31",
-      "time": "19:00",
-      "price_from": null,
-      "url": "https://www.district.in/events/chapter-27-new-years-eve-2027-dec31-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9JZCEE39CG7YCREDM0554Q2.jpeg",
-      "source": "District",
-      "about": "Presented by TIGON EVENTS & PRODUCTIONSDon't just enter a new year. Celebrate your way into it!The countdown to 2027 deserves more than an ordinary night. It's time to dress up, bring your favourite people and get ready for a celebration worth remembering!Imagine an evening filled with great music, delicious food, exciting games, endless dancing and an atmosphere full of celebration.HERE'S WHAT'S WAITING FOR YOU:🥂…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/chapter-27-new-years-eve-2027-dec31-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-12"
-    },
-    {
       "id": "cb186cdd5488",
       "title": "Unmask 2027: The Masquerade New Year's Eve by Evantique",
       "category": "music",
@@ -41453,6 +41578,31 @@
       ],
       "links": {
         "District": "https://www.district.in/events/unmask-2027-the-masquerade-new-years-eve-by-evantique-dec31-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "f7a06385ae89",
+      "title": "Chapter 27 - New Year's Eve 2027",
+      "category": "music",
+      "genres": [
+        "electronic"
+      ],
+      "lang": [],
+      "city": "Chandigarh",
+      "venue": "Orchid Farms, wedding hall in Mohali, wedding Palace in Mohali, Banquet hall Mohali",
+      "date": "2026-12-31",
+      "time": "19:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/chapter-27-new-years-eve-2027-dec31-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9JZCEE39CG7YCREDM0554Q2.jpeg",
+      "source": "District",
+      "about": "Presented by TIGON EVENTS & PRODUCTIONSDon't just enter a new year. Celebrate your way into it!The countdown to 2027 deserves more than an ordinary night. It's time to dress up, bring your favourite people and get ready for a celebration worth remembering!Imagine an evening filled with great music, delicious food, exciting games, endless dancing and an atmosphere full of celebration.HERE'S WHAT'S WAITING FOR YOU:🥂…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/chapter-27-new-years-eve-2027-dec31-2026-buy-tickets"
       },
       "first_seen": "2026-12-12"
     },
@@ -41580,6 +41730,32 @@
       "first_seen": "2026-12-12"
     },
     {
+      "id": "ab201a971433",
+      "title": "Midnight in Tapovan – The Ultimate NYE Celebration 2027",
+      "category": "music",
+      "genres": [
+        "electronic",
+        "bollywood"
+      ],
+      "lang": [],
+      "city": "Rishikesh",
+      "venue": "Tree Aura Retreat",
+      "date": "2026-12-31",
+      "time": "19:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/midnight-in-tapovan-the-ultimate-nye-celebration-2027-dec31-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9GP98QJ8NFWPVCJ2VEQAE4C.jpg",
+      "source": "District",
+      "about": "Ring in 2027 in the hills of Rishikesh. Skip the packed city clubs and celebrate New Year's Eve at Tree Aura Retreat in Tapovan, with the Himalayan foothills around you, bonfires glowing and a countdown under the open sky.A live DJ spins Bollywood, EDM and Techno through the night, building the energy from a Bollywood warm-up to a high-voltage EDM and Techno peak, before the big midnight countdown with a confetti…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/midnight-in-tapovan-the-ultimate-nye-celebration-2027-dec31-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-12"
+    },
+    {
       "id": "898d5d4a817e",
       "title": "Celebration by the Hills",
       "category": "music",
@@ -41626,32 +41802,6 @@
       ],
       "links": {
         "District": "https://www.district.in/events/new-years-eve-rumours-dec31-2025-buy-tickets"
-      },
-      "first_seen": "2026-12-12"
-    },
-    {
-      "id": "ab201a971433",
-      "title": "Midnight in Tapovan – The Ultimate NYE Celebration 2027",
-      "category": "music",
-      "genres": [
-        "electronic",
-        "bollywood"
-      ],
-      "lang": [],
-      "city": "Rishikesh",
-      "venue": "Tree Aura Retreat",
-      "date": "2026-12-31",
-      "time": "19:00",
-      "price_from": null,
-      "url": "https://www.district.in/events/midnight-in-tapovan-the-ultimate-nye-celebration-2027-dec31-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9GP98QJ8NFWPVCJ2VEQAE4C.jpg",
-      "source": "District",
-      "about": "Ring in 2027 in the hills of Rishikesh. Skip the packed city clubs and celebrate New Year's Eve at Tree Aura Retreat in Tapovan, with the Himalayan foothills around you, bonfires glowing and a countdown under the open sky.A live DJ spins Bollywood, EDM and Techno through the night, building the energy from a Bollywood warm-up to a high-voltage EDM and Techno peak, before the big midnight countdown with a confetti…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/midnight-in-tapovan-the-ultimate-nye-celebration-2027-dec31-2026-buy-tickets"
       },
       "first_seen": "2026-12-12"
     },
@@ -42020,30 +42170,6 @@
       "first_seen": "2026-12-09"
     },
     {
-      "id": "a0ab374fa2ab",
-      "title": "UNMADA VARA NYE - The Pulse of Prāṇa",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Goa",
-      "venue": "To Be Announced",
-      "date": "2026-12-31",
-      "time": "19:00",
-      "price_from": null,
-      "url": "https://www.skillboxes.com/events/unmada-vara-nye-the-pulse-of-prana-sbxluynw",
-      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/aDZ3TjFhaUtjM1g4OEtXbUg1bHNXUT09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/17926666149N8xmqs0peuz2AXV.jpg.webp",
-      "source": "Skillbox",
-      "about": "Unmada Vara: The Pulse of PrāṇaLast time, we stepped into the blessing of madness — into intensity, into letting go, into something raw and real.",
-      "end": "2026-12-31T23:59",
-      "sources": [
-        "Skillbox"
-      ],
-      "links": {
-        "Skillbox": "https://www.skillboxes.com/events/unmada-vara-nye-the-pulse-of-prana-sbxluynw"
-      },
-      "first_seen": "2026-12-13"
-    },
-    {
       "id": "8557428f403f",
       "title": "NYE 2027 Ft Dj Saif // Night Volt",
       "category": "music",
@@ -42119,6 +42245,32 @@
         "District": "https://www.district.in/events/magic-by-the-beach-dec31-2026-buy-tickets"
       },
       "first_seen": "2026-11-30"
+    },
+    {
+      "id": "1ac1c57129e0",
+      "title": "NYE Uplift at the Mills",
+      "category": "music",
+      "genres": [
+        "bollywood",
+        "folk"
+      ],
+      "lang": [],
+      "city": "Pune",
+      "venue": "The Mills",
+      "date": "2026-12-31",
+      "time": "19:30",
+      "price_from": null,
+      "url": "https://www.district.in/events/nye-uplift-at-the-mills-dec31-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M89JG23AJGHE1BA7RDERJ2C3.png",
+      "source": "District",
+      "about": "This NYE 2027, Pune`s Biggest Desi NYE is back again at The Mills with Big Celebration Plan for all \"NYE Uplift 2027\" >1. Music by Team having 11 + Years experience in Punjabi Desi & Bollywood Music2. Live Dhol & Bhangra Performances & Bolliyan3. For all-age segments (Couples, Families & Kids)4. Huge Lavish Buffet spread ,Live Counters & Different Drinks Packages(Refer Food and Drinks Menu in tab..Coming soon ) 5…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/nye-uplift-at-the-mills-dec31-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "2f1448aafb79",
@@ -42960,30 +43112,6 @@
       "first_seen": "2026-12-14"
     },
     {
-      "id": "b29a9d3a3805",
-      "title": "AFRO JUNGLE NYE 2027",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Hyderabad",
-      "venue": "Garage by Kingdome",
-      "date": "2026-12-31",
-      "time": "20:00",
-      "price_from": null,
-      "url": "https://www.skillboxes.com/events/afro-jungle-nye-2027-sbyttlsx",
-      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/MHByMlRFUkE1L0RaSHdFeWtkWFludz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797235064uiuWJWr3eqe4pmgb.jpg.webp",
-      "source": "Skillbox",
-      "about": "GARAGE GOES WILD THIS NYE!Prism Outdoors × Sprion presents AFRO JUNGLE NYE 2027 featuring KAY-VEE!Step into a wild escape with immersive jungle décor, tropical installations, hypnotic",
-      "end": "2026-12-31T23:59",
-      "sources": [
-        "Skillbox"
-      ],
-      "links": {
-        "Skillbox": "https://www.skillboxes.com/events/afro-jungle-nye-2027-sbyttlsx"
-      },
-      "first_seen": "2026-12-14"
-    },
-    {
       "id": "82f90402c59f",
       "title": "New Year's Eve 2027 - Fennys",
       "category": "music",
@@ -43104,6 +43232,30 @@
         "Skillbox": "https://www.skillboxes.com/events/rani-ko-he-nur-goa-s-royale-new-year-2027-sbpvumnp"
       },
       "first_seen": "2026-12-11"
+    },
+    {
+      "id": "b29a9d3a3805",
+      "title": "AFRO JUNGLE NYE 2027",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Hyderabad",
+      "venue": "Garage by Kingdome",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/afro-jungle-nye-2027-sbyttlsx",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/MHByMlRFUkE1L0RaSHdFeWtkWFludz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1797235064uiuWJWr3eqe4pmgb.jpg.webp",
+      "source": "Skillbox",
+      "about": "GARAGE GOES WILD THIS NYE!Prism Outdoors × Sprion presents AFRO JUNGLE NYE 2027 featuring KAY-VEE!Step into a wild escape with immersive jungle décor, tropical installations, hypnotic",
+      "end": "2026-12-31T23:59",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/afro-jungle-nye-2027-sbyttlsx"
+      },
+      "first_seen": "2026-12-14"
     },
     {
       "id": "a9226fb3b1ab",
@@ -43379,6 +43531,30 @@
       "first_seen": "2026-11-29"
     },
     {
+      "id": "6af2b5afb8b8",
+      "title": "NEW YEAR BASH AT MOLECULE IFC",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "Molecule, Gurgaon",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/new-year-bash-at-molecule-ifc-sblwyjrw",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/L3h6ZHJSMU9YTTJYOFFXdjBVVm9ndz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/17968317243XKvcVn9pqdcWuNa.jpg.webp",
+      "source": "Skillbox",
+      "about": "Get ready to welcome 2027 with the biggest New Year celebration at Molecule Gurgaon on 31 December 2026. Experience an unforgettable night filled with electrifying music, energetic dance, spectacular pyro show, sparkling celebrations and a",
+      "end": "2026-12-31T23:55",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/new-year-bash-at-molecule-ifc-sblwyjrw"
+      },
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "191ed14dfaf6",
       "title": "CHAPORA RELOADED — NEW YEAR’S EVE 2027",
       "category": "music",
@@ -43403,30 +43579,6 @@
         "Skillbox": "https://www.skillboxes.com/events/chapora-reloaded-new-years-eve-2027-sbnqnmyn"
       },
       "first_seen": "2026-11-25"
-    },
-    {
-      "id": "6af2b5afb8b8",
-      "title": "NEW YEAR BASH AT MOLECULE IFC",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "Molecule, Gurgaon",
-      "date": "2026-12-31",
-      "time": "20:00",
-      "price_from": null,
-      "url": "https://www.skillboxes.com/events/new-year-bash-at-molecule-ifc-sblwyjrw",
-      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/L3h6ZHJSMU9YTTJYOFFXdjBVVm9ndz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/17968317243XKvcVn9pqdcWuNa.jpg.webp",
-      "source": "Skillbox",
-      "about": "Get ready to welcome 2027 with the biggest New Year celebration at Molecule Gurgaon on 31 December 2026. Experience an unforgettable night filled with electrifying music, energetic dance, spectacular pyro show, sparkling celebrations and a",
-      "end": "2026-12-31T23:55",
-      "sources": [
-        "Skillbox"
-      ],
-      "links": {
-        "Skillbox": "https://www.skillboxes.com/events/new-year-bash-at-molecule-ifc-sblwyjrw"
-      },
-      "first_seen": "2026-12-10"
     },
     {
       "id": "935ffcb025dd",
@@ -43935,6 +44087,29 @@
       "first_seen": "2026-12-11"
     },
     {
+      "id": "03ed6efe5f09",
+      "title": "TAP Sakinaka New Year's Eve 2027",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Mumbai",
+      "venue": "TAP | Times Square, Marol",
+      "date": "2026-12-31",
+      "time": "21:00",
+      "price_from": 500,
+      "url": "https://www.district.in/events/tap-sakinaka-new-years-eve-2027--dec31-2026-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9DF42MDS3KNQ4PCX9NQ27EH.jpg",
+      "source": "District",
+      "about": "Get ready to bid farewell to 2026 and welcome 2027 with an unforgettable celebration at TAP Sakinaka! 🥂✨Step into a night packed with electrifying music, high-energy beats, delicious food, unlimited drinks and incredible party vibes across two exciting floors!Gather your squad, dress to impress and get ready to dance, celebrate and make memories as we count down to a brand-new year. Make your last night of 2026…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/tap-sakinaka-new-years-eve-2027--dec31-2026-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "8f74061e7d5e",
       "title": "New Year's Eve 2026 – Toyroom Club Pune",
       "category": "music",
@@ -44112,6 +44287,30 @@
         "District": "https://www.district.in/events/ekatva-nye-celebration-live-the-night-dec31-2026-buy-tickets"
       },
       "first_seen": "2026-12-14"
+    },
+    {
+      "id": "54eaa3adeaed",
+      "title": "Toast to 2027: A Rooftop Glitter Gala at Basko",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "Basko",
+      "date": "2026-12-31",
+      "time": "21:00",
+      "price_from": null,
+      "url": "https://www.skillboxes.com/events/toast-to-2027-a-rooftop-glitter-gala-at-basko-sbdbjdtg",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/bEFNYlRBV0diTDhmWkVTbk1RQXBrUT09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/179732183323FGxrGQieWkanLN.jpg.webp",
+      "source": "Skillbox",
+      "about": "Ring in the New Year in signature Basko style as we host the Rooftop Glitter Gala to welcome 2027.On Thursday, 31st December, from 9 PM onwards, step into a night made for celebration, with sparkling lights, live acts,",
+      "end": "2026-12-31T23:59",
+      "sources": [
+        "Skillbox"
+      ],
+      "links": {
+        "Skillbox": "https://www.skillboxes.com/events/toast-to-2027-a-rooftop-glitter-gala-at-basko-sbdbjdtg"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "62f4279c0f26",
@@ -44334,29 +44533,6 @@
         "District": "https://www.district.in/events/nye-2027-the-champagne-shot-at-hammerzz-dec31-2026-buy-tickets"
       },
       "first_seen": "2026-11-17"
-    },
-    {
-      "id": "ca953e31d8ee",
-      "title": "Biggest New Year in Pune",
-      "category": "music",
-      "genres": [],
-      "lang": [],
-      "city": "Pune",
-      "venue": "Epitome | The Mills, Bund Garden Road",
-      "date": "2026-12-31",
-      "time": "21:30",
-      "price_from": 500,
-      "url": "https://www.district.in/events/2027-unlocked-biggest-new-year-in-pune-dec31-2026-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M96M31C6GR6Y57MNPF1A5VN6.jpeg",
-      "source": "District",
-      "about": "Get ready to welcome 2027 with Pune’s most spectacular New Year’s Eve celebration at EPITOME PUNE! This New Year’s Eve, unlock an extraordinary night of music, luxury, glamour and unforgettable celebrations.Featuring HRJ, bringing you an electrifying musical experience to keep the energy soaring all night long!WHAT TO EXPECT:SPECIAL MIDNIGHT COUNTDOWN: An electrifying countdown at 12 AM to welcome 2027 in grand…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/2027-unlocked-biggest-new-year-in-pune-dec31-2026-buy-tickets"
-      },
-      "first_seen": "2026-12-13"
     },
     {
       "id": "f40dbd7bc9ef",
@@ -45817,28 +45993,23 @@
         "comedy-regional"
       ],
       "lang": [
-        "other",
-        "hindi"
+        "other"
       ],
       "city": "Hyderabad",
       "venue": "The comedy Theatre - Hyderabad",
       "date": "2027-01-02",
       "time": "20:00",
-      "price_from": 499,
+      "price_from": null,
       "url": "https://www.district.in/events/marwadi-dreams-standup-comedy-by-mayank-parakh-sep12-2026-buy-tickets",
       "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M0WWGWCZGKCJRD97HVV44H72.jpg",
       "source": "District",
       "about": "HiThis show is something special! It follows a Marwadi boy from a business family who had the guts to chase his dreams in the film industry, and now he is making waves as an actor and stand-up comedian. Get ready for some fresh and untold stories about his journey and the ups and downs he faced to achieve his dreams.Meet Mayank Parakh, an actor and stand-up comic from Chhattisgarh. He started his career with L&T Hyd…",
       "sources": [
-        "District",
-        "BookMyShow"
+        "District"
       ],
       "links": {
-        "District": "https://www.district.in/events/marwadi-dreams-standup-comedy-by-mayank-parakh-sep12-2026-buy-tickets",
-        "BookMyShow": "https://in.bookmyshow.com/events/marwadi-dreams-standup-comedy-by-mayank-parakh/ET00418076"
+        "District": "https://www.district.in/events/marwadi-dreams-standup-comedy-by-mayank-parakh-sep12-2026-buy-tickets"
       },
-      "end": "2027-01-02T21:15",
-      "on_sale": "2024-10-31T16:13",
       "first_seen": "2026-12-15"
     },
     {
@@ -46431,6 +46602,29 @@
       }
     },
     {
+      "id": "11aa57e5d96f",
+      "title": "TOMAR SUR SHUNAYE",
+      "category": "music",
+      "genres": [],
+      "lang": [],
+      "city": "Kolkata",
+      "venue": "Kala Mandir",
+      "date": "2027-01-03",
+      "time": "18:30",
+      "price_from": 500,
+      "url": "https://www.district.in/events/tomar-sur-shunaye-jan3-2027-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M6V7P66GFR7X9S1AN3513Y8T.jpg",
+      "source": "District",
+      "about": "\"TOMAR SUR SHUNAYE\" -~~Experience an enchanting evening of Rabindra Sangeet with Padma Shri Rezwana Choudhury Bannya, one of the most celebrated exponents of Tagore's music. This exclusive solo recital promises a soulful musical journey through the timeless compositions of Rabindranath Tagore, celebrating the beauty, depth and eternal appeal of his songs.",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/tomar-sur-shunaye-jan3-2027-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "d22030df4edd",
       "title": "Akvarious Productions' STUCK",
       "category": "theatre",
@@ -46875,6 +47069,31 @@
       "links": {
         "BookMyShow Plays": "https://in.bookmyshow.com/plays/rajadhiraaj-yatra-krishna-leela-aapke-dwar/ET00473116"
       }
+    },
+    {
+      "id": "82bdda254e4b",
+      "title": "A Woman Alone",
+      "category": "theatre",
+      "genres": [
+        "comedy-play"
+      ],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "Studio Safdar",
+      "date": "2027-01-06",
+      "time": "20:00",
+      "price_from": 250,
+      "url": "https://www.district.in/events/a-woman-alone-jan6-2027-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9ATW2GTNVRZDN7DF2HDRTF4.jpeg",
+      "source": "District",
+      "about": "A powerful, dark comedy about a housewife locked inside her own home, juggling a jealous husband, a nosy neighbour, and her own desperate desire for freedom. Funny, raw, and painfully real.",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/a-woman-alone-jan6-2027-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "1cdc1dce36cb",
@@ -47564,38 +47783,6 @@
       "first_seen": "2026-11-17"
     },
     {
-      "id": "12f9e19157ea",
-      "title": "Let Your Stories Meet Mine – A Stand Up Comedy Show",
-      "category": "comedy",
-      "genres": [
-        "standup"
-      ],
-      "lang": [
-        "english",
-        "hindi"
-      ],
-      "city": "Bengaluru",
-      "venue": "The Comedy Theatre - Indiranagar, Bangalore",
-      "date": "2027-01-08",
-      "time": "21:00",
-      "price_from": 799,
-      "url": "https://www.district.in/events/ultimate-roast-by-nishant-tanwar-aug31-2025-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01KY2CWD6M9G19JY1JPFVGMR5E.png",
-      "source": "District",
-      "about": "You have seen him on Latent and Reaction videos.Let Your Stories Meet Mine is Nishant Tanwars completely unpredictable and highly interactive stand-up experience where your stories, experiences, opinions and personalities become part of the show.Come with your friends. Bring your stories. Be ready to talk, laugh, get called out and maybe even discover that your life is funnier than you thought.Because this is not…",
-      "sources": [
-        "District",
-        "BookMyShow"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/ultimate-roast-by-nishant-tanwar-aug31-2025-buy-tickets",
-        "BookMyShow": "https://in.bookmyshow.com/events/the-sanskari-roast-show-by-nishant-tanwar/ET00437982"
-      },
-      "end": "2027-01-08T22:30",
-      "on_sale": "2025-03-12T20:53",
-      "first_seen": "2026-12-15"
-    },
-    {
       "id": "4e2cdb226a76",
       "title": "Laxmikant Pyarelal (Live Musical Night)",
       "category": "music",
@@ -47678,6 +47865,37 @@
       "links": {
         "BookMyShow": "https://in.bookmyshow.com/events/aamer-peeran-on-tour/ET00514732"
       }
+    },
+    {
+      "id": "cbd0b2b5b494",
+      "title": "Rajat Chauhan Live",
+      "category": "comedy",
+      "genres": [
+        "standup"
+      ],
+      "lang": [
+        "hindi"
+      ],
+      "city": "Bengaluru",
+      "venue": "The Comedy Theatre - Indiranagar, Bangalore",
+      "date": "2027-01-09",
+      "time": "",
+      "price_from": 499,
+      "url": "https://www.district.in/events/rajat-chauhan-live-aug22-2025-buy-tickets",
+      "image": "https://cdn.district.in/events/cd-media/image/upload/v1753370033/exx1jbznwviqipko1kfz.png",
+      "source": "District",
+      "about": "Rajat Chauhan, Delhi based comedian with 1 million subscribers, 65+ millions on YouTube is coming to tickle your funny bones at The Comedy Theatre Club: Indiranagar!Engineer by education, he started following his real passion after completing 7 years in corporate world and now has been regular in this new age Standup Comedy scene for around 6 years. He is regaling audiences with his brand of observational humor…",
+      "sources": [
+        "District",
+        "BookMyShow"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/rajat-chauhan-live-aug22-2025-buy-tickets",
+        "BookMyShow": "https://in.bookmyshow.com/events/rajat-chauhan-live/ET00336410"
+      },
+      "end": "2027-01-09T23:00",
+      "on_sale": "2022-08-04T16:05",
+      "first_seen": "2026-12-15"
     },
     {
       "id": "e8fb343a403b",
@@ -48959,36 +49177,6 @@
       }
     },
     {
-      "id": "9110d2eb8537",
-      "title": "Rajat Chauhan live",
-      "category": "comedy",
-      "genres": [
-        "standup",
-        "comedy-hindi"
-      ],
-      "lang": [
-        "hindi"
-      ],
-      "city": "Bengaluru",
-      "venue": "The Comedy Theatre, Indiranagar: Bengaluru",
-      "date": "2027-01-09",
-      "time": "21:00",
-      "price_from": 499,
-      "url": "https://in.bookmyshow.com/events/rajat-chauhan-live/ET00336410",
-      "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-rajat-chauhan-live-0-2025-1-17-t-15-3-22.jpg",
-      "source": "BookMyShow",
-      "about": "Rajat Chauhan, Delhi based comedian with 1 million subscribers, 65+ millions on YouTube is coming to tickle your funny bones at The Comedy Theatre Club: Gurgaon ! Engineer by education, he started following his real passion after completing 7 years in corporate world and now has been regular in this new age Standup Comedy scene for around 6 years. He is regaling audiences with his brand of observational humor based…",
-      "end": "2027-01-09T23:00",
-      "on_sale": "2022-08-04T16:05",
-      "first_seen": "2026-12-14",
-      "sources": [
-        "BookMyShow"
-      ],
-      "links": {
-        "BookMyShow": "https://in.bookmyshow.com/events/rajat-chauhan-live/ET00336410"
-      }
-    },
-    {
       "id": "daf045d6ee15",
       "title": "‘The Shams Live’",
       "category": "theatre",
@@ -49035,6 +49223,31 @@
         "District": "https://www.district.in/events/bgre-powai-run-2027-buy-tickets"
       },
       "first_seen": "2026-11-27"
+    },
+    {
+      "id": "fd6226ac0866",
+      "title": "I-Run Goa Marathon 2027",
+      "category": "sports",
+      "genres": [
+        "running"
+      ],
+      "lang": [],
+      "city": "Goa",
+      "venue": "Goa University",
+      "date": "2027-01-10",
+      "time": "04:30",
+      "price_from": null,
+      "url": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M6TBYAGAV9Z2E66H68RK6BAE.png",
+      "source": "District",
+      "about": "Get ready to experience the spirit of running, fitness, community and celebration at the 8th Edition of I-Run Goa Marathon 2027, happening on 10th January 2027 in the beautiful state of Goa!I-Run Goa Marathon is more than just a race; it is a celebration of endurance, determination and the power of coming together for a cause. Bringing together 3,000+ runners from across India and beyond, the event welcomes…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "ce203faee7a6",
@@ -50389,7 +50602,7 @@
       "venue": "Aiwan-e-Ghalib Auditorium",
       "date": "2027-01-10",
       "time": "19:30",
-      "price_from": 499,
+      "price_from": null,
       "url": "https://www.district.in/events/ghar-ka-bedi-lanka-dhaaye-by-rakesh-bedi-jan10-2027-buy-tickets",
       "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M7SKMARWA8MGBQM8CA6D1N5B.png",
       "source": "District",
@@ -50641,6 +50854,33 @@
       "links": {
         "BookMyShow Sports": "https://in.bookmyshow.com/sports/morning-bicycle-tour/ET00521221"
       }
+    },
+    {
+      "id": "605e5defa1fc",
+      "title": "Rediscover Your Voice With Shernaz Patel",
+      "category": "theatre",
+      "genres": [
+        "theatre-english"
+      ],
+      "lang": [
+        "english"
+      ],
+      "city": "Mumbai",
+      "venue": "The Studio Theatre",
+      "date": "2027-01-11",
+      "time": "09:30",
+      "price_from": null,
+      "url": "https://www.nmacc.com/performing-arts/rediscover-your-voice-with-shernaz-patel/",
+      "image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+      "source": "NMACC",
+      "about": "Showtime 09:30 Duration 3 h 30 mins per day Venue Highlights Wheelchair accessible venue Suitable for ages 16+ Workshop Overview Your voice is one of your most powerful instruments. How you say something can be as important as the words themselves. Led by acclaimed actor Shernaz Patel, this workshop uses practical exercises and techniques to help participants unlock the full potential of their voice and express…",
+      "sources": [
+        "NMACC"
+      ],
+      "links": {
+        "NMACC": "https://www.nmacc.com/performing-arts/rediscover-your-voice-with-shernaz-patel/"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "5ff6ea14231f",
@@ -51687,31 +51927,6 @@
       }
     },
     {
-      "id": "d0ca824a2274",
-      "title": "CredFin PlayAll Open – Badminton Season 1 – Adults",
-      "category": "sports",
-      "genres": [
-        "racquet"
-      ],
-      "lang": [],
-      "city": "Delhi",
-      "venue": "Sri chaitanya Future Pathways Global School",
-      "date": "2027-01-16",
-      "time": "09:00",
-      "price_from": null,
-      "url": "https://www.district.in/events/credfin-playall-open-badminton-championship-season-1-adults-jan16-2027-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9FEYF8BZ1CNZSNM8K7WH6Z5.jpg",
-      "source": "District",
-      "about": "₹55,000 in cash prizes across 7 adult categories, as part of the ₹2,50,000 CredFin PlayAll Open prize pool.CredFin PlayAll Open Badminton Championship Season 1 opens PlayAll Gurgaon 64, our new venue in Sector 64, Gurugram, with a full day of competitive adult badminton on indoor courts. Every category starts with a league stage, so each pair and player gets more than one match before the knockouts decide the…",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/credfin-playall-open-badminton-championship-season-1-adults-jan16-2027-buy-tickets"
-      },
-      "first_seen": "2026-12-11"
-    },
-    {
       "id": "476f294f43e5",
       "title": "CredFin PlayAll Open – Badminton Season 1 – Juniors",
       "category": "sports",
@@ -51733,6 +51948,31 @@
       ],
       "links": {
         "District": "https://www.district.in/events/credfin-playall-open-badminton-championship-season-1-jan17-2027-buy-tickets"
+      },
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "d0ca824a2274",
+      "title": "CredFin PlayAll Open – Badminton Season 1 – Adults",
+      "category": "sports",
+      "genres": [
+        "racquet"
+      ],
+      "lang": [],
+      "city": "Delhi",
+      "venue": "Sri chaitanya Future Pathways Global School",
+      "date": "2027-01-16",
+      "time": "09:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/credfin-playall-open-badminton-championship-season-1-adults-jan16-2027-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9FEYF8BZ1CNZSNM8K7WH6Z5.jpg",
+      "source": "District",
+      "about": "₹55,000 in cash prizes across 7 adult categories, as part of the ₹2,50,000 CredFin PlayAll Open prize pool.CredFin PlayAll Open Badminton Championship Season 1 opens PlayAll Gurgaon 64, our new venue in Sector 64, Gurugram, with a full day of competitive adult badminton on indoor courts. Every category starts with a league stage, so each pair and player gets more than one match before the knockouts decide the…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/credfin-playall-open-badminton-championship-season-1-adults-jan16-2027-buy-tickets"
       },
       "first_seen": "2026-12-11"
     },
@@ -53345,9 +53585,12 @@
       "time": "18:00",
       "price_from": 399,
       "url": "https://www.district.in/events/the-narcissist-standup-comedy-show-jan17-2027-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M84H1RHMXPP3A8JTQ5K4M6VG.jpg",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M84H18DTR9CDBJ0FFT4Z5VKE.jpg",
       "source": "District",
       "about": "Aayush Thapliyal is a stand-up comedian known for blending sharp observation with philosophical chaos. With the mind of a thinker and the timing of a seasoned comic, he turns everyday confusion, relationships, travel disasters, and modern narcissism into laugh out loud revelations.His humor feels personal, intelligent, and unexpectedly relatable, like therapy, but cheaper and funnier.",
+      "end": "2027-01-17T19:15",
+      "on_sale": "2026-11-25T11:25",
+      "organizer": "Gigs Live Entertainment Private Limited",
       "sources": [
         "District"
       ],
@@ -53970,6 +54213,31 @@
         "NMACC": "https://www.nmacc.com/performing-arts/chicago/"
       },
       "first_seen": "2026-09-23"
+    },
+    {
+      "id": "35f1b9fd2181",
+      "title": "Mercedes-Benz Indian Padel Tour – City Open Bengaluru 3.0",
+      "category": "sports",
+      "genres": [
+        "racquet"
+      ],
+      "lang": [],
+      "city": "Bengaluru",
+      "venue": "7Padel | Depot18",
+      "date": "2027-01-21",
+      "time": "07:00",
+      "price_from": null,
+      "url": "https://www.district.in/events/mercedesbenz-indian-padel-tour-city-open-bengaluru-30-jan21-2027-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M9W49KGP95MRQPNPRZA9TX97.jpg",
+      "source": "District",
+      "about": "The Mercedes-Benz Indian Padel Tour is back in Bengaluru with City Open Bengaluru 3.0, bringing another exciting chapter of competitive padel to the city. This edition promises an action-packed tournament, bringing together players from across the country for a weekend of high-intensity matches and a chance to finish the season on a high.Why You Shouldn’t Miss It:- Cash Prize Pool of ₹2 Lakhs* across categories…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/mercedesbenz-indian-padel-tour-city-open-bengaluru-30-jan21-2027-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "60324944833f",
@@ -55593,9 +55861,9 @@
       "venue": "Dr.C Ashwath Kala Bhavana, Auditorium",
       "date": "2027-01-24",
       "time": "11:00",
-      "price_from": null,
+      "price_from": 300,
       "url": "https://www.district.in/events/swadarshan-a-unique-spiritual-gathering-jan24-2027-buy-tickets",
-      "image": null,
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M86Y7JCDC8ABQZFY40QQZTS3.png",
       "source": "District",
       "about": "Swadarshan invites you to experience a morning of uplifting music, timeless wisdom, meditation and inner exploration, hosted by Utsav Kirtan and Satsang with Maitreya. A beautiful coming together of the bliss of Bhakti, the science of Yoga and the wisdom of Zen.UTSAV KIRTAN11:00 AM - 11:35 AMBegin the morning with Utsav Kirtan, an international ensemble of seven artists from five countries.Through contemporary…",
       "sources": [
@@ -57433,13 +57701,13 @@
       "source": "Skillbox",
       "about": "Conservation.Music.Adventure . A 5 day gala of carnival with two days of Music Featuring the Era defining Vengaboys. More artist linup to be Announced soon",
       "end": "2027-01-31T23:59",
+      "first_seen": "2026-12-13",
       "sources": [
         "Skillbox"
       ],
       "links": {
         "Skillbox": "https://www.skillboxes.com/events/partung-carnival-sbgyxivs"
-      },
-      "first_seen": "2026-12-13"
+      }
     },
     {
       "id": "385752a8dade",
@@ -57528,6 +57796,31 @@
       "links": {
         "BookMyShow": "https://in.bookmyshow.com/events/krishh-mania-live-in-concert/ET00517960"
       }
+    },
+    {
+      "id": "dfca8b8b3dc0",
+      "title": "Akshay Srivastava Live – Standup Comedy",
+      "category": "comedy",
+      "genres": [
+        "standup"
+      ],
+      "lang": [],
+      "city": "Kolkata",
+      "venue": "Laughing Hyena Comedy Club",
+      "date": "2027-01-30",
+      "time": "19:00",
+      "price_from": 299,
+      "url": "https://www.district.in/events/akshay-srivastava-live-standup-comedy-kolkata-jan30-2027-buy-tickets",
+      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_vertical/01M7XAZP6HXMWCX5AE7C3622K0.png",
+      "source": "District",
+      "about": "After his latest video MANIFESTATION and his first YouTube special Quiggy – The Delivery App, followed by Jet Spray, School Bunk Part 1, SHADI KARLO and SAFAR, Akshay Srivastava is bringing you more shows than you thought. Come be a part of a night called Akshay Srivastava Live, and dive into stories we've all lived through. Be it the school bunk, the relationship that flunked, or the chaos of everyday life, you…",
+      "sources": [
+        "District"
+      ],
+      "links": {
+        "District": "https://www.district.in/events/akshay-srivastava-live-standup-comedy-kolkata-jan30-2027-buy-tickets"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "8166052a8e95",
@@ -57656,34 +57949,6 @@
         "District": "https://www.district.in/events/jimmy-carr-laughs-funny-india-tour-mumbai-ncpa-2027-buy-tickets"
       },
       "first_seen": "2026-11-07"
-    },
-    {
-      "id": "3c071e207919",
-      "title": "Akshay Srivastava Live – Standup Comedy",
-      "category": "comedy",
-      "genres": [
-        "standup"
-      ],
-      "lang": [],
-      "city": "Kolkata",
-      "venue": "Laughing Hyena Comedy Club",
-      "date": "2027-01-30",
-      "time": "19:00",
-      "price_from": 299,
-      "url": "https://www.district.in/events/akshay-srivastava-live-standup-comedy-kolkata-jan30-2027-buy-tickets",
-      "image": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M7XAZJ9RRHCJXZX3WTWMJ8DF.png",
-      "source": "District",
-      "about": "After his latest video MANIFESTATION and his first YouTube special Quiggy – The Delivery App, followed by Jet Spray, School Bunk Part 1, SHADI KARLO and SAFAR, Akshay Srivastava is bringing you more shows than you thought. Come be a part of a night called Akshay Srivastava Live, and dive into stories we've all lived through. Be it the school bunk, the relationship that flunked, or the chaos of everyday life, you…",
-      "end": "2027-01-30T20:45",
-      "on_sale": "2026-11-21T17:43",
-      "organizer": "Akshay Srivastava",
-      "sources": [
-        "District"
-      ],
-      "links": {
-        "District": "https://www.district.in/events/akshay-srivastava-live-standup-comedy-kolkata-jan30-2027-buy-tickets"
-      },
-      "first_seen": "2026-12-15"
     },
     {
       "id": "4108392b40f0",
