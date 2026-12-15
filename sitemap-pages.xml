@@ -52,6 +52,7 @@
 <url><loc>https://gigsnshows.com/bengaluru/this-weekend/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/bengaluru/today/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/bengaluru/tomorrow/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://gigsnshows.com/bengaluru/venue/big-pitcher/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/bengaluru/venue/budbee-restobar-104/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/bengaluru/venue/comedy-square/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/bengaluru/venue/dnd-the-venue/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
@@ -129,6 +130,7 @@
 <url><loc>https://gigsnshows.com/dehradun/music/december-2026/</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/dehradun/music/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/dehradun/new-years-eve/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
+<url><loc>https://gigsnshows.com/dehradun/theatre/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/dehradun/this-weekend/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/dehradun/venue/playboy-beer-garden/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/christmas/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
@@ -165,6 +167,7 @@
 <url><loc>https://gigsnshows.com/delhi/venue/room-xo-gurgaon/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/shri-ram-centre-for-performing-arts/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/somewhere-restaurant-bar/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+<url><loc>https://gigsnshows.com/delhi/venue/studio-xo-noida/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/studio-xo/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/talkatora-indoor-stadium/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/delhi/venue/the-comedy-theatre-hauz-khass-village/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
@@ -223,6 +226,7 @@
 <url><loc>https://gigsnshows.com/hyderabad/stand-up/december-2026/</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/hyderabad/stand-up/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/hyderabad/stand-up/january-2027/</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
+<url><loc>https://gigsnshows.com/hyderabad/theatre/december-2026/</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/hyderabad/theatre/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/hyderabad/theatre/january-2027/</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/hyderabad/this-weekend/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
@@ -239,8 +243,8 @@
 <url><loc>https://gigsnshows.com/indore/music/december-2026/</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/indore/music/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/indore/new-years-eve/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
-<url><loc>https://gigsnshows.com/indore/stand-up/december-2026/</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
 <url><loc>https://gigsnshows.com/indore/stand-up/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/indore/theatre/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/indore/this-weekend/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/indore/venue/off-the-clock/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/insights/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
@@ -303,9 +307,9 @@
 <url><loc>https://gigsnshows.com/kolkata/venue/aquatica-ground/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/kolkata/venue/biswa-bangla-convention-centre/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/kolkata/venue/gd-birla-sabhaghar/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
-<url><loc>https://gigsnshows.com/kolkata/venue/kala-kunj-auditorium/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/kolkata/venue/kala-mandir/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/kolkata/venue/kolkata-centre-for-creativity/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://gigsnshows.com/kolkata/venue/laughing-hyena-comedy-club/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/kolkata/venue/reality/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/kolkata/venue/the-urban-theatre-project/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/lucknow/december-2026/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
@@ -362,7 +366,6 @@
 <url><loc>https://gigsnshows.com/mumbai/venue/godrej-mangroves-area/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/high-note/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/ink-a-laugh-comedy-club/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-<url><loc>https://gigsnshows.com/mumbai/venue/jamshed-bhabha-theatre/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/jio-world-garden/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/khar-comedy-club/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/mumbai/venue/level-1-art-house/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
@@ -433,9 +436,11 @@
 <url><loc>https://gigsnshows.com/pune/venue/ram-krishna-more-auditorium/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/pune/venue/toyroom/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
 <url><loc>https://gigsnshows.com/pune/venue/yashwantrao-chavan-natyagruha/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://gigsnshows.com/raipur/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/ranchi/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shillong/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/shillong/music/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+<url><loc>https://gigsnshows.com/shillong/this-weekend/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
 <url><loc>https://gigsnshows.com/surat/december-2026/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/surat/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://gigsnshows.com/surat/music/december-2026/</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
