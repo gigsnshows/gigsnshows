@@ -260,7 +260,7 @@ def guess_category(text, fallback=None):
 
 
 # Some sources file every concert under their "performances" (theatre) list; a title that plainly says concert, band, DJ or unplugged is music.
-_STRONG_MUSIC = re.compile(r"\b(concert|unplugged|band|dj|jazz|sufi|ghazal|qawwali|orchestra|symphony|symphonic|philharmonic|live music|tribute|bhajans?|kirtan)\b", re.I)
+_STRONG_MUSIC = re.compile(r"\b(concert|unplugged|band|dj|jazz|sufi|ghazal|qawwali|orchestra|symphony|symphonic|philharmonic|live music|tribute|bhajans?|kirtan|live (?:in|at|from))\b", re.I)   # "<artist> Live in Mumbai" is how NMACC titles a band's show (Agam, Dec 2026)
 _THEATRE_WORDS = re.compile(r"\b(play|drama|theatre|theater|natak|nataka|ramleela|ramlila|dance|monologue|dastangoi|storytelling|theatrical)\b", re.I)
 
 

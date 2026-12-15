@@ -566,3 +566,9 @@ def test_render_fallback_reuses_pages_it_has_read_so_new_ones_get_the_slots(tmp_
     parsers._visited.clear(); loads.clear()
     second = parsers.parse_detail_pages("", "https://www.nmacc.com/calendar/", src, {"city": "Mumbai"})
     assert loads == [links[2]] and len(second) == 3      # the two already read are reused; the third gets a slot
+
+
+def test_live_in_title_is_music_not_theatre():
+    from scrapers.base import fix_category
+    assert fix_category({"category": "theatre", "title": "Agam Live In Mumbai"})["category"] == "music"
+    assert fix_category({"category": "theatre", "title": "Hamlet Live in Concert Theatre Play"})["category"] == "theatre"
