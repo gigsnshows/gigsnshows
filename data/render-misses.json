@@ -557,6 +557,29 @@
 ],
 "t": "2026-12-15"
 },
+"https://www.nmacc.com/performing-arts/jakob-bansch-quartet/": {
+"e": [
+{
+"about": "Showtime 19:30 Duration 1 h 30 mins Venue Highlights Wheelchair accessible venue Suitable for ages 7+ German trumpeter and composer Jakob B\u00e4nsch leads his quartet in a dialogue between contemporary jazz and European classical influences, marked by virtuoso playing and the chemistry of four accomplished musicians. Contemporary jazz, European classical music and the impressionist tradition shape the sound of German\u2026",
+"category": "theatre",
+"city": "Mumbai",
+"date": "2027-01-21",
+"genres": [
+"musical"
+],
+"id": "3ce7ecfa73a3",
+"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+"lang": [],
+"price_from": null,
+"source": "NMACC",
+"time": "19:30",
+"title": "Jakob Bansch Quartet",
+"url": "https://www.nmacc.com/performing-arts/jakob-bansch-quartet/",
+"venue": "The Cube"
+}
+],
+"t": "2026-12-17"
+},
 "https://www.nmacc.com/performing-arts/kahaniyan-sunata-hoon/": {
 "e": [
 {
@@ -710,6 +733,33 @@
 }
 ],
 "t": "2026-12-15"
+},
+"https://www.nmacc.com/performing-arts/model-town-deewane/": {
+"e": [
+{
+"about": "Showtime 20:00 Duration 1 h 20 mins Venue Highlights Wheelchair accessible venue Suitable for ages 12+ National Film Award-winning actor Pankaj Tripathi brings Harishankar Parsai\u2019s biting wit to the stage in a musical satire on love, status and social pretensions, where laughter gives way to heartbreak. In the bustle of Model Town, five eccentric admirers pin their desires, delusions and dreams on Kavya, a young\u2026",
+"category": "theatre",
+"city": "Mumbai",
+"date": "2027-01-22",
+"genres": [
+"drama",
+"musical",
+"theatre-hindi"
+],
+"id": "662616d040d3",
+"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+"lang": [
+"hindi"
+],
+"price_from": null,
+"source": "NMACC",
+"time": "20:00",
+"title": "Model Town Deewane",
+"url": "https://www.nmacc.com/performing-arts/model-town-deewane/",
+"venue": "The Studio Theatre"
+}
+],
+"t": "2026-12-17"
 },
 "https://www.nmacc.com/performing-arts/myth-history-and-the-lotus/": {
 "e": [
