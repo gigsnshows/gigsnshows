@@ -557,6 +557,32 @@
 ],
 "t": "2026-12-15"
 },
+"https://www.nmacc.com/performing-arts/jaane-do-by-arjan-singh/": {
+"e": [
+{
+"about": "Showtime 18:30 Duration 1 h 30 mins Venue Highlights Wheelchair accessible venue Suitable for ages 10+ Singer-songwriter Arjan Singh opens his songbook and his heart, sharing the memories that have shaped his music in a reflection on growing up, finding one's way and moving on. Some things we carry with us, others, we learn to let go. For singer-songwriter Arjan Singh, these include childhood memories, friendships\u2026",
+"category": "theatre",
+"city": "Mumbai",
+"date": "2027-01-24",
+"genres": [
+"storytelling",
+"theatre-hindi"
+],
+"id": "901c8c0b2c5f",
+"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+"lang": [
+"hindi"
+],
+"price_from": null,
+"source": "NMACC",
+"time": "18:30",
+"title": "Jaane Do By Arjan Singh",
+"url": "https://www.nmacc.com/performing-arts/jaane-do-by-arjan-singh/",
+"venue": "The Cube"
+}
+],
+"t": "2026-12-17"
+},
 "https://www.nmacc.com/performing-arts/jakob-bansch-quartet/": {
 "e": [
 {
@@ -994,6 +1020,33 @@
 }
 ],
 "t": "2026-12-15"
+},
+"https://www.nmacc.com/performing-arts/sonam-kalra-and-the-sufi-gospel-project/": {
+"e": [
+{
+"about": "Showtime 20:00 Duration 1 h 30 mins Venue Highlights Wheelchair accessible venue Suitable for ages 5+ From Kabir\u2019s verses to Amazing Grace, singer-songwriter and composer Sonam Kalra and her ensemble find the notes that unite different voices of faith. Poetry, prayer and music find a common language in \u2018Sonam Kalra & The Sufi Gospel Project\u2019. Indian classical sounds blend with traditional Western gospel, while\u2026",
+"category": "theatre",
+"city": "Mumbai",
+"date": "2027-01-21",
+"genres": [
+"musical",
+"storytelling",
+"theatre-regional"
+],
+"id": "01b1d59672fa",
+"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+"lang": [
+"other"
+],
+"price_from": null,
+"source": "NMACC",
+"time": "20:00",
+"title": "Sonam Kalra And The Sufi Gospel Project",
+"url": "https://www.nmacc.com/performing-arts/sonam-kalra-and-the-sufi-gospel-project/",
+"venue": "The Studio Theatre"
+}
+],
+"t": "2026-12-17"
 },
 "https://www.nmacc.com/performing-arts/sound-healing-by-paayal-lal/": {
 "e": [
