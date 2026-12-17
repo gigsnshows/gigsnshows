@@ -1,7 +1,7 @@
 {
  "coverage": {
   "BookMyShow": {
-   "at": "2026-12-16T09:55:27Z",
+   "at": "2026-12-17T06:02:59Z",
    "listed": 6197,
    "unread": 0,
    "watched_unread": 0
@@ -16,12 +16,11 @@
  "sources": {
   "BookMyShow": {
    "by": "proxy",
-   "count": 561,
+   "count": 567,
    "failed_cities": [],
-   "last_ok": "2026-12-17T02:27:45Z",
-   "last_run": "2026-12-17T02:27:45Z",
+   "last_ok": "2026-12-17T06:02:59Z",
+   "last_run": "2026-12-17T06:02:59Z",
    "recent": [
-    663,
     606,
     593,
     703,
@@ -34,21 +33,23 @@
     530,
     537,
     550,
-    561
+    561,
+    567
    ]
   },
   "BookMyShow Plays": {
    "by": "proxy",
-   "count": 224,
+   "count": 201,
    "failed_cities": [
     "Bhopal",
     "Goa",
-    "Jaipur"
+    "Hyderabad",
+    "Kolkata",
+    "Pune"
    ],
-   "last_ok": "2026-12-17T02:27:45Z",
-   "last_run": "2026-12-17T02:27:45Z",
+   "last_ok": "2026-12-17T06:02:59Z",
+   "last_run": "2026-12-17T06:02:59Z",
    "recent": [
-    283,
     187,
     154,
     0,
@@ -61,24 +62,20 @@
     127,
     238,
     263,
-    224
+    224,
+    201
    ]
   },
   "BookMyShow Sports": {
    "by": "proxy",
-   "count": 80,
+   "count": 120,
    "failed_cities": [
-    "Ahmedabad",
-    "Bengaluru",
     "Chandigarh",
-    "Goa",
-    "Jaipur",
-    "Pune"
+    "Goa"
    ],
-   "last_ok": "2026-12-17T02:27:45Z",
-   "last_run": "2026-12-17T02:27:45Z",
+   "last_ok": "2026-12-17T06:02:59Z",
+   "last_run": "2026-12-17T06:02:59Z",
    "recent": [
-    101,
     39,
     65,
     0,
@@ -91,7 +88,8 @@
     93,
     123,
     92,
-    80
+    80,
+    120
    ]
   },
   "District": {
@@ -305,10 +303,9 @@
   }
  },
  "total": {
-  "at": "2026-12-17T05:02:36Z",
-  "count": 2540,
+  "at": "2026-12-17T06:02:59Z",
+  "count": 2560,
   "recent": [
-   2409,
    2443,
    2458,
    2514,
@@ -327,8 +324,9 @@
    2510,
    2528,
    2425,
-   2540
+   2540,
+   2560
   ]
  },
- "updated_at": "2026-12-17T05:02:36Z"
+ "updated_at": "2026-12-17T06:02:59Z"
 }
