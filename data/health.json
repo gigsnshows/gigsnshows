@@ -1,9 +1,9 @@
 {
  "coverage": {
   "BookMyShow": {
-   "at": "2026-12-17T09:54:24Z",
-   "listed": 6197,
-   "unread": 0,
+   "at": "2026-12-18T03:58:40Z",
+   "listed": 7329,
+   "unread": 369,
    "watched_unread": 0
   },
   "District": {
@@ -16,12 +16,11 @@
  "sources": {
   "BookMyShow": {
    "by": "proxy",
-   "count": 566,
+   "count": 885,
    "failed_cities": [],
-   "last_ok": "2026-12-17T09:54:24Z",
-   "last_run": "2026-12-17T09:54:24Z",
+   "last_ok": "2026-12-18T03:58:40Z",
+   "last_run": "2026-12-18T03:58:40Z",
    "recent": [
-    593,
     703,
     562,
     612,
@@ -34,21 +33,24 @@
     550,
     561,
     567,
-    566
+    566,
+    885
    ]
   },
   "BookMyShow Plays": {
    "by": "proxy",
-   "count": 266,
+   "count": 162,
    "failed_cities": [
+    "Bengaluru",
     "Bhopal",
+    "Delhi",
     "Goa",
-    "Jaipur"
+    "Hyderabad",
+    "Pune"
    ],
-   "last_ok": "2026-12-17T09:54:24Z",
-   "last_run": "2026-12-17T09:54:24Z",
+   "last_ok": "2026-12-18T03:58:40Z",
+   "last_run": "2026-12-18T03:58:40Z",
    "recent": [
-    154,
     0,
     233,
     259,
@@ -61,20 +63,27 @@
     263,
     224,
     201,
-    266
+    266,
+    162
    ]
   },
   "BookMyShow Sports": {
    "by": "proxy",
-   "count": 121,
+   "count": 72,
    "failed_cities": [
+    "Ahmedabad",
+    "Bengaluru",
+    "Bhopal",
     "Chandigarh",
-    "Goa"
+    "Delhi",
+    "Goa",
+    "Jaipur",
+    "Kolkata",
+    "Pune"
    ],
-   "last_ok": "2026-12-17T09:54:24Z",
-   "last_run": "2026-12-17T09:54:24Z",
+   "last_ok": "2026-12-18T03:58:40Z",
+   "last_run": "2026-12-18T03:58:40Z",
    "recent": [
-    65,
     0,
     51,
     92,
@@ -87,7 +96,8 @@
     92,
     80,
     120,
-    121
+    121,
+    72
    ]
   },
   "District": {
@@ -301,10 +311,9 @@
   }
  },
  "total": {
-  "at": "2026-12-17T12:54:55Z",
-  "count": 2623,
+  "at": "2026-12-18T03:58:40Z",
+  "count": 2781,
   "recent": [
-   2390,
    2428,
    2458,
    2466,
@@ -323,8 +332,9 @@
    2560,
    2578,
    2604,
-   2623
+   2623,
+   2781
   ]
  },
- "updated_at": "2026-12-17T12:54:55Z"
+ "updated_at": "2026-12-18T03:58:40Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T11:50:45+00:00",
+ "updated_at": "2026-12-18T02:02:11+00:00",
  "movies": [
   {
    "id": "ahmedabad-avengersdoomsday",
@@ -7375,7 +7375,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-17",
     "shows": 34,
@@ -7502,7 +7502,7 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-17",
     "shows": 1,
@@ -9744,7 +9744,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "image": "https://cdn.district.in/movies-assets/images/cinema/avenger-%20(1)-3e6ab470-d6ae-11f1-9d08-63dbb7fa7e8c.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/1_Cover-d2912bb0-8452-11f1-a030-59d1336c1fd2-d06f0c90-986a-11f1-8ee9-0b5ba3df6063.jpg",
    "formats": [
@@ -9781,7 +9781,7 @@
     "District": "https://www.district.in/movies/dune-part-three-movie-tickets-in-goa-MV207332"
    },
    "rank": {
-    "BookMyShow": 7,
+    "BookMyShow": 1,
     "District": 1
    },
    "cert": "UA16+",
@@ -9789,7 +9789,7 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "image": "https://cdn.district.in/movies-assets/images/cinema/poster-vertical%20(21)-23da5a10-f54f-11f1-86c6-7d86ab8253b4.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/dune3_Cover-436433c0-7b4b-11f1-909e-ebd3bed71e3c.jpg",
    "formats": [
@@ -10140,7 +10140,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-17",
     "shows": 75,
@@ -10330,7 +10330,7 @@
    },
    "rank": {
     "District": 2,
-    "BookMyShow": 9
+    "BookMyShow": 2
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/eetha-8a5e70b0-e7e8-11f1-b756-af9d8eac9fe6.jpg",
    "cert": "UA16+",
@@ -10349,7 +10349,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-17",
     "shows": 2,
@@ -10859,6 +10859,29 @@
     "cinemas": 1,
     "from": 200
    }
+  },
+  {
+   "id": "guwahati-king",
+   "city": "Guwahati",
+   "key": "king",
+   "title": "King",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/guwahati/king/ET00455480"
+   },
+   "rank": {
+    "BookMyShow": 1
+   },
+   "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600/et00455480-tnfaelqfxs-portrait.jpg",
+   "cert": "UA16+",
+   "lang": [
+    "Hindi",
+    "Tamil",
+    "Telugu"
+   ],
+   "seen": "2026-12-18"
   },
   {
    "id": "hyderabad-avengersdoomsday",
@@ -17439,7 +17462,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/1_Cover-d2912bb0-8452-11f1-a030-59d1336c1fd2-d06f0c90-986a-11f1-8ee9-0b5ba3df6063.jpg",
    "formats": [
     "3D",
@@ -17480,7 +17503,7 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/dune-part-three/ET00491771"
    },
    "rank": {
-    "BookMyShow": 3,
+    "BookMyShow": 1,
     "District": 1
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/poster-vertical%20(21)-23da5a10-f54f-11f1-86c6-7d86ab8253b4.jpg",
@@ -17489,7 +17512,7 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/dune3_Cover-436433c0-7b4b-11f1-909e-ebd3bed71e3c.jpg",
    "formats": [
     "2D",
@@ -17527,14 +17550,14 @@
     "District": "https://www.district.in/movies/eetha-movie-tickets-in-mumbai-MV224797"
    },
    "rank": {
-    "BookMyShow": 2,
+    "BookMyShow": 5,
     "District": 2
    },
    "cert": "UA16+",
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "image": "https://cdn.district.in/movies-assets/images/cinema/eetha-8a5e70b0-e7e8-11f1-b756-af9d8eac9fe6.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/Eetha_Cover-8becef30-7063-11f1-a674-fd16b95428a1-4b4ef220-d43b-11f1-bcfc-6d9ff8f3eae0.webp",
    "formats": [
@@ -17570,7 +17593,7 @@
    },
    "rank": {
     "District": 3,
-    "BookMyShow": 20
+    "BookMyShow": 6
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/kabhi--khusi-kaabhie-gham-451dd100-f2f4-11f1-9b6c-c7e2e5fe05cf.jpg",
    "cert": "U",
@@ -17595,7 +17618,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "mumbai-amba",
@@ -17612,7 +17635,7 @@
    },
    "rank": {
     "District": 4,
-    "BookMyShow": 6
+    "BookMyShow": 7
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/amba-3521bb90-e7eb-11f1-8330-bd48ed4a1076.jpg",
    "cert": "UA16+",
@@ -17637,7 +17660,7 @@
    "lang": [
     "Gujarati"
    ],
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "mumbai-maitreyaa",
@@ -17645,14 +17668,16 @@
    "key": "maitreyaa",
    "title": "Maitreyaa",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/maitreyaa-movie-tickets-in-mumbai-MV239668"
+    "District": "https://www.district.in/movies/maitreyaa-movie-tickets-in-mumbai-MV239668",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/maitreyaa/ET00518790"
    },
    "rank": {
     "District": 5,
-    "BookMyShow": 42
+    "BookMyShow": 20
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/METRYA-698e5dd0-e268-11f1-a14a-dda12e872a94.jpg",
    "cert": "UA13+",
@@ -17671,7 +17696,7 @@
    "lang": [
     "Marathi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-17",
     "shows": 1,
@@ -17694,7 +17719,7 @@
    },
    "rank": {
     "District": 6,
-    "BookMyShow": 7
+    "BookMyShow": 12
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/yeh-prem-mol-liya-13ead270-e3dd-11f1-a7f9-e72675a58980.jpg",
    "cert": "UA13+",
@@ -17714,7 +17739,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-18",
     "shows": 2,
@@ -17723,58 +17748,21 @@
    }
   },
   {
-   "id": "mumbai-pyre",
-   "city": "Mumbai",
-   "key": "pyre",
-   "title": "Pyre",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/pyre/ET00519811"
-   },
-   "rank": {
-    "District": 6,
-    "BookMyShow": 19
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/pyre-chita-1bd4d070-cd22-11f1-b56b-53b0cd17cccd.jpg",
-   "cert": "U",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/pyare-chita-cover-42edd120-cd22-11f1-97e2-91ce920eb277.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "runtime": 115,
-   "release": "2026-10-30",
-   "about": "Set in the breathtaking Himalayas, Pyre is a deeply moving love story of an elderly couple who have waited 28 years for their son to return. When a letter arrives, it rekindles hope and stirs emotions long buried. A haunting cinematic journey into love, longing and the enduring power of hope.",
-   "trailer": "ETmBXE66Xv4",
-   "lang": [
-    "Hindi"
-   ],
-   "seen": "2026-12-16",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 1,
-    "cinemas": 1,
-    "from": 290
-   }
-  },
-  {
    "id": "mumbai-btsworldtourariranginjakartaliveviewing",
    "city": "Mumbai",
    "key": "btsworldtourariranginjakartaliveviewing",
    "title": "BTS World Tour Arirang in Jakarta: Live Viewing",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/bts-world-tour-arirang-in-jakarta-live-viewing-movie-tickets-in-mumbai-MV242779"
+    "District": "https://www.district.in/movies/bts-world-tour-arirang-in-jakarta-live-viewing-movie-tickets-in-mumbai-MV242779",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/bts-world-tour-arirang-in-jakarta-live-viewing/ET00526610"
    },
    "rank": {
-    "District": 7
+    "District": 7,
+    "BookMyShow": 10
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/BTS%20(2)-2de057e0-f459-11f1-b07d-01982bb8e048.jpg",
    "cert": "UA13+",
@@ -17796,92 +17784,9 @@
    "lang": [
     "Korean"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "trailer": "xzTFYPnoum8",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/bts-cpver%20(1)-2261e450-f793-11f1-a9d7-bdc5adf2bc70.jpg"
-  },
-  {
-   "id": "mumbai-dunepartone",
-   "city": "Mumbai",
-   "key": "dunepartone",
-   "title": "Dune: Part One (2021)",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/dune/ET00122526"
-   },
-   "rank": {
-    "District": 7,
-    "BookMyShow": 29
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/dune-9783bed0-e711-11f1-ac5d-0f729ecaca65.jpg",
-   "cert": "UA",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/dune-1-b2af76e0-e711-11f1-92e9-855822977114.jpg",
-   "formats": [
-    "IMAX 2D"
-   ],
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-fi"
-   ],
-   "runtime": 155,
-   "release": "2021-10-22",
-   "about": "After House Atreides is betrayed, Paul and Lady Jessica seek refuge in Arrakis' vast deserts. Meeting Fremen leaders Stilgar and Chani, Paul discovers that his visions may reshape the fate of the universe.",
-   "trailer": "HGF4jok6e4s",
-   "lang": [
-    "English",
-    "Hindi"
-   ],
-   "seen": "2026-12-16",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 1,
-    "cinemas": 1,
-    "from": 199
-   }
-  },
-  {
-   "id": "mumbai-thehungergamessunriseonthereaping",
-   "city": "Mumbai",
-   "key": "thehungergamessunriseonthereaping",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/the-hunger-games-sunrise-on-the-reaping/ET00496180"
-   },
-   "rank": {
-    "District": 7,
-    "BookMyShow": 15
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/the-games--179b3ad0-b57b-11f1-8646-5371ba863b0f.jpg",
-   "cert": "UA16+",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/the-hnuger-cover-332147e0-b57b-11f1-b30f-dd9e6343ab14.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Action",
-    "Survival",
-    "Thriller"
-   ],
-   "runtime": 160,
-   "release": "2026-11-20",
-   "about": "Twenty-four years before Katniss Everdeen, a young Haymitch enters the 50th Hunger Games, facing twice the usual tributes as he is forced to survive the Capitol’s spectacle and fight back against a system built to control him.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'MovieReading' app.",
-   "trailer": "lYXtL5TreOE",
-   "lang": [
-    "English"
-   ],
-   "seen": "2026-12-16",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 10,
-    "cinemas": 10,
-    "from": 99
-   }
   },
   {
    "id": "mumbai-maatrubhumimaywarrestinpeace",
@@ -17897,14 +17802,14 @@
     "District": "https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-in-mumbai-MV201390"
    },
    "rank": {
-    "BookMyShow": 5,
+    "BookMyShow": 11,
     "District": 8
    },
    "cert": "UA16+",
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "image": "https://cdn.district.in/movies-assets/images/cinema/maatrubhumi-4351bfe0-e317-11f1-8f5c-63061ed68a3c.png",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/maartubhumi-coverrr-55a6be20-e317-11f1-8a94-b33a3204e97c.jpg",
    "formats": [
@@ -17927,169 +17832,6 @@
    }
   },
   {
-   "id": "mumbai-wildwood",
-   "city": "Mumbai",
-   "key": "wildwood",
-   "title": "Wildwood",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/wildwood/ET00516584"
-   },
-   "rank": {
-    "BookMyShow": 25,
-    "District": 8
-   },
-   "cert": "UA13+",
-   "lang": [
-    "English"
-   ],
-   "seen": "2026-12-16",
-   "image": "https://cdn.district.in/movies-assets/images/cinema/wildwood-poster-3bd812f0-ad3e-11f1-bfe6-f343db73dee9.jpg",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/wildwood-hori-5c9062e0-ad3e-11f1-a1bd-19695545cd6d.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Fantasy"
-   ],
-   "runtime": 130,
-   "release": "2026-11-13",
-   "about": "When her baby brother is abducted by a murder of crows, teenager Prue McKeel ventures into a secret, forbidden forest. Alongside a classmate, she gets drawn into a war threatening a hidden, magical world.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'MovieReading' app.",
-   "trailer": "wwvxi4T5y_A",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 5,
-    "cinemas": 5,
-    "from": 130
-   }
-  },
-  {
-   "id": "mumbai-iplayrocky",
-   "city": "Mumbai",
-   "key": "iplayrocky",
-   "title": "I Play Rocky",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/i-play-rocky/ET00508520"
-   },
-   "rank": {
-    "District": 8,
-    "BookMyShow": 23
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/I-Play-Rocky-poster-59102a80-8104-11f1-9084-a5b498007722.jpg",
-   "cert": "A",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/I-Play-Rocky-6752fbe0-8104-11f1-9084-a5b498007722.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Biography",
-    "Drama"
-   ],
-   "runtime": 130,
-   "release": "2026-11-13",
-   "about": "An unknown actor with an unshakable dream refuses to sell his screenplay unless he stars in it himself. This movie chronicles Sylvester Stallone's extraordinary fight to bring Rocky to life.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'MovieReading' app.",
-   "trailer": "0BkSLX9zDy0",
-   "lang": [
-    "English"
-   ],
-   "seen": "2026-12-16",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 9,
-    "cinemas": 9,
-    "from": 99
-   }
-  },
-  {
-   "id": "mumbai-pyaade",
-   "city": "Mumbai",
-   "key": "pyaade",
-   "title": "Pyaade",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/pyaade/ET00526492"
-   },
-   "rank": {
-    "BookMyShow": 17,
-    "District": 9
-   },
-   "cert": "UA16+",
-   "lang": [
-    "Hindi"
-   ],
-   "seen": "2026-12-16",
-   "image": "https://cdn.district.in/movies-assets/images/cinema/PYYADDEE-df93abf0-e328-11f1-8c46-d33eb84fe5ca.jpg",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/PYADEE-HORI-a50acbf0-ec90-11f1-a056-1b2a17447cd8.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Crime",
-    "Suspense",
-    "Thriller"
-   ],
-   "runtime": 126,
-   "release": "2026-12-11",
-   "about": "Some play the game, some become the game. Characters with hidden agendas manoeuvre for power and control, while an unseen hand pulls the strings, and no one is sure who is really in charge.",
-   "trailer": "5M9LkuZ7Uhk",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 5,
-    "cinemas": 5,
-    "from": 170
-   }
-  },
-  {
-   "id": "mumbai-makkalkaavalan",
-   "city": "Mumbai",
-   "key": "makkalkaavalan",
-   "title": "Makkal Kaavalan",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/makkal-kaavalan/ET00519986"
-   },
-   "rank": {
-    "District": 9,
-    "BookMyShow": 31
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/poster-vertical%20(3)-cc9d21e0-ef2e-11f1-912d-9b3b8c8c19d5.jpg",
-   "cert": "UA16+",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/poster-video-cover%20(1)-0ecbc520-ef30-11f1-8542-c55502f48799.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Action",
-    "Drama",
-    "Thriller"
-   ],
-   "runtime": 146,
-   "release": "2026-12-04",
-   "about": "An honest man seeking a dignified life is cornered by a corrupt system. Forced to choose between surrender and resistance, his fight to survive turns him into an unintended protector of the people.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.",
-   "trailer": "dd8HECibD_E",
-   "showtimes": {
-    "date": "2026-12-17",
-    "shows": 1,
-    "cinemas": 1,
-    "from": 200
-   },
-   "lang": [
-    "Tamil"
-   ],
-   "seen": "2026-12-17"
-  },
-  {
    "id": "mumbai-ramayana",
    "city": "Mumbai",
    "key": "ramayana",
@@ -18103,7 +17845,7 @@
     "District": "https://www.district.in/movies/ramayana-movie-tickets-in-mumbai-MV176276"
    },
    "rank": {
-    "BookMyShow": 4,
+    "BookMyShow": 8,
     "District": 9
    },
    "cert": "U",
@@ -18114,7 +17856,7 @@
     "Tamil",
     "Malayalam"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "image": "https://cdn.district.in/movies-assets/images/cinema/ramyana%20(1)%20(1)-795b1200-d45b-11f1-bcfc-6d9ff8f3eae0.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/ramayana-cover%20(1)-e7b8b3b0-d45b-11f1-85eb-a159ec5b6d4b.jpg",
    "formats": [
@@ -18137,58 +17879,21 @@
    }
   },
   {
-   "id": "mumbai-clubkid",
-   "city": "Mumbai",
-   "key": "clubkid",
-   "title": "Club Kid",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/club-kid/ET00526461"
-   },
-   "rank": {
-    "BookMyShow": 12,
-    "District": 10
-   },
-   "cert": "A",
-   "lang": [
-    "English"
-   ],
-   "seen": "2026-12-16",
-   "image": "https://cdn.district.in/movies-assets/images/cinema/club-kid-fdb50680-ecae-11f1-97b8-2dd8939ba97c.jpg",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/CLUB-COVER-99017c60-eeec-11f1-92da-d32b24cdd14c.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "runtime": 123,
-   "release": "2026-12-11",
-   "about": "A hard-partying New York City club promoter has his reckless nightlife upended when the 10-year-old son he never knew existed suddenly appears. Led by Jordan Firstman, Cara Delevingne, and Diego Calva, late nights collide with parenthood.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'MovieReading' app.",
-   "trailer": "guKEdb_iRXw",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 12,
-    "cinemas": 10,
-    "from": 130
-   }
-  },
-  {
    "id": "mumbai-idupukayitham",
    "city": "Mumbai",
    "key": "idupukayitham",
    "title": "Idupu Kayitham",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/idupu-kayitham-movie-tickets-in-mumbai-MV239237"
+    "District": "https://www.district.in/movies/idupu-kayitham-movie-tickets-in-mumbai-MV239237",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/idupu-kayitham/ET00526528"
    },
    "rank": {
-    "District": 10
+    "District": 10,
+    "BookMyShow": 9
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/idupu-poster-adce71a0-df58-11f1-832b-f395af77baac.jpg",
    "cert": "UA16+",
@@ -18213,7 +17918,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "mumbai-columbus",
@@ -18221,13 +17926,16 @@
    "key": "columbus",
    "title": "Columbus",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/columbus-movie-tickets-in-mumbai-MV242388"
+    "District": "https://www.district.in/movies/columbus-movie-tickets-in-mumbai-MV242388",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/columbus/ET00526511"
    },
    "rank": {
-    "District": 11
+    "District": 11,
+    "BookMyShow": 18
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/columbus-08c144d0-f2cc-11f1-82ab-fdbc644a955f.jpg",
    "cert": "A",
@@ -18252,47 +17960,7 @@
    "lang": [
     "Marathi"
    ],
-   "seen": "2026-12-17"
-  },
-  {
-   "id": "mumbai-aadianant",
-   "city": "Mumbai",
-   "key": "aadianant",
-   "title": "Aadi Anant",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/aadi-anant/ET00521921"
-   },
-   "rank": {
-    "BookMyShow": 9,
-    "District": 11
-   },
-   "cert": "UA13+",
-   "lang": [
-    "Marathi"
-   ],
-   "seen": "2026-12-16",
-   "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster-0f1f7740-c179-11f1-8cea-dd70f0156b3c.jpg",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/_Cover%20(83)-a07f8420-d4fa-11f1-a2e9-bfb86db8f493.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Drama",
-    "Family"
-   ],
-   "runtime": 142,
-   "release": "2026-11-12",
-   "about": "A heartfelt Marathi film celebrating the bond between two generations, Aadi Anant explores love, companionship and shared memories, capturing the joys and complexities of family and the relationships that make life special.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.",
-   "trailer": "DqLW3HNwqgs",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 27,
-    "cinemas": 15,
-    "from": 99
-   }
+   "seen": "2026-12-18"
   },
   {
    "id": "mumbai-mayanbeyondtheshadows",
@@ -18309,7 +17977,7 @@
    },
    "rank": {
     "District": 12,
-    "BookMyShow": 34
+    "BookMyShow": 14
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/mayan--ef5357c0-ec88-11f1-a3fe-594bb1d3b2ef.jpg",
    "cert": "UA16+",
@@ -18328,7 +17996,7 @@
    "lang": [
     "Malayalam"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-18",
     "shows": 1,
@@ -18342,13 +18010,16 @@
    "key": "abeer",
    "title": "Abeer",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/abeer-movie-tickets-in-mumbai-MV242268"
+    "District": "https://www.district.in/movies/abeer-movie-tickets-in-mumbai-MV242268",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/abeer/ET00526421"
    },
    "rank": {
-    "District": 13
+    "District": 13,
+    "BookMyShow": 19
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/abeer-posgter-9a5dd5d0-f212-11f1-82ec-cf6d12c9f723.png",
    "cert": "UA13+",
@@ -18373,129 +18044,7 @@
    "lang": [
     "Marathi"
    ],
-   "seen": "2026-12-17"
-  },
-  {
-   "id": "mumbai-youcanseeeverything",
-   "city": "Mumbai",
-   "key": "youcanseeeverything",
-   "title": "You Can See Everything",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/you-can-see-everything/ET00526232"
-   },
-   "rank": {
-    "BookMyShow": 13,
-    "District": 13
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/you-can-4f48dda0-de63-11f1-bd4d-1bb3b2e29d22.jpg",
-   "cert": "A",
-   "lang": [
-    "English"
-   ],
-   "seen": "2026-12-16",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/you-can-cover-f53dfe00-deba-11f1-a563-0163889ecda4.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Psychological",
-    "Thriller"
-   ],
-   "runtime": 175,
-   "release": "2026-11-27",
-   "about": "With Elizabeth Holmes weeks away from prison, Nathan Fielder and Lance Oppenheim begin documenting her daily life. Their access to the Theranos founder becomes a probing look at truth, deception and performance.",
-   "trailer": "HvW_N5p1q44",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 13,
-    "cinemas": 12,
-    "from": 130
-   }
-  },
-  {
-   "id": "mumbai-fockerinlaw",
-   "city": "Mumbai",
-   "key": "fockerinlaw",
-   "title": "Focker In-Law",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/fockerinlaw/ET00504811"
-   },
-   "rank": {
-    "BookMyShow": 27,
-    "District": 14
-   },
-   "cert": "A",
-   "lang": [
-    "English"
-   ],
-   "seen": "2026-12-16",
-   "image": "https://cdn.district.in/movies-assets/images/cinema/Focker-In-Law_Poster-73b17490-3981-11f1-840e-63804c65ce25.jpg",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/Focker-In-Law_Cover-e2b6ef00-3981-11f1-840e-63804c65ce25.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "runtime": 106,
-   "release": "2026-11-27",
-   "about": "The Focker family comedy returns as Greg Focker, now older and navigating life from the other side of the dinner table, faces fresh chaos when his son Henry’s engagement sparks a new wave of awkward in-law drama and generational clashes within the Byrnes-Focker clan.",
-   "trailer": "OyeLQQVqVFE",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 3,
-    "cinemas": 3,
-    "from": 350
-   }
-  },
-  {
-   "id": "mumbai-mrmrsgrey",
-   "city": "Mumbai",
-   "key": "mrmrsgrey",
-   "title": "Mr. & Mrs. Grey",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/mr-mrs-grey/ET00525360"
-   },
-   "rank": {
-    "BookMyShow": 11,
-    "District": 14
-   },
-   "cert": "A",
-   "lang": [
-    "Hindi",
-    "Tamil",
-    "Telugu"
-   ],
-   "seen": "2026-12-16",
-   "image": "https://cdn.district.in/movies-assets/images/cinema/mirs-233e85a0-e27f-11f1-93af-77713353362c.jpg",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/mrs-%20(1)-73b64030-f144-11f1-9658-d394f6c4df80.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Psychological",
-    "Thriller"
-   ],
-   "runtime": 111,
-   "release": "2026-12-11",
-   "about": "Manav's affair and financial fraud threaten to expose his carefully built life. When his mistress demands he leave his wife, he plots her murder, only to find himself drawn into a dangerous game of deceit.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.",
-   "trailer": "uGVkv80Bmus",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 14,
-    "cinemas": 14,
-    "from": 130
-   }
+   "seen": "2026-12-18"
   },
   {
    "id": "mumbai-lovebite",
@@ -18544,14 +18093,14 @@
     "District": "https://www.district.in/movies/gunmaaster-g9-movie-tickets-in-mumbai-MV201788"
    },
    "rank": {
-    "BookMyShow": 10,
+    "BookMyShow": 13,
     "District": 15
    },
    "cert": "A",
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "image": "https://cdn.district.in/movies-assets/images/cinema/gum-master-G9-1287a910-df34-11f1-a060-bd63b5e9a502.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/gunmaster--30c2eb10-df34-11f1-b715-8b6ff78de85f.jpg",
    "formats": [
@@ -18574,253 +18123,6 @@
    }
   },
   {
-   "id": "mumbai-kingofsalangpur",
-   "city": "Mumbai",
-   "key": "kingofsalangpur",
-   "title": "King of Salangpur",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/king-of-salangpur/ET00519222"
-   },
-   "rank": {
-    "BookMyShow": 14,
-    "District": 15
-   },
-   "cert": "U",
-   "lang": [
-    "Gujarati"
-   ],
-   "seen": "2026-12-16",
-   "image": "https://cdn.district.in/movies-assets/images/cinema/king-of-salar-8a2b24e0-e378-11f1-a142-f76f54900d69.jpg",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/salangpur%20(1)-791666e0-e30c-11f1-9db9-f994ceb83dc4.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Devotional",
-    "Drama"
-   ],
-   "runtime": 112,
-   "release": "2026-11-27",
-   "about": "Long before Salangpur became a beacon of faith, one saint's devotion changed everything. This film retraces how Gopalanand Swami brought Hanuman Dada's divine idol to life for suffering people.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.",
-   "trailer": "PHUgP4h83_g",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 11,
-    "cinemas": 11,
-    "from": 92
-   }
-  },
-  {
-   "id": "mumbai-munnabhaimbbs",
-   "city": "Mumbai",
-   "key": "munnabhaimbbs",
-   "title": "Munnabhai M.B.B.S. (2003)",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/munnabhai-mbbs/ET00009380"
-   },
-   "rank": {
-    "District": 16,
-    "BookMyShow": 21
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/mmbs-9ec22fc0-e95e-11f1-b636-4957ea5c768e.jpg",
-   "cert": "U",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/munna-bhai-b580f0c0-e95e-11f1-bc10-0fb39237c496.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "runtime": 155,
-   "release": "2003-12-19",
-   "about": "Determined to restore his parents' dignity after a painful clash, a lovable Mumbai don enrolls in medical college alongside trusty sidekick Circuit. Going head-to-head with a stern dean, his empathy redefines what healing means.",
-   "trailer": "Yuy54pcrE4w",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 12,
-    "cinemas": 11,
-    "from": 105
-   },
-   "lang": [
-    "Hindi"
-   ],
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "mumbai-duneparttwo",
-   "city": "Mumbai",
-   "key": "duneparttwo",
-   "title": "Dune: Part Two (2024)",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/dune-part-two/ET00331567"
-   },
-   "rank": {
-    "District": 18,
-    "BookMyShow": 30
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/dune-part2-f4a610a0-f0ca-11f1-9716-03e47b65487d.jpg",
-   "cert": "UA",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/dune-part-2-c101b4c0-e715-11f1-8e6c-c938018a3bef.jpg",
-   "formats": [
-    "IMAX 2D"
-   ],
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "runtime": 166,
-   "release": "2024-03-01",
-   "about": "With Chani and Stilgar by his side, Paul Atreides leads the Fremen against House Harkonnen. As Feyd-Rautha threatens their future, Paul faces a choice that could unleash a holy war across the universe.",
-   "trailer": "Way9Dexny3w",
-   "lang": [
-    "English",
-    "Hindi"
-   ],
-   "seen": "2026-12-16",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 3,
-    "cinemas": 3,
-    "from": 199
-   }
-  },
-  {
-   "id": "mumbai-mrbhaarath",
-   "city": "Mumbai",
-   "key": "mrbhaarath",
-   "title": "Mr. Bhaarath",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/mr-bhaarath/ET00509728"
-   },
-   "rank": {
-    "BookMyShow": 32,
-    "District": 19
-   },
-   "cert": "U",
-   "lang": [
-    "Tamil",
-    "Telugu"
-   ],
-   "seen": "2026-12-16",
-   "image": "https://cdn.district.in/movies-assets/images/cinema/mr-bhartat-poster-df4cdf90-ef08-11f1-bd16-bf51afa717b1.jpg",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/mr-bhaaraath-hori-fe3e2b20-ef08-11f1-8a0f-dbaabf2e5225.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "runtime": 133,
-   "release": "2026-12-11",
-   "about": "Love seems impossible for a simple young man who can't even recognise when someone has feelings for him. As life nudges him towards romance, his innocent mistakes lead to a charming and funny journey.",
-   "trailer": "FYC3FA3v11E",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 1,
-    "cinemas": 1,
-    "from": 150
-   }
-  },
-  {
-   "id": "mumbai-ganeshdusttostardust",
-   "city": "Mumbai",
-   "key": "ganeshdusttostardust",
-   "title": "Ganesh: Dust to Stardust",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/ganesh-dust-to-stardust/ET00521927"
-   },
-   "rank": {
-    "BookMyShow": 8,
-    "District": 21
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/Ganesh-dust--729670a0-c929-11f1-9331-9f703e267671.jpg",
-   "cert": "U",
-   "lang": [
-    "Hindi"
-   ],
-   "seen": "2026-12-16",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/Ganesh-cover-7b3b8130-c92b-11f1-86b2-bd9fdbee41e3.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Biography",
-    "Drama"
-   ],
-   "runtime": 129,
-   "release": "2026-12-11",
-   "about": "Driven by passion and unyielding grit, a young small-town boy navigates severe hardships and industry skepticism, turning his dreams into reality to emerge as a legendary powerhouse in Bollywood choreography.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.",
-   "trailer": "p9TvG_yBCpw",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 28,
-    "cinemas": 26,
-    "from": 92
-   }
-  },
-  {
-   "id": "mumbai-vrushakarma",
-   "city": "Mumbai",
-   "key": "vrushakarma",
-   "title": "Vrushakarma",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/vrushakarma/ET00472260"
-   },
-   "rank": {
-    "District": 22,
-    "BookMyShow": 33
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/portrait-Recovered%20(8)-560df7c0-c9cd-11f0-a68c-63e373bca38c.jpg",
-   "cert": "UA16+",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/_Cover-Recovered%20(8)-72ef8cd0-ecba-11f1-a797-773325b857d7.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Fantasy",
-    "Thriller"
-   ],
-   "runtime": 188,
-   "release": "2026-12-04",
-   "about": "As Arjun, Daksha, and Professor Ranganath decode 5,000-year-old cave carvings about a royal prophecy and a coming disaster, danger rises around them. Supernatural forces and ancient science pull Arjun into a big fight and a major change.",
-   "trailer": "R3AzRsIqxb0",
-   "lang": [
-    "Telugu",
-    "Hindi",
-    "Tamil",
-    "Kannada",
-    "Malayalam"
-   ],
-   "seen": "2026-12-16",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 5,
-    "cinemas": 5,
-    "from": 99
-   }
-  },
-  {
    "id": "mumbai-hexed",
    "city": "Mumbai",
    "key": "hexed",
@@ -18832,7 +18134,7 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/hexed/ET00504799"
    },
    "rank": {
-    "BookMyShow": 28,
+    "BookMyShow": 21,
     "District": 23
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster-3d026b00-6a07-11f1-8e99-437737a92329.jpg",
@@ -18841,7 +18143,7 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-16",
+   "seen": "2026-12-18",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/_Cover%20(28)-ad1006a0-6a07-11f1-9312-bfaba0bd072f-b74697a0-c656-11f1-beb8-d7579527d042.webp",
    "formats": [
     "2D"
@@ -18862,47 +18164,6 @@
    }
   },
   {
-   "id": "mumbai-theweight",
-   "city": "Mumbai",
-   "key": "theweight",
-   "title": "The Weight",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/the-weight/ET00526483"
-   },
-   "rank": {
-    "BookMyShow": 24,
-    "District": 27
-   },
-   "cert": "A",
-   "lang": [
-    "English"
-   ],
-   "seen": "2026-12-16",
-   "image": "https://cdn.district.in/movies-assets/images/cinema/poster-vertical%20(13)-07c4da00-f3a9-11f1-900f-2f5458ec117e.jpg",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/The-weight-hori-f37ffcb0-7382-11f1-97a4-391cadf6f829.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "runtime": 113,
-   "release": "2026-12-11",
-   "about": "Set in 1930s Oregon, a grieving father joins a perilous gold-smuggling operation to earn his freedom and reunite with his daughter, only to face ruthless enemies, betrayal, and impossible odds.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.",
-   "trailer": "2J2KUCn_LXg",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 9,
-    "cinemas": 9,
-    "from": 149
-   }
-  },
-  {
    "id": "mumbai-bokshi",
    "city": "Mumbai",
    "key": "bokshi",
@@ -18914,14 +18175,14 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/bokshi/ET00514204"
    },
    "rank": {
-    "BookMyShow": 26,
+    "BookMyShow": 3,
     "District": 28
    },
    "cert": "A",
    "lang": [
     "English"
    ],
-   "seen": "2026-12-16",
+   "seen": "2026-12-18",
    "image": "https://cdn.district.in/movies-assets/images/cinema/Bokshi%20(1)-af750520-a130-11f1-9a4f-35638bba832c.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/Bokshi-cover-de5dd6f0-a130-11f1-9a4f-35638bba832c.jpg",
    "formats": [
@@ -18941,46 +18202,6 @@
     "shows": 2,
     "cinemas": 2,
     "from": 170
-   }
-  },
-  {
-   "id": "mumbai-devivigyanam",
-   "city": "Mumbai",
-   "key": "devivigyanam",
-   "title": "Devi Vigyanam",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/devi-vigyanam/ET00524872"
-   },
-   "rank": {
-    "BookMyShow": 18,
-    "District": 28
-   },
-   "cert": "UA13+",
-   "lang": [
-    "Hindi"
-   ],
-   "seen": "2026-12-16",
-   "image": "https://cdn.district.in/movies-assets/images/cinema/devi-b695d3a0-d39b-11f1-b23f-83f56b1fe8b9.jpg",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/Devi--6fb0c810-d8db-11f1-a3b4-9bef127f18e4.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Devotional",
-    "Drama"
-   ],
-   "runtime": 162,
-   "release": "2026-12-11",
-   "about": "Where science seeks proof, faith sees a deeper truth. As researchers investigate mysteries linked to Shri Karni Mata, their search challenges what they believe and draws them toward a deeper spiritual reckoning.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.",
-   "trailer": "yO-CvOQRUD0",
-   "showtimes": {
-    "date": "2026-12-15",
-    "shows": 2,
-    "cinemas": 2,
-    "from": 92
    }
   },
   {
@@ -19018,7 +18239,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-16",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-03",
     "shows": 2,
@@ -19038,11 +18259,33 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/red-lorry-film-festival-2027/ET00526586"
    },
    "rank": {
-    "BookMyShow": 1
+    "BookMyShow": 2
    },
    "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600/et00526586-jrxxuwxnur-portrait.jpg",
    "lang": [],
-   "seen": "2026-12-16"
+   "seen": "2026-12-18"
+  },
+  {
+   "id": "mumbai-king",
+   "city": "Mumbai",
+   "key": "king",
+   "title": "King",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/king/ET00455480"
+   },
+   "rank": {
+    "BookMyShow": 4
+   },
+   "cert": "UA16+",
+   "lang": [
+    "Hindi",
+    "Tamil",
+    "Telugu"
+   ],
+   "seen": "2026-12-18"
   },
   {
    "id": "mumbai-dilwaledulhanialejayenge",
@@ -19056,13 +18299,33 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/dilwale-dulhania-le-jayenge/ET00000652"
    },
    "rank": {
-    "BookMyShow": 22
+    "BookMyShow": 15
    },
    "cert": "U",
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-16"
+   "seen": "2026-12-18"
+  },
+  {
+   "id": "mumbai-munnamichael",
+   "city": "Mumbai",
+   "key": "munnamichael",
+   "title": "Munna Michael",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/munna-michael/ET00043705"
+   },
+   "rank": {
+    "BookMyShow": 17
+   },
+   "cert": "UA",
+   "lang": [
+    "Hindi"
+   ],
+   "seen": "2026-12-18"
   },
   {
    "id": "nagpur-avengersdoomsday",
@@ -20104,13 +19367,16 @@
    "key": "lovebite",
    "title": "Love Bite",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/love-bite-movie-tickets-in-pune-MV222683"
+    "District": "https://www.district.in/movies/love-bite-movie-tickets-in-pune-MV222683",
+    "BookMyShow": "https://in.bookmyshow.com/movies/pune/love-bite/ET00526464"
    },
    "rank": {
-    "District": 6
+    "District": 6,
+    "BookMyShow": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/love-bite-d9071c40-f78c-11f1-bc8f-5bd272f31d42.jpg",
    "cert": "UA16+",
@@ -20129,7 +19395,7 @@
    "lang": [
     "Tamil"
    ],
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "pune-yehpremmolliya",
@@ -20467,7 +19733,7 @@
    },
    "rank": {
     "District": 10,
-    "BookMyShow": 2
+    "BookMyShow": 1
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/poster-vertical%20(3)-cc9d21e0-ef2e-11f1-912d-9b3b8c8c19d5.jpg",
    "cert": "UA16+",
@@ -20493,7 +19759,7 @@
    "lang": [
     "Tamil"
    ],
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "pune-theweight",
@@ -21368,6 +20634,29 @@
    "seen": "2026-12-12"
   },
   {
+   "id": "pune-king",
+   "city": "Pune",
+   "key": "king",
+   "title": "King",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/pune/king/ET00455480"
+   },
+   "rank": {
+    "BookMyShow": 2
+   },
+   "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600/et00455480-tnfaelqfxs-portrait.jpg",
+   "cert": "UA16+",
+   "lang": [
+    "Hindi",
+    "Tamil",
+    "Telugu"
+   ],
+   "seen": "2026-12-18"
+  },
+  {
    "id": "pune-doraemoncastleoftheunderseadevil",
    "city": "Pune",
    "key": "doraemoncastleoftheunderseadevil",
@@ -21404,7 +20693,7 @@
    },
    "rank": {
     "District": 0,
-    "BookMyShow": 0
+    "BookMyShow": 1
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/avenger-%20(1)-3e6ab470-d6ae-11f1-9d08-63dbb7fa7e8c.jpg",
    "cert": "UA13+",
@@ -21431,7 +20720,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-17",
     "shows": 273,
@@ -21454,7 +20743,7 @@
    },
    "rank": {
     "District": 1,
-    "BookMyShow": 7
+    "BookMyShow": 3
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/eetha-8a5e70b0-e7e8-11f1-b756-af9d8eac9fe6.jpg",
    "cert": "UA16+",
@@ -21473,53 +20762,13 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-17",
     "shows": 110,
     "cinemas": 27,
     "from": 80
    }
-  },
-  {
-   "id": "surat-kabhikhushikabhiegham",
-   "city": "Surat",
-   "key": "kabhikhushikabhiegham",
-   "title": "Kabhi Khushi Kabhie Gham (2001)",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/surat/kabhi-khushi-kabhie-gham/ET00003004"
-   },
-   "rank": {
-    "District": 2,
-    "BookMyShow": 6
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/kabhi--khusi-kaabhie-gham-451dd100-f2f4-11f1-9b6c-c7e2e5fe05cf.jpg",
-   "cert": "U",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/kabhi-khushi-gham-cover-502107c0-f2f4-11f1-96ee-6b04c3ef0e9c.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Drama",
-    "Family"
-   ],
-   "runtime": 210,
-   "release": "2001-12-14",
-   "about": "When business tycoon Yashvardhan banishes adopted son Rahul for marrying Anjali from a middle-class home, years of pride and distance follow in London before younger brother Rohan steps in to bridge the divide and reunite the Raichand household.",
-   "trailer": "7uY1JbWZKPA",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 4,
-    "cinemas": 3,
-    "from": 99
-   },
-   "lang": [
-    "Hindi"
-   ],
-   "seen": "2026-12-16"
   },
   {
    "id": "surat-ramayana",
@@ -21536,7 +20785,7 @@
    },
    "rank": {
     "District": 2,
-    "BookMyShow": 8
+    "BookMyShow": 4
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/ramyana%20(1)%20(1)-795b1200-d45b-11f1-bcfc-6d9ff8f3eae0.jpg",
    "cert": "U",
@@ -21559,7 +20808,7 @@
     "Tamil",
     "Malayalam"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-17",
     "shows": 13,
@@ -21582,7 +20831,7 @@
    },
    "rank": {
     "District": 3,
-    "BookMyShow": 12
+    "BookMyShow": 7
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/maatrubhumi-4351bfe0-e317-11f1-8f5c-63061ed68a3c.png",
    "cert": "UA16+",
@@ -21602,7 +20851,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-17",
     "shows": 18,
@@ -21616,11 +20865,9 @@
    "key": "chaaljeevilaiye",
    "title": "Chaal Jeevi Laiye (2019)",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/surat/chaal-jeevi-laiye/ET00093811",
     "District": "https://www.district.in/movies/chaal-jeevi-laiye-2019-movie-tickets-in-surat-MV144007"
    },
    "rank": {
@@ -21693,45 +20940,6 @@
    }
   },
   {
-   "id": "surat-shreeshyamtuhisahara",
-   "city": "Surat",
-   "key": "shreeshyamtuhisahara",
-   "title": "Shree Shyam Tu Hi Sahara",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/surat/shree-shyam-tu-hi-sahara/ET00526479"
-   },
-   "rank": {
-    "BookMyShow": 2,
-    "District": 6
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/shree-shyam-tera-hi-shara-hai-a46ef970-f2d8-11f1-bbd7-85d242308bdb.jpg",
-   "cert": "UA13+",
-   "lang": [
-    "Gujarati",
-    "Hindi"
-   ],
-   "seen": "2026-12-16",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Devotional",
-    "Drama"
-   ],
-   "runtime": 123,
-   "release": "2026-12-11",
-   "about": "Mocking his father's faith in Khatu Shyam, arrogant rich son Kabir walks out on his own terms only to lose love, friends, and wealth before a mysterious stranger named Shyam enters his life in a story of faith, ego, and parent bonds.",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 1,
-    "cinemas": 1,
-    "from": 100
-   }
-  },
-  {
    "id": "surat-vachananaavishvaase",
    "city": "Surat",
    "key": "vachananaavishvaase",
@@ -21771,60 +20979,21 @@
    "seen": "2026-12-17"
   },
   {
-   "id": "surat-duneparttwo",
-   "city": "Surat",
-   "key": "duneparttwo",
-   "title": "Dune: Part Two (2024)",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/surat/dune-part-two/ET00331567"
-   },
-   "rank": {
-    "District": 7,
-    "BookMyShow": 18
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/dune-part2-f4a610a0-f0ca-11f1-9716-03e47b65487d.jpg",
-   "cert": "UA",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/dune-part-2-c101b4c0-e715-11f1-8e6c-c938018a3bef.jpg",
-   "formats": [
-    "IMAX 2D"
-   ],
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "runtime": 166,
-   "release": "2024-03-01",
-   "about": "With Chani and Stilgar by his side, Paul Atreides leads the Fremen against House Harkonnen. As Feyd-Rautha threatens their future, Paul faces a choice that could unleash a holy war across the universe.",
-   "trailer": "Way9Dexny3w",
-   "lang": [
-    "English",
-    "Hindi"
-   ],
-   "seen": "2026-12-14",
-   "showtimes": {
-    "date": "2026-12-14",
-    "shows": 1,
-    "cinemas": 1,
-    "from": 399
-   }
-  },
-  {
    "id": "surat-lafangeladke",
    "city": "Surat",
    "key": "lafangeladke",
    "title": "Lafange Ladke",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/lafange-ladke-movie-tickets-in-surat-MV242684"
+    "District": "https://www.district.in/movies/lafange-ladke-movie-tickets-in-surat-MV242684",
+    "BookMyShow": "https://in.bookmyshow.com/movies/surat/lafange-ladke/ET00526645"
    },
    "rank": {
-    "District": 7
+    "District": 7,
+    "BookMyShow": 5
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/lafance-ladke-454ca0d0-f7e4-11f1-bbb4-c51b7f355e23.jpg",
    "cert": "A",
@@ -21843,7 +21012,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-18",
     "shows": 4,
@@ -21857,12 +21026,10 @@
    "key": "amba",
    "title": "Amba",
    "sources": [
-    "District",
-    "BookMyShow"
+    "District"
    ],
    "links": {
-    "District": "https://www.district.in/movies/amba-movie-tickets-in-surat-MV231709",
-    "BookMyShow": "https://in.bookmyshow.com/movies/surat/amba/ET00514117"
+    "District": "https://www.district.in/movies/amba-movie-tickets-in-surat-MV231709"
    },
    "rank": {
     "District": 8,
@@ -21908,7 +21075,7 @@
    },
    "rank": {
     "District": 9,
-    "BookMyShow": 9
+    "BookMyShow": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/poster-vertical%20(21)-23da5a10-f54f-11f1-86c6-7d86ab8253b4.jpg",
    "cert": "UA16+",
@@ -21931,53 +21098,12 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-18",
     "shows": 29,
     "cinemas": 19,
     "from": 160
-   }
-  },
-  {
-   "id": "surat-wildwood",
-   "city": "Surat",
-   "key": "wildwood",
-   "title": "Wildwood",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/surat/wildwood/ET00516584"
-   },
-   "rank": {
-    "District": 10,
-    "BookMyShow": 16
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/wildwood-poster-3bd812f0-ad3e-11f1-bfe6-f343db73dee9.jpg",
-   "cert": "UA13+",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/wildwood-hori-5c9062e0-ad3e-11f1-a1bd-19695545cd6d.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Fantasy"
-   ],
-   "runtime": 130,
-   "release": "2026-11-13",
-   "about": "When her baby brother is abducted by a murder of crows, teenager Prue McKeel ventures into a secret, forbidden forest. Alongside a classmate, she gets drawn into a war threatening a hidden, magical world.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'MovieReading' app.",
-   "trailer": "wwvxi4T5y_A",
-   "lang": [
-    "English"
-   ],
-   "seen": "2026-12-15",
-   "showtimes": {
-    "date": "2026-12-15",
-    "shows": 1,
-    "cinemas": 1,
-    "from": 99
    }
   },
   {
@@ -21995,7 +21121,7 @@
    },
    "rank": {
     "District": 10,
-    "BookMyShow": 11
+    "BookMyShow": 9
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/gum-master-G9-1287a910-df34-11f1-a060-bd63b5e9a502.jpg",
    "cert": "A",
@@ -22015,7 +21141,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-17",
     "shows": 10,
@@ -22038,7 +21164,7 @@
    },
    "rank": {
     "District": 11,
-    "BookMyShow": 10
+    "BookMyShow": 8
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/yeh-prem-mol-liya-13ead270-e3dd-11f1-a7f9-e72675a58980.jpg",
    "cert": "UA13+",
@@ -22058,7 +21184,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-17",
     "shows": 4,
@@ -22072,12 +21198,10 @@
    "key": "kingofsalangpur",
    "title": "King of Salangpur",
    "sources": [
-    "District",
-    "BookMyShow"
+    "District"
    ],
    "links": {
-    "District": "https://www.district.in/movies/king-of-salangpur-movie-tickets-in-surat-MV232791",
-    "BookMyShow": "https://in.bookmyshow.com/movies/surat/king-of-salangpur/ET00519222"
+    "District": "https://www.district.in/movies/king-of-salangpur-movie-tickets-in-surat-MV232791"
    },
    "rank": {
     "District": 12,
@@ -22123,7 +21247,7 @@
    },
    "rank": {
     "District": 13,
-    "BookMyShow": 15
+    "BookMyShow": 11
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/devi-b695d3a0-d39b-11f1-b23f-83f56b1fe8b9.jpg",
    "cert": "UA13+",
@@ -22142,7 +21266,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-17",
     "shows": 1,
@@ -22156,12 +21280,10 @@
    "key": "btsworldtourariranginjakartaliveviewing",
    "title": "BTS World Tour Arirang in Jakarta: Live Viewing",
    "sources": [
-    "District",
-    "BookMyShow"
+    "District"
    ],
    "links": {
-    "District": "https://www.district.in/movies/bts-world-tour-arirang-in-jakarta-live-viewing-movie-tickets-in-surat-MV242779",
-    "BookMyShow": "https://in.bookmyshow.com/movies/surat/bts-world-tour-arirang-in-jakarta-live-viewing/ET00526610"
+    "District": "https://www.district.in/movies/bts-world-tour-arirang-in-jakarta-live-viewing-movie-tickets-in-surat-MV242779"
    },
    "rank": {
     "District": 14,
@@ -22192,129 +21314,69 @@
    "cover": "https://cdn.district.in/movies-assets/images/cinema/bts-cpver%20(1)-2261e450-f793-11f1-a9d7-bdc5adf2bc70.jpg"
   },
   {
-   "id": "surat-avengersendgameencore",
+   "id": "surat-king",
    "city": "Surat",
-   "key": "avengersendgameencore",
-   "title": "Avengers Endgame: Encore",
+   "key": "king",
+   "title": "King",
    "sources": [
     "BookMyShow"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/surat/avengers-endgame-encore/ET00514163"
+    "BookMyShow": "https://in.bookmyshow.com/movies/surat/king/ET00455480"
    },
    "rank": {
-    "District": 16,
-    "BookMyShow": 19
+    "BookMyShow": 2
    },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster%20(9)-51332ce0-a2d8-11f1-bed7-5f7230cf7d3c.jpg",
+   "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600/et00455480-tnfaelqfxs-portrait.jpg",
    "cert": "UA16+",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/_Cover-bf7d17e0-a109-11f1-8696-79a8cf189c4a.jpg",
-   "formats": [
-    "3D"
-   ],
-   "genres": [
-    "Superhero",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "runtime": 186,
-   "release": "2026-09-25",
-   "about": "The battle that ended an era returns to theatres. This re-release of Avengers Endgame (2019) now includes new footage and an exclusive tie-in to the upcoming Avengers Doomsday.",
-   "trailer": "L2NAh3CIdig",
    "lang": [
-    "English",
     "Hindi",
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-14",
-   "showtimes": {
-    "date": "2026-12-18",
-    "shows": 1,
-    "cinemas": 1,
-    "from": 340
-   }
+   "seen": "2026-12-18"
   },
   {
-   "id": "surat-munnabhaimbbs",
+   "id": "surat-omoperationmole",
    "city": "Surat",
-   "key": "munnabhaimbbs",
-   "title": "Munnabhai M.B.B.S. (2003)",
+   "key": "omoperationmole",
+   "title": "O.M Operation Mole",
    "sources": [
     "BookMyShow"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/surat/munnabhai-mbbs/ET00009380"
+    "BookMyShow": "https://in.bookmyshow.com/movies/surat/om-operation-mole/ET00504901"
    },
    "rank": {
-    "District": 18,
-    "BookMyShow": 13
+    "BookMyShow": 6
    },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/mmbs-9ec22fc0-e95e-11f1-b636-4957ea5c768e.jpg",
+   "cert": "UA16+",
+   "lang": [
+    "Tamil",
+    "Telugu",
+    "Hindi"
+   ],
+   "seen": "2026-12-18"
+  },
+  {
+   "id": "surat-ganeshdusttostardust",
+   "city": "Surat",
+   "key": "ganeshdusttostardust",
+   "title": "Ganesh: Dust to Stardust",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/surat/ganesh-dust-to-stardust/ET00521927"
+   },
+   "rank": {
+    "BookMyShow": 10
+   },
    "cert": "U",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/munna-bhai-b580f0c0-e95e-11f1-bc10-0fb39237c496.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "runtime": 155,
-   "release": "2003-12-19",
-   "about": "Determined to restore his parents' dignity after a painful clash, a lovable Mumbai don enrolls in medical college alongside trusty sidekick Circuit. Going head-to-head with a stern dean, his empathy redefines what healing means.",
-   "trailer": "Yuy54pcrE4w",
-   "showtimes": {
-    "date": "2026-12-16",
-    "shows": 5,
-    "cinemas": 5,
-    "from": 105
-   },
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "surat-bapunoaasaro",
-   "city": "Surat",
-   "key": "bapunoaasaro",
-   "title": "Bapu No Aasaro",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/surat/bapu-no-aasaro/ET00526543"
-   },
-   "rank": {
-    "BookMyShow": 3
-   },
-   "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600/et00526543-sfzuvcvzum-portrait.jpg",
-   "cert": "UA16+",
-   "lang": [
-    "Gujarati"
-   ],
-   "seen": "2026-12-16"
-  },
-  {
-   "id": "surat-laaj",
-   "city": "Surat",
-   "key": "laaj",
-   "title": "Laaj",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/surat/laaj/ET00526544"
-   },
-   "rank": {
-    "BookMyShow": 4
-   },
-   "cert": "UA13+",
-   "lang": [
-    "Gujarati"
-   ],
-   "seen": "2026-12-16"
+   "seen": "2026-12-18"
   },
   {
    "id": "vadodara-avengersdoomsday",
@@ -22706,13 +21768,16 @@
    "key": "premnisantakukadi",
    "title": "Prem Ni Santakukadi",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/prem-ni-santakukadi-movie-tickets-in-vadodara-MV243558"
+    "District": "https://www.district.in/movies/prem-ni-santakukadi-movie-tickets-in-vadodara-MV243558",
+    "BookMyShow": "https://in.bookmyshow.com/movies/vadodara/prem-ni-santakukadi/ET00526649"
    },
    "rank": {
-    "District": 6
+    "District": 6,
+    "BookMyShow": 3
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/prem-fc7a5510-f90e-11f1-8327-dbfd801539d3.jpg",
    "cert": "UA16+",
@@ -22731,7 +21796,7 @@
    "lang": [
     "Gujarati"
    ],
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   {
    "id": "vadodara-btsworldtourariranginjakartaliveviewing",
@@ -22826,7 +21891,7 @@
    },
    "rank": {
     "District": 8,
-    "BookMyShow": 8
+    "BookMyShow": 1
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/king-of-salar-8a2b24e0-e378-11f1-a142-f76f54900d69.jpg",
    "cert": "U",
@@ -22845,7 +21910,7 @@
    "lang": [
     "Gujarati"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-17",
     "shows": 28,
@@ -22988,7 +22053,7 @@
    },
    "rank": {
     "District": 11,
-    "BookMyShow": 1
+    "BookMyShow": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/amba-3521bb90-e7eb-11f1-8330-bd48ed4a1076.jpg",
    "cert": "UA16+",
@@ -23007,7 +22072,7 @@
    "lang": [
     "Gujarati"
    ],
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "showtimes": {
     "date": "2026-12-17",
     "shows": 87,
@@ -23136,6 +22201,47 @@
     "cinemas": 1,
     "from": 99
    }
+  },
+  {
+   "id": "vadodara-vachananaavishvaase",
+   "city": "Vadodara",
+   "key": "vachananaavishvaase",
+   "title": "Vachananaa Vishvaase",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/vadodara/vachananaa-vishvaase/ET00526569"
+   },
+   "rank": {
+    "BookMyShow": 2
+   },
+   "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600/et00526569-rtlhqmrdvm-portrait.jpg",
+   "cert": "UA13+",
+   "lang": [
+    "Gujarati"
+   ],
+   "seen": "2026-12-18"
+  },
+  {
+   "id": "vadodara-damru",
+   "city": "Vadodara",
+   "key": "damru",
+   "title": "Damru",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/vadodara/damru/ET00506275"
+   },
+   "rank": {
+    "BookMyShow": 4
+   },
+   "cert": "UA13+",
+   "lang": [
+    "Gujarati"
+   ],
+   "seen": "2026-12-18"
   }
  ]
 }
