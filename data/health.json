@@ -1,8 +1,8 @@
 {
  "coverage": {
   "BookMyShow": {
-   "at": "2026-12-18T09:56:51Z",
-   "listed": 7329,
+   "at": "2026-12-19T02:24:44Z",
+   "listed": 7390,
    "unread": 0,
    "watched_unread": 0
   },
@@ -16,12 +16,11 @@
  "sources": {
   "BookMyShow": {
    "by": "proxy",
-   "count": 1127,
+   "count": 1041,
    "failed_cities": [],
-   "last_ok": "2026-12-18T09:56:51Z",
-   "last_run": "2026-12-18T09:56:51Z",
+   "last_ok": "2026-12-19T02:24:44Z",
+   "last_run": "2026-12-19T02:24:44Z",
    "recent": [
-    612,
     647,
     585,
     586,
@@ -34,20 +33,24 @@
     566,
     885,
     1140,
-    1127
+    1127,
+    1041
    ]
   },
   "BookMyShow Plays": {
    "by": "proxy",
-   "count": 269,
+   "count": 137,
    "failed_cities": [
+    "Bengaluru",
     "Bhopal",
-    "Goa"
+    "Delhi",
+    "Goa",
+    "Hyderabad",
+    "Pune"
    ],
-   "last_ok": "2026-12-18T09:56:51Z",
-   "last_run": "2026-12-18T09:56:51Z",
+   "last_ok": "2026-12-19T02:24:44Z",
+   "last_run": "2026-12-19T02:24:44Z",
    "recent": [
-    259,
     248,
     147,
     262,
@@ -60,20 +63,24 @@
     266,
     162,
     215,
-    269
+    269,
+    137
    ]
   },
   "BookMyShow Sports": {
    "by": "proxy",
-   "count": 114,
+   "count": 81,
    "failed_cities": [
+    "Bengaluru",
+    "Bhopal",
     "Chandigarh",
-    "Goa"
+    "Delhi",
+    "Goa",
+    "Jaipur"
    ],
-   "last_ok": "2026-12-18T09:56:51Z",
-   "last_run": "2026-12-18T09:56:51Z",
+   "last_ok": "2026-12-19T02:24:44Z",
+   "last_run": "2026-12-19T02:24:44Z",
    "recent": [
-    92,
     95,
     101,
     107,
@@ -86,7 +93,8 @@
     121,
     72,
     98,
-    114
+    114,
+    81
    ]
   },
   "District": {
@@ -298,10 +306,9 @@
   }
  },
  "total": {
-  "at": "2026-12-18T12:54:53Z",
-  "count": 3164,
+  "at": "2026-12-19T02:24:44Z",
+  "count": 2885,
   "recent": [
-   2483,
    2521,
    2376,
    2416,
@@ -320,8 +327,9 @@
    3154,
    3164,
    3147,
-   3164
+   3164,
+   2885
   ]
  },
- "updated_at": "2026-12-18T12:54:53Z"
+ "updated_at": "2026-12-19T02:24:44Z"
 }
