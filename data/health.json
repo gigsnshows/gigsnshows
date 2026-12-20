@@ -1,7 +1,7 @@
 {
  "coverage": {
   "BookMyShow": {
-   "at": "2026-12-20T03:13:26Z",
+   "at": "2026-12-20T06:04:26Z",
    "listed": 7162,
    "unread": 0,
    "watched_unread": 0
@@ -16,12 +16,11 @@
  "sources": {
   "BookMyShow": {
    "by": "proxy",
-   "count": 919,
+   "count": 922,
    "failed_cities": [],
-   "last_ok": "2026-12-20T03:13:26Z",
-   "last_run": "2026-12-20T03:13:26Z",
+   "last_ok": "2026-12-20T06:04:26Z",
+   "last_run": "2026-12-20T06:04:26Z",
    "recent": [
-    583,
     530,
     537,
     550,
@@ -34,27 +33,23 @@
     1041,
     1021,
     1051,
-    919
+    919,
+    922
    ]
   },
   "BookMyShow Plays": {
    "by": "proxy",
-   "count": 85,
+   "count": 205,
    "failed_cities": [
-    "Ahmedabad",
     "Bengaluru",
     "Bhopal",
     "Chandigarh",
-    "Delhi",
     "Goa",
-    "Jaipur",
-    "Pune",
-    "all cities (short read)"
+    "Pune"
    ],
-   "last_ok": "2026-12-20T03:13:26Z",
-   "last_run": "2026-12-20T03:13:26Z",
+   "last_ok": "2026-12-20T06:04:26Z",
+   "last_run": "2026-12-20T06:04:26Z",
    "recent": [
-    262,
     127,
     238,
     263,
@@ -67,21 +62,23 @@
     137,
     271,
     254,
-    85
+    85,
+    205
    ]
   },
   "BookMyShow Sports": {
    "by": "proxy",
-   "count": 85,
+   "count": 82,
    "failed_cities": [
     "Chandigarh",
     "Chennai",
-    "Goa"
+    "Delhi",
+    "Goa",
+    "Hyderabad"
    ],
-   "last_ok": "2026-12-20T03:13:26Z",
-   "last_run": "2026-12-20T03:13:26Z",
+   "last_ok": "2026-12-20T06:04:26Z",
+   "last_run": "2026-12-20T06:04:26Z",
    "recent": [
-    105,
     93,
     123,
     92,
@@ -94,7 +91,8 @@
     81,
     112,
     87,
-    85
+    85,
+    82
    ]
   },
   "District": {
@@ -310,10 +308,9 @@
   }
  },
  "total": {
-  "at": "2026-12-20T04:57:54Z",
-  "count": 2850,
+  "at": "2026-12-20T06:04:26Z",
+  "count": 2852,
   "recent": [
-   2425,
    2540,
    2560,
    2578,
@@ -332,8 +329,9 @@
    3089,
    3097,
    2684,
-   2850
+   2850,
+   2852
   ]
  },
- "updated_at": "2026-12-20T04:57:54Z"
+ "updated_at": "2026-12-20T06:04:26Z"
 }
