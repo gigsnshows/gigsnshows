@@ -47,7 +47,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/adbhut-the-wonder-within/": {
 "e": [
@@ -170,7 +170,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/anubhav/": {
 "e": [
@@ -194,7 +194,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/are-emojis-and-ai-killing-words/": {
 "e": [
@@ -222,6 +222,36 @@
 }
 ],
 "t": "2026-12-17"
+},
+"https://www.nmacc.com/performing-arts/asymptomatic/": {
+"e": [
+{
+"about": "Showtime 19:30 Duration 1 h Venue Highlights Wheelchair accessible venue Suitable for ages 12+ Join actor and movement artist Abhay Mahajan as he laughs, dances and wrestles with rejection in a performance about wanting your big break and finding the nerve to try again. For an artist hungry for success, every application brings fresh hope, another setback and questions about his own worth. Written, directed and\u2026",
+"category": "comedy",
+"city": "Mumbai",
+"date": "2027-01-23",
+"genres": [
+"standup",
+"comedy-english",
+"comedy-hindi",
+"comedy-regional"
+],
+"id": "ff18f39a961d",
+"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+"lang": [
+"english",
+"hindi",
+"marathi"
+],
+"price_from": null,
+"source": "NMACC",
+"time": "19:30",
+"title": "Asymptomatic",
+"url": "https://www.nmacc.com/performing-arts/asymptomatic/",
+"venue": "The Cube"
+}
+],
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/beej-by-tarini-tripathi-and-neeraj-lohani/": {
 "e": [
@@ -326,7 +356,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/code-create-for-adults-conducted-by-art-fervour/": {
 "e": [
@@ -351,7 +381,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/cul-lit-nary-scapes/": {
 "e": [
@@ -378,7 +408,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/detangle-life/": {
 "e": [
@@ -405,7 +435,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/diya-disha-sur-and-such/": {
 "e": [
@@ -454,7 +484,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/ganesha-beyond-the-stories/": {
 "e": [
@@ -481,7 +511,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/grammy-winning-string-duo-arkai/": {
 "e": [
@@ -555,7 +585,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/jaane-do-by-arjan-singh/": {
 "e": [
@@ -630,7 +660,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/kheyechish/": {
 "e": [
@@ -657,7 +687,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/kuch-alfaaz-by-nitinn-r-miranni/": {
 "e": [
@@ -684,7 +714,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/language-and-identity-a-city-written-in-many-scripts/": {
 "e": [
@@ -711,7 +741,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/mahjong-mondays/": {
 "e": [
@@ -732,7 +762,7 @@
 "venue": "NMACC Arts Cafe"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/main-ab-bhi-wahin-hoon/": {
 "e": [
@@ -812,7 +842,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/nmacc-tours/": {
 "e": [
@@ -838,7 +868,7 @@
 "venue": "NMACC, Ground Floor, Box Office"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/patra-mitro/": {
 "e": [
@@ -864,7 +894,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/pause-and-reset-at-the-gallery/": {
 "e": [
@@ -889,7 +919,7 @@
 "venue": "Level\u202f1, Art House"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/reading-hour-with-yahya-bootwala-3-mulaqatein/": {
 "e": [
@@ -915,7 +945,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/rediscover-your-voice-with-shernaz-patel/": {
 "e": [
@@ -965,7 +995,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/saugandhikaharanam/": {
 "e": [
@@ -991,7 +1021,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/shashwat-bulusu-live/": {
 "e": [
@@ -1071,7 +1101,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/sri-krishna-leela-by-madurai-muralidharans-nrithyakshethra-dance-academy/": {
 "e": [
@@ -1115,7 +1145,7 @@
 "venue": "Swadesh Store, 1st Floor, Eros Building,  Churchgate"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/the-golden-duet-by-kedia-brothers/": {
 "e": [
@@ -1138,7 +1168,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-21"
+"t": "2026-12-22"
 },
 "https://www.nmacc.com/performing-arts/the-history-table-art-architecture-and-idea-of-bombay/": {
 "e": [
@@ -1253,14 +1283,14 @@
 },
 "https://www.nmacc.com/performing-arts/a-fair-affair/": "2026-12-14",
 "https://www.nmacc.com/performing-arts/are-emojis-and-ai-killing-words/": "2026-12-18",
-"https://www.nmacc.com/performing-arts/brass-flower-making-at-second-nature/": "2026-12-14",
-"https://www.nmacc.com/performing-arts/comics-and-cartooning-workshop/": "2026-12-14",
-"https://www.nmacc.com/performing-arts/cyanotype-art-at-second-nature/": "2026-12-14",
+"https://www.nmacc.com/performing-arts/brass-flower-making-at-second-nature/": "2026-12-22",
+"https://www.nmacc.com/performing-arts/comics-and-cartooning-workshop/": "2026-12-22",
+"https://www.nmacc.com/performing-arts/cyanotype-art-at-second-nature/": "2026-12-22",
 "https://www.nmacc.com/performing-arts/ekiyam-by-aishwarya-balasubramanian-and-bharat-sundar/": "2026-12-14",
-"https://www.nmacc.com/performing-arts/japanese-board-games-at-second-nature/": "2026-12-14",
-"https://www.nmacc.com/performing-arts/japanese-kintsugi-at-second-nature/": "2026-12-14",
-"https://www.nmacc.com/performing-arts/japanese-lantern-art-at-second-nature/": "2026-12-14",
-"https://www.nmacc.com/performing-arts/japanese-lantern-painting-at-second-nature/": "2026-12-14",
+"https://www.nmacc.com/performing-arts/japanese-board-games-at-second-nature/": "2026-12-22",
+"https://www.nmacc.com/performing-arts/japanese-kintsugi-at-second-nature/": "2026-12-22",
+"https://www.nmacc.com/performing-arts/japanese-lantern-art-at-second-nature/": "2026-12-22",
+"https://www.nmacc.com/performing-arts/japanese-lantern-painting-at-second-nature/": "2026-12-22",
 "https://www.nmacc.com/performing-arts/navarasa-sadhana-by-kapila-venu-and-rajeev-kalamandalam/": "2026-12-15",
 "https://www.nmacc.com/performing-arts/rediscover-your-voice-with-shernaz-patel/": "2026-12-18",
 "https://www.nmacc.com/performing-arts/rungli-rungliot/": "2026-12-15",
