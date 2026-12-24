@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T11:50:47+00:00",
+ "updated_at": "2026-12-24T02:05:16+00:00",
  "movies": [
   {
    "id": "ahmedabad-avengersdoomsday",
@@ -879,7 +879,7 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/avengers-doomsday/ET00439706"
    },
    "rank": {
-    "BookMyShow": 16,
+    "BookMyShow": 0,
     "District": 0
    },
    "cert": "UA13+",
@@ -889,7 +889,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "image": "https://cdn.district.in/movies-assets/images/cinema/avenger-%20(1)-3e6ab470-d6ae-11f1-9d08-63dbb7fa7e8c.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/1_Cover-d2912bb0-8452-11f1-a030-59d1336c1fd2-d06f0c90-986a-11f1-8ee9-0b5ba3df6063.jpg",
    "formats": [
@@ -1228,7 +1228,7 @@
    },
    "rank": {
     "District": 8,
-    "BookMyShow": 25
+    "BookMyShow": 2
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/love-bite-d9071c40-f78c-11f1-bc8f-5bd272f31d42.jpg",
    "cert": "UA16+",
@@ -1253,7 +1253,7 @@
    "lang": [
     "Tamil"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "bengaluru-ramayana",
@@ -1722,13 +1722,16 @@
    "key": "moonwalk",
    "title": "Moonwalk",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/moonwalk-movie-tickets-in-bengaluru-MV175193"
+    "District": "https://www.district.in/movies/moonwalk-movie-tickets-in-bengaluru-MV175193",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/moonwalk/ET00482656"
    },
    "rank": {
-    "District": 19
+    "District": 19,
+    "BookMyShow": 4
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/Moonwalk_Poster-f299b040-cf7f-11f0-874f-d1b6f1612fea.jpg",
    "cert": "UA16+",
@@ -1754,7 +1757,7 @@
    "lang": [
     "Tamil"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "bengaluru-gunmaasterg9",
@@ -1813,14 +1816,14 @@
     "District": "https://www.district.in/movies/thagappan-movie-tickets-in-bengaluru-MV230142"
    },
    "rank": {
-    "BookMyShow": 30,
+    "BookMyShow": 3,
     "District": 21
    },
    "cert": "UA13+",
    "lang": [
     "Tamil"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "image": "https://cdn.district.in/movies-assets/images/cinema/thangappan-4dfcea30-ea2b-11f1-92d7-7352c2c3371d.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/poster-video-cover%20(10)-ad6224e0-f499-11f1-a305-8d4b1651c522.jpg",
    "formats": [
@@ -2312,13 +2315,16 @@
    "key": "iranduvaanam",
    "title": "Irandu Vaanam",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/irandu-vaanam-movie-tickets-in-bengaluru-MV212263"
+    "District": "https://www.district.in/movies/irandu-vaanam-movie-tickets-in-bengaluru-MV212263",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/irandu-vaanam/ET00518849"
    },
    "rank": {
-    "District": 31
+    "District": 31,
+    "BookMyShow": 1
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/irundu-vaanam--86629df0-b8b4-11f1-a30f-d733c60f71dc.jpg",
    "cert": "UA13+",
@@ -2337,7 +2343,7 @@
    "lang": [
     "Tamil"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 6,
@@ -2629,6 +2635,26 @@
    "seen": "2026-12-23"
   },
   {
+   "id": "bengaluru-maitri",
+   "city": "Bengaluru",
+   "key": "maitri",
+   "title": "Maitri",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/maitri/ET00515366"
+   },
+   "rank": {
+    "BookMyShow": 5
+   },
+   "cert": "UA13+",
+   "lang": [
+    "Tamil"
+   ],
+   "seen": "2026-12-24"
+  },
+  {
    "id": "bengaluru-thimmakkanamakkalu",
    "city": "Bengaluru",
    "key": "thimmakkanamakkalu",
@@ -2688,26 +2714,6 @@
     "Telugu",
     "Tamil",
     "Malayalam"
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "id": "bengaluru-maitri",
-   "city": "Bengaluru",
-   "key": "maitri",
-   "title": "Maitri",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/maitri/ET00515366"
-   },
-   "rank": {
-    "BookMyShow": 31
-   },
-   "cert": "UA13+",
-   "lang": [
-    "Tamil"
    ],
    "seen": "2026-12-22"
   },
@@ -4525,7 +4531,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/1_Cover-d2912bb0-8452-11f1-a030-59d1336c1fd2-d06f0c90-986a-11f1-8ee9-0b5ba3df6063.jpg",
    "formats": [
     "3D",
@@ -4564,7 +4570,7 @@
    },
    "rank": {
     "District": 1,
-    "BookMyShow": 2
+    "BookMyShow": 3
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/king-3-05aeefb0-fb67-11f1-bc55-f95505ccf23e.jpg",
    "cert": "UA16+",
@@ -4585,7 +4591,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-24",
     "shows": 85,
@@ -4599,13 +4605,15 @@
    "key": "dunepartthree",
    "title": "Dune: Part Three",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dune-part-three-movie-tickets-in-chennai-MV207332"
+    "District": "https://www.district.in/movies/dune-part-three-movie-tickets-in-chennai-MV207332",
+    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/dune-part-three/ET00491771"
    },
    "rank": {
-    "BookMyShow": 8,
+    "BookMyShow": 12,
     "District": 2
    },
    "cert": "UA16+",
@@ -4613,7 +4621,7 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "image": "https://cdn.district.in/movies-assets/images/cinema/poster-vertical%20(21)-23da5a10-f54f-11f1-86c6-7d86ab8253b4.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/dune3_Cover-436433c0-7b4b-11f1-909e-ebd3bed71e3c.jpg",
    "formats": [
@@ -4642,20 +4650,22 @@
    "key": "eetha",
    "title": "Eetha",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/eetha-movie-tickets-in-chennai-MV224797"
+    "District": "https://www.district.in/movies/eetha-movie-tickets-in-chennai-MV224797",
+    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/eetha/ET00502500"
    },
    "rank": {
-    "BookMyShow": 2,
+    "BookMyShow": 15,
     "District": 3
    },
    "cert": "UA16+",
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "image": "https://cdn.district.in/movies-assets/images/cinema/eetha-8a5e70b0-e7e8-11f1-b756-af9d8eac9fe6.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/Eetha_Cover-8becef30-7063-11f1-a674-fd16b95428a1-4b4ef220-d43b-11f1-bcfc-6d9ff8f3eae0.webp",
    "formats": [
@@ -4691,7 +4701,7 @@
    },
    "rank": {
     "District": 4,
-    "BookMyShow": 7
+    "BookMyShow": 9
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/ramyana%20(1)%20(1)-795b1200-d45b-11f1-bcfc-6d9ff8f3eae0.jpg",
    "cert": "U",
@@ -4715,7 +4725,7 @@
     "Telugu",
     "Malayalam"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-23",
     "shows": 7,
@@ -4773,11 +4783,11 @@
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/moonwalk-2026/ET00482656",
+    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/moonwalk/ET00482656",
     "District": "https://www.district.in/movies/moonwalk-movie-tickets-in-chennai-MV175193"
    },
    "rank": {
-    "BookMyShow": 8,
+    "BookMyShow": 5,
     "District": 6
    },
    "cert": "UA16+",
@@ -4785,7 +4795,7 @@
     "Tamil",
     "Malayalam"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "image": "https://cdn.district.in/movies-assets/images/cinema/Moonwalk_Poster-f299b040-cf7f-11f0-874f-d1b6f1612fea.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/Moonwalk_Cover-1d316a50-ea5a-11f1-9fb0-dde90da69093.jpg",
    "formats": [
@@ -4813,13 +4823,16 @@
    "key": "dada",
    "title": "Dada",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dada-movie-tickets-in-chennai-MV224943"
+    "District": "https://www.district.in/movies/dada-movie-tickets-in-chennai-MV224943",
+    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/dada/ET00519984"
    },
    "rank": {
-    "District": 7
+    "District": 7,
+    "BookMyShow": 13
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/dada-poster-8b4d6530-aa8a-11f1-a34f-db50dbb91d4f.jpg",
    "cert": "UA16+",
@@ -4839,7 +4852,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-24",
     "shows": 8,
@@ -4862,7 +4875,7 @@
    },
    "rank": {
     "District": 8,
-    "BookMyShow": 3
+    "BookMyShow": 6
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/mr-bhartat-poster-df4cdf90-ef08-11f1-bd16-bf51afa717b1.jpg",
    "cert": "U",
@@ -4882,7 +4895,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-23",
     "shows": 43,
@@ -4905,7 +4918,7 @@
    },
    "rank": {
     "District": 9,
-    "BookMyShow": 5
+    "BookMyShow": 8
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/arivu-af980510-e70e-11f1-92e9-855822977114.jpg",
    "cert": "UA13+",
@@ -4925,7 +4938,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-23",
     "shows": 17,
@@ -5048,7 +5061,7 @@
    "lang": [
     "Tamil"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-23",
     "shows": 244,
@@ -5070,7 +5083,7 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/chennai/makkal-kaavalan/ET00519986"
    },
    "rank": {
-    "BookMyShow": 4,
+    "BookMyShow": 7,
     "District": 13
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/poster-vertical%20(3)-cc9d21e0-ef2e-11f1-912d-9b3b8c8c19d5.jpg",
@@ -5078,7 +5091,7 @@
    "lang": [
     "Tamil"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/poster-video-cover%20(1)-0ecbc520-ef30-11f1-8542-c55502f48799.jpg",
    "formats": [
     "2D"
@@ -5145,13 +5158,16 @@
    "key": "kasiexpress",
    "title": "Kasi Express",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/kasi-express-movie-tickets-in-chennai-MV244264"
+    "District": "https://www.district.in/movies/kasi-express-movie-tickets-in-chennai-MV244264",
+    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/kasi-express/ET00526710"
    },
    "rank": {
-    "District": 15
+    "District": 15,
+    "BookMyShow": 11
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/kasi-express-poster-5f28f610-fd35-11f1-b202-4551496778bd.jpg",
    "cert": "UA13+",
@@ -5170,7 +5186,7 @@
    "lang": [
     "Tamil"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "chennai-thagappan",
@@ -5187,7 +5203,7 @@
    },
    "rank": {
     "District": 16,
-    "BookMyShow": 6
+    "BookMyShow": 2
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/thangappan-4dfcea30-ea2b-11f1-92d7-7352c2c3371d.jpg",
    "cert": "UA13+",
@@ -5211,7 +5227,7 @@
    "lang": [
     "Tamil"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "runtime": 143
   },
   {
@@ -5220,13 +5236,16 @@
    "key": "athimanoharam",
    "title": "Athimanoharam",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/athimanoharam-movie-tickets-in-chennai-MV228541"
+    "District": "https://www.district.in/movies/athimanoharam-movie-tickets-in-chennai-MV228541",
+    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/athimanoharam/ET00524933"
    },
    "rank": {
-    "District": 17
+    "District": 17,
+    "BookMyShow": 14
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster-b14f2fa0-8421-11f1-b4be-190ae158312e.jpg",
    "cert": "UA16+",
@@ -5252,7 +5271,7 @@
    "lang": [
     "Malayalam"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "chennai-iranduvaanam",
@@ -5260,13 +5279,16 @@
    "key": "iranduvaanam",
    "title": "Irandu Vaanam",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/irandu-vaanam-movie-tickets-in-chennai-MV212263"
+    "District": "https://www.district.in/movies/irandu-vaanam-movie-tickets-in-chennai-MV212263",
+    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/irandu-vaanam/ET00518849"
    },
    "rank": {
-    "District": 18
+    "District": 18,
+    "BookMyShow": 4
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/irundu-vaanam--86629df0-b8b4-11f1-a30f-d733c60f71dc.jpg",
    "cert": "UA13+",
@@ -5285,7 +5307,7 @@
    "lang": [
     "Tamil"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 17,
@@ -5299,13 +5321,16 @@
    "key": "reality",
    "title": "Reality",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/reality-movie-tickets-in-chennai-MV235531"
+    "District": "https://www.district.in/movies/reality-movie-tickets-in-chennai-MV235531",
+    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/reality/ET00526620"
    },
    "rank": {
-    "District": 19
+    "District": 19,
+    "BookMyShow": 16
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster-c08a64d0-c0a8-11f1-9c93-2174d917f614.jpg",
    "cert": "UA16+",
@@ -5330,7 +5355,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "chennai-avira",
@@ -5338,13 +5363,16 @@
    "key": "avira",
    "title": "Avira",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/avira-movie-tickets-in-chennai-MV240853"
+    "District": "https://www.district.in/movies/avira-movie-tickets-in-chennai-MV240853",
+    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/avira/ET00526469"
    },
    "rank": {
-    "District": 20
+    "District": 20,
+    "BookMyShow": 10
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/avira-b1f51d00-e981-11f1-82bf-37e47428ba86.jpg",
    "cert": "UA7+",
@@ -5364,7 +5392,7 @@
    "lang": [
     "Tamil"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "chennai-train",
@@ -5372,12 +5400,10 @@
    "key": "train",
    "title": "Train",
    "sources": [
-    "District",
-    "BookMyShow"
+    "District"
    ],
    "links": {
-    "District": "https://www.district.in/movies/train-movie-tickets-in-chennai-MV168832",
-    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/train/ET00522201"
+    "District": "https://www.district.in/movies/train-movie-tickets-in-chennai-MV168832"
    },
    "rank": {
     "BookMyShow": 9,
@@ -5415,12 +5441,10 @@
    "key": "vinnaithaandivaruvaayaa",
    "title": "Vinnaithaandi Varuvaayaa (2010)",
    "sources": [
-    "District",
-    "BookMyShow"
+    "District"
    ],
    "links": {
-    "District": "https://www.district.in/movies/vinnaithaandi-varuvaayaa-2010-movie-tickets-in-chennai-MV151933",
-    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/vinnaithaandi-varuvaayaa/ET00038721"
+    "District": "https://www.district.in/movies/vinnaithaandi-varuvaayaa-2010-movie-tickets-in-chennai-MV151933"
    },
    "rank": {
     "District": 22,
@@ -5450,69 +5474,6 @@
     "cinemas": 1,
     "from": 54
    }
-  },
-  {
-   "id": "chennai-606",
-   "city": "Chennai",
-   "key": "606",
-   "title": "606",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/606/ET00526297"
-   },
-   "rank": {
-    "District": 25,
-    "BookMyShow": 11
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/606-psoter-f664a440-df29-11f1-832b-f395af77baac.jpg",
-   "cert": "UA13+",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/606-11fc1670-df2a-11f1-b50f-398d4bb761c5.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Mystery",
-    "Supernatural"
-   ],
-   "runtime": 118,
-   "release": "2026-12-18",
-   "about": "A mystic circle, a sacred symbol and secrets that refuse to stay buried. This supernatural mystery sets out to blur the line between the spiritual and the unexplained, keeping its biggest questions under wraps.",
-   "trailer": "nMj6pIdRpIY",
-   "showtimes": {
-    "date": "2026-12-23",
-    "shows": 1,
-    "cinemas": 1,
-    "from": 54
-   },
-   "lang": [
-    "Tamil"
-   ],
-   "seen": "2026-12-23"
-  },
-  {
-   "id": "chennai-aotaakasamlookatara",
-   "city": "Chennai",
-   "key": "aotaakasamlookatara",
-   "title": "AOT - Aakasamlo Oka Tara",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/chennai/aot-aakasamlo-oka-tara/ET00482388"
-   },
-   "rank": {
-    "BookMyShow": 10
-   },
-   "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600/et00482388-lzaauzxgee-portrait.jpg",
-   "cert": "UA13+",
-   "lang": [
-    "Telugu",
-    "Tamil",
-    "Malayalam"
-   ],
-   "seen": "2026-12-22"
   },
   {
    "id": "coimbatore-avengersdoomsday",
@@ -5576,7 +5537,7 @@
     "District": "https://www.district.in/movies/king-movie-tickets-in-coimbatore-MV208857"
    },
    "rank": {
-    "BookMyShow": 3,
+    "BookMyShow": 2,
     "District": 1
    },
    "cert": "UA16+",
@@ -5585,7 +5546,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "image": "https://cdn.district.in/movies-assets/images/cinema/king-3-05aeefb0-fb67-11f1-bc55-f95505ccf23e.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/king-cover-e3da3040-f916-11f1-920a-b5badb08072b.jpg",
    "formats": [
@@ -5904,13 +5865,16 @@
    "key": "dada",
    "title": "Dada",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dada-movie-tickets-in-coimbatore-MV224943"
+    "District": "https://www.district.in/movies/dada-movie-tickets-in-coimbatore-MV224943",
+    "BookMyShow": "https://in.bookmyshow.com/movies/coimbatore/dada/ET00519984"
    },
    "rank": {
-    "District": 9
+    "District": 9,
+    "BookMyShow": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/dada-poster-8b4d6530-aa8a-11f1-a34f-db50dbb91d4f.jpg",
    "cert": "UA16+",
@@ -5930,7 +5894,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "coimbatore-mrbhaarath",
@@ -6143,13 +6107,16 @@
    "key": "reality",
    "title": "Reality",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/reality-movie-tickets-in-coimbatore-MV235531"
+    "District": "https://www.district.in/movies/reality-movie-tickets-in-coimbatore-MV235531",
+    "BookMyShow": "https://in.bookmyshow.com/movies/coimbatore/reality/ET00526620"
    },
    "rank": {
-    "District": 14
+    "District": 14,
+    "BookMyShow": 1
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster-c08a64d0-c0a8-11f1-9c93-2174d917f614.jpg",
    "cert": "UA16+",
@@ -6168,7 +6135,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "coimbatore-eetha",
@@ -8278,13 +8245,16 @@
    "key": "athimanoharam",
    "title": "Athimanoharam",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/athimanoharam-movie-tickets-in-guwahati-MV228541"
+    "District": "https://www.district.in/movies/athimanoharam-movie-tickets-in-guwahati-MV228541",
+    "BookMyShow": "https://in.bookmyshow.com/movies/guwahati/athimanoharam/ET00524933"
    },
    "rank": {
-    "District": 0
+    "District": 0,
+    "BookMyShow": 5
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster-b14f2fa0-8421-11f1-b4be-190ae158312e.jpg",
    "cert": "UA16+",
@@ -8304,7 +8274,7 @@
    "lang": [
     "Malayalam"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "guwahati-adrishyya",
@@ -8435,13 +8405,16 @@
    "key": "btsworldtourariranginjakartaliveviewing",
    "title": "BTS World Tour Arirang in Jakarta: Live Viewing",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/bts-world-tour-arirang-in-jakarta-live-viewing-movie-tickets-in-guwahati-MV242779"
+    "District": "https://www.district.in/movies/bts-world-tour-arirang-in-jakarta-live-viewing-movie-tickets-in-guwahati-MV242779",
+    "BookMyShow": "https://in.bookmyshow.com/movies/guwahati/bts-world-tour-arirang-in-jakarta-live-viewing/ET00526610"
    },
    "rank": {
-    "District": 2
+    "District": 2,
+    "BookMyShow": 4
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/BTS%20(2)-2de057e0-f459-11f1-b07d-01982bb8e048.jpg",
    "cert": "UA13+",
@@ -8465,7 +8438,7 @@
    "lang": [
     "Korean"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "guwahati-king",
@@ -8491,7 +8464,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/king-cover-b4116520-f85a-11f1-9399-31c9fe220475.jpg",
    "formats": [
     "2D"
@@ -8635,7 +8608,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-23",
     "shows": 56,
@@ -8708,7 +8681,7 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/dune3_Cover-3c3d9af0-7b4b-11f1-909e-ebd3bed71e3c.jpg",
    "formats": [
     "2D"
@@ -8845,7 +8818,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-23",
     "shows": 3,
@@ -11627,13 +11600,16 @@
    "key": "dada",
    "title": "Dada",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dada-movie-tickets-in-indore-MV224943"
+    "District": "https://www.district.in/movies/dada-movie-tickets-in-indore-MV224943",
+    "BookMyShow": "https://in.bookmyshow.com/movies/indore/dada/ET00519984"
    },
    "rank": {
-    "District": 4
+    "District": 4,
+    "BookMyShow": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/dada-poster-8b4d6530-aa8a-11f1-a34f-db50dbb91d4f.jpg",
    "cert": "UA16+",
@@ -11659,7 +11635,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "indore-yehpremmolliya",
@@ -16002,7 +15978,7 @@
     "District": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-mumbai-MV176735"
    },
    "rank": {
-    "BookMyShow": 2,
+    "BookMyShow": 0,
     "District": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/avenger-%20(1)-3e6ab470-d6ae-11f1-9d08-63dbb7fa7e8c.jpg",
@@ -16013,7 +15989,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/1_Cover-d2912bb0-8452-11f1-a030-59d1336c1fd2-d06f0c90-986a-11f1-8ee9-0b5ba3df6063.jpg",
    "formats": [
     "3D",
@@ -16054,7 +16030,7 @@
     "District": "https://www.district.in/movies/king-movie-tickets-in-mumbai-MV208857"
    },
    "rank": {
-    "BookMyShow": 1,
+    "BookMyShow": 3,
     "District": 1
    },
    "cert": "UA16+",
@@ -16063,7 +16039,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "image": "https://cdn.district.in/movies-assets/images/cinema/king-3-05aeefb0-fb67-11f1-bc55-f95505ccf23e.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/king-cover-b4116520-f85a-11f1-9399-31c9fe220475.jpg",
    "formats": [
@@ -16099,7 +16075,7 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/dune-part-three/ET00491771"
    },
    "rank": {
-    "BookMyShow": 3,
+    "BookMyShow": 5,
     "District": 2
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/poster-vertical%20(21)-23da5a10-f54f-11f1-86c6-7d86ab8253b4.jpg",
@@ -16108,7 +16084,7 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/dune3_Cover-436433c0-7b4b-11f1-909e-ebd3bed71e3c.jpg",
    "formats": [
     "IMAX 2D",
@@ -16146,14 +16122,14 @@
     "District": "https://www.district.in/movies/eetha-movie-tickets-in-mumbai-MV224797"
    },
    "rank": {
-    "BookMyShow": 10,
+    "BookMyShow": 4,
     "District": 3
    },
    "cert": "UA16+",
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "image": "https://cdn.district.in/movies-assets/images/cinema/eetha-8a5e70b0-e7e8-11f1-b756-af9d8eac9fe6.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/Eetha_Cover-8becef30-7063-11f1-a674-fd16b95428a1-4b4ef220-d43b-11f1-bcfc-6d9ff8f3eae0.webp",
    "formats": [
@@ -16180,13 +16156,16 @@
    "key": "iranduvaanam",
    "title": "Irandu Vaanam",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/irandu-vaanam-movie-tickets-in-mumbai-MV212263"
+    "District": "https://www.district.in/movies/irandu-vaanam-movie-tickets-in-mumbai-MV212263",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/irandu-vaanam/ET00518849"
    },
    "rank": {
-    "District": 4
+    "District": 4,
+    "BookMyShow": 2
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/irundu-vaanam--86629df0-b8b4-11f1-a30f-d733c60f71dc.jpg",
    "cert": "UA13+",
@@ -16211,7 +16190,7 @@
    "lang": [
     "Tamil"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "mumbai-athimanoharam",
@@ -16248,7 +16227,7 @@
    "lang": [
     "Malayalam"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-24",
     "shows": 16,
@@ -16271,7 +16250,7 @@
    },
    "rank": {
     "District": 6,
-    "BookMyShow": 5
+    "BookMyShow": 10
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/BTS%20(2)-2de057e0-f459-11f1-b07d-01982bb8e048.jpg",
    "cert": "UA13+",
@@ -16293,7 +16272,7 @@
    "lang": [
     "Korean"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "trailer": "xzTFYPnoum8",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/bts-cpver%20(1)-2261e450-f793-11f1-a9d7-bdc5adf2bc70.jpg"
   },
@@ -16312,7 +16291,7 @@
    },
    "rank": {
     "District": 7,
-    "BookMyShow": 13
+    "BookMyShow": 11
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/idupu-poster-adce71a0-df58-11f1-832b-f395af77baac.jpg",
    "cert": "UA16+",
@@ -16337,7 +16316,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "mumbai-ramayana",
@@ -16353,7 +16332,7 @@
     "District": "https://www.district.in/movies/ramayana-movie-tickets-in-mumbai-MV176276"
    },
    "rank": {
-    "BookMyShow": 12,
+    "BookMyShow": 7,
     "District": 8
    },
    "cert": "U",
@@ -16364,7 +16343,7 @@
     "Tamil",
     "Malayalam"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "image": "https://cdn.district.in/movies-assets/images/cinema/ramyana%20(1)%20(1)-795b1200-d45b-11f1-bcfc-6d9ff8f3eae0.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/ramayana-cover%20(1)-c456eea0-d45b-11f1-aff6-4bb7c21a2c83.jpg",
    "formats": [
@@ -16392,12 +16371,10 @@
    "key": "maitreyaa",
    "title": "Maitreyaa",
    "sources": [
-    "District",
-    "BookMyShow"
+    "District"
    ],
    "links": {
-    "District": "https://www.district.in/movies/maitreyaa-movie-tickets-in-mumbai-MV239668",
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/maitreyaa/ET00518790"
+    "District": "https://www.district.in/movies/maitreyaa-movie-tickets-in-mumbai-MV239668"
    },
    "rank": {
     "District": 9,
@@ -16461,7 +16438,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-23",
     "shows": 3,
@@ -16470,58 +16447,21 @@
    }
   },
   {
-   "id": "mumbai-lovebite",
-   "city": "Mumbai",
-   "key": "lovebite",
-   "title": "Love Bite",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/love-bite/ET00526464"
-   },
-   "rank": {
-    "District": 9,
-    "BookMyShow": 8
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/love-bite-d9071c40-f78c-11f1-bc8f-5bd272f31d42.jpg",
-   "cert": "UA16+",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/poster-video-cover%20(11)-f4f6b470-f4b6-11f1-b9ad-7d95ebf4b44f.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Comedy",
-    "Horror"
-   ],
-   "runtime": 143,
-   "release": "2026-12-18",
-   "about": "When a failed idol heist triggers a zombie outbreak in Kadiyur, Kathir and Amirtha find themselves fighting for survival. Can the villagers survive the undead chaos unleashed by one disastrous robbery?\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.",
-   "trailer": "k1tnE89PaxA",
-   "lang": [
-    "Tamil"
-   ],
-   "seen": "2026-12-23",
-   "showtimes": {
-    "date": "2026-12-23",
-    "shows": 1,
-    "cinemas": 1,
-    "from": 130
-   }
-  },
-  {
    "id": "mumbai-agent",
    "city": "Mumbai",
    "key": "agent",
    "title": "Agent (2023)",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/agent-2023-movie-tickets-in-mumbai-MV143430"
+    "District": "https://www.district.in/movies/agent-2023-movie-tickets-in-mumbai-MV143430",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/agent-2023/ET00310078"
    },
    "rank": {
-    "District": 10
+    "District": 10,
+    "BookMyShow": 17
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/agent--0f2eac30-fe03-11f1-8098-374a59ec2a47.jpg",
    "cert": "UA",
@@ -16535,9 +16475,10 @@
    ],
    "release": "2023-04-28",
    "lang": [
-    "Telugu"
+    "Telugu",
+    "Malayalam"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "runtime": 156,
    "about": "Rejected by intelligence agencies yet determined to prove himself, a reckless operative hacks his way onto a covert mission against a shadowy syndicate, only for shifting loyalties and high-stakes pursuits to turn every ally into a suspect.",
    "showtimes": {
@@ -16561,14 +16502,14 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/gunmaaster-g9/ET00452908"
    },
    "rank": {
-    "BookMyShow": 16,
+    "BookMyShow": 18,
     "District": 11
    },
    "cert": "A",
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "image": "https://cdn.district.in/movies-assets/images/cinema/gum-master-G9-1287a910-df34-11f1-a060-bd63b5e9a502.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/gunmaster--30c2eb10-df34-11f1-b715-8b6ff78de85f.jpg",
    "formats": [
@@ -16605,7 +16546,7 @@
    },
    "rank": {
     "District": 11,
-    "BookMyShow": 11
+    "BookMyShow": 6
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/amba-3521bb90-e7eb-11f1-8330-bd48ed4a1076.jpg",
    "cert": "UA16+",
@@ -16630,7 +16571,7 @@
    "lang": [
     "Gujarati"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "mumbai-jhimma3",
@@ -16647,7 +16588,7 @@
    },
    "rank": {
     "District": 12,
-    "BookMyShow": 4
+    "BookMyShow": 14
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/Jhimma3_Poster-82ce1730-357b-11f1-a05c-1f47ca0d3974.jpg",
    "cert": "UA16+",
@@ -16666,7 +16607,7 @@
    "lang": [
     "Marathi"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "runtime": 163,
    "showtimes": {
     "date": "2027-01-01",
@@ -16674,46 +16615,6 @@
     "cinemas": 3,
     "from": 149
    }
-  },
-  {
-   "id": "mumbai-abeer",
-   "city": "Mumbai",
-   "key": "abeer",
-   "title": "Abeer",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/abeer/ET00526421"
-   },
-   "rank": {
-    "District": 12,
-    "BookMyShow": 7
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/abeer-posgter-9a5dd5d0-f212-11f1-82ec-cf6d12c9f723.png",
-   "cert": "UA13+",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/abeer%20(1)-d3473b70-f212-11f1-8b02-5b6150e5c086.jpg",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Drama",
-    "Family"
-   ],
-   "runtime": 131,
-   "release": "2026-12-18",
-   "about": "Sarita, a sensitive young woman, is rejected repeatedly in marriage proposals because of her dusky complexion. When a photographer who sees beauty in the heart rather than the face enters her life, her journey of self-respect begins.",
-   "trailer": "Fxa5snGiIuY",
-   "showtimes": {
-    "date": "2026-12-20",
-    "shows": 1,
-    "cinemas": 1,
-    "from": 250
-   },
-   "lang": [
-    "Marathi"
-   ],
-   "seen": "2026-12-22"
   },
   {
    "id": "mumbai-maatrubhumimaywarrestinpeace",
@@ -16729,14 +16630,14 @@
     "District": "https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-in-mumbai-MV201390"
    },
    "rank": {
-    "BookMyShow": 14,
+    "BookMyShow": 12,
     "District": 13
    },
    "cert": "UA16+",
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "image": "https://cdn.district.in/movies-assets/images/cinema/maatrubhumi-4351bfe0-e317-11f1-8f5c-63061ed68a3c.png",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/maartubhumi-coverrr-55a6be20-e317-11f1-8a94-b33a3204e97c.jpg",
    "formats": [
@@ -16764,11 +16665,9 @@
    "key": "aadianant",
    "title": "Aadi Anant",
    "sources": [
-    "BookMyShow",
     "District"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/aadi-anant/ET00521921",
     "District": "https://www.district.in/movies/aadi-anant-movie-tickets-in-mumbai-MV235370"
    },
    "rank": {
@@ -16840,12 +16739,10 @@
    "key": "columbus",
    "title": "Columbus",
    "sources": [
-    "District",
-    "BookMyShow"
+    "District"
    ],
    "links": {
-    "District": "https://www.district.in/movies/columbus-movie-tickets-in-mumbai-MV242388",
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/columbus/ET00526511"
+    "District": "https://www.district.in/movies/columbus-movie-tickets-in-mumbai-MV242388"
    },
    "rank": {
     "District": 16,
@@ -16882,13 +16779,16 @@
    "key": "dada",
    "title": "Dada",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dada-movie-tickets-in-mumbai-MV224943"
+    "District": "https://www.district.in/movies/dada-movie-tickets-in-mumbai-MV224943",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/dada/ET00519984"
    },
    "rank": {
-    "District": 17
+    "District": 17,
+    "BookMyShow": 8
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/dada-poster-8b4d6530-aa8a-11f1-a34f-db50dbb91d4f.jpg",
    "cert": "UA16+",
@@ -16914,7 +16814,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "mumbai-reality",
@@ -16922,13 +16822,16 @@
    "key": "reality",
    "title": "Reality",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/reality-movie-tickets-in-mumbai-MV235531"
+    "District": "https://www.district.in/movies/reality-movie-tickets-in-mumbai-MV235531",
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/reality/ET00526620"
    },
    "rank": {
-    "District": 18
+    "District": 18,
+    "BookMyShow": 16
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster-c08a64d0-c0a8-11f1-9c93-2174d917f614.jpg",
    "cert": "UA16+",
@@ -16947,50 +16850,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-23"
-  },
-  {
-   "id": "mumbai-omoperationmole",
-   "city": "Mumbai",
-   "key": "omoperationmole",
-   "title": "O.M: Operation Mole",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/om-operation-mole/ET00504901"
-   },
-   "rank": {
-    "District": 37,
-    "BookMyShow": 17
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/OM--aa4a17e0-e03f-11f1-9a38-cbf7efe34ad4.jpg",
-   "cert": "UA16+",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/OM-cover%20(1)-e32b4020-e03f-11f1-b2d9-cbe6fb95f8c5-ec89d600-e40d-11f1-aa38-896ebc50bd4c.webp",
-   "formats": [
-    "2D"
-   ],
-   "genres": [
-    "Action",
-    "Drama",
-    "Thriller"
-   ],
-   "runtime": 179,
-   "release": "2026-11-20",
-   "about": "In the forests of Tiruvannamalai, an undercover mission to rescue 20 arrested woodcutters draws an operative into the world of a powerful red-sandalwood syndicate and a dangerous clash with the law of criminals.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'ADX by PostX' app.",
-   "trailer": "6ov8KjUENv0",
-   "lang": [
-    "Hindi",
-    "Tamil",
-    "Telugu"
-   ],
-   "seen": "2026-12-22",
-   "showtimes": {
-    "date": "2026-12-03",
-    "shows": 2,
-    "cinemas": 2,
-    "from": 149
-   }
+   "seen": "2026-12-24"
   },
   {
    "id": "mumbai-redlorryfilmfestival2027",
@@ -17004,11 +16864,11 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/red-lorry-film-festival-2027/ET00526586"
    },
    "rank": {
-    "BookMyShow": 0
+    "BookMyShow": 1
    },
    "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600/et00526586-jrxxuwxnur-portrait.jpg",
    "lang": [],
-   "seen": "2026-12-22"
+   "seen": "2026-12-24"
   },
   {
    "id": "mumbai-dilwaledulhanialejayenge",
@@ -17022,55 +16882,13 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/dilwale-dulhania-le-jayenge/ET00000652"
    },
    "rank": {
-    "BookMyShow": 18
+    "BookMyShow": 13
    },
    "cert": "U",
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "id": "mumbai-dhoom3",
-   "city": "Mumbai",
-   "key": "dhoom3",
-   "title": "Dhoom: 3",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/dhoom-3/ET00007674"
-   },
-   "rank": {
-    "BookMyShow": 19
-   },
-   "cert": "UA",
-   "lang": [
-    "Hindi",
-    "Telugu",
-    "Tamil"
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "id": "mumbai-munnamichael",
-   "city": "Mumbai",
-   "key": "munnamichael",
-   "title": "Munna Michael",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/munna-michael/ET00043705"
-   },
-   "rank": {
-    "BookMyShow": 20
-   },
-   "cert": "UA",
-   "lang": [
-    "Hindi"
-   ],
-   "seen": "2026-12-22"
+   "seen": "2026-12-24"
   },
   {
    "id": "nagpur-avengersdoomsday",
@@ -19234,7 +19052,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-23",
     "shows": 222,
@@ -19302,7 +19120,7 @@
    },
    "rank": {
     "District": 2,
-    "BookMyShow": 3
+    "BookMyShow": 2
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/poster-vertical%20(21)-23da5a10-f54f-11f1-86c6-7d86ab8253b4.jpg",
    "cert": "UA16+",
@@ -19325,7 +19143,7 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-23",
     "shows": 20,
@@ -19494,13 +19312,16 @@
    "key": "dada",
    "title": "Dada",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dada-movie-tickets-in-surat-MV224943"
+    "District": "https://www.district.in/movies/dada-movie-tickets-in-surat-MV224943",
+    "BookMyShow": "https://in.bookmyshow.com/movies/surat/dada/ET00519984"
    },
    "rank": {
-    "District": 6
+    "District": 6,
+    "BookMyShow": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/dada-poster-8b4d6530-aa8a-11f1-a34f-db50dbb91d4f.jpg",
    "cert": "UA16+",
@@ -19526,7 +19347,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   {
    "id": "surat-maatrubhumimaywarrestinpeace",
@@ -20309,7 +20130,7 @@
    },
    "rank": {
     "District": 4,
-    "BookMyShow": 2
+    "BookMyShow": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/amba-3521bb90-e7eb-11f1-8330-bd48ed4a1076.jpg",
    "cert": "UA16+",
@@ -20328,7 +20149,7 @@
    "lang": [
     "Gujarati"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-23",
     "shows": 130,
@@ -20351,7 +20172,7 @@
    },
    "rank": {
     "District": 5,
-    "BookMyShow": 5
+    "BookMyShow": 1
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/king-of-salar-8a2b24e0-e378-11f1-a142-f76f54900d69.jpg",
    "cert": "U",
@@ -20370,7 +20191,7 @@
    "lang": [
     "Gujarati"
    ],
-   "seen": "2026-12-23",
+   "seen": "2026-12-24",
    "showtimes": {
     "date": "2026-12-23",
     "shows": 20,
