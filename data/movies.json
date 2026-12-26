@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T11:50:41+00:00",
+ "updated_at": "2026-12-26T02:02:17+00:00",
  "movies": [
   {
    "id": "ahmedabad-king",
@@ -873,7 +873,7 @@
    },
    "rank": {
     "District": 0,
-    "BookMyShow": 17
+    "BookMyShow": 11
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/king-3-05aeefb0-fb67-11f1-bc55-f95505ccf23e.jpg",
    "cert": "UA16+",
@@ -901,7 +901,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "bengaluru-avengersdoomsday",
@@ -927,7 +927,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "image": "https://cdn.district.in/movies-assets/images/cinema/avenger-%20(1)-3e6ab470-d6ae-11f1-9d08-63dbb7fa7e8c.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/1_Cover-d2912bb0-8452-11f1-a030-59d1336c1fd2-d06f0c90-986a-11f1-8ee9-0b5ba3df6063.jpg",
    "formats": [
@@ -1000,13 +1000,15 @@
    "key": "dunepartthree",
    "title": "Dune: Part Three",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dune-part-three-movie-tickets-in-bengaluru-MV207332"
+    "District": "https://www.district.in/movies/dune-part-three-movie-tickets-in-bengaluru-MV207332",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/dune-part-three/ET00491771"
    },
    "rank": {
-    "BookMyShow": 26,
+    "BookMyShow": 13,
     "District": 3
    },
    "cert": "UA16+",
@@ -1014,7 +1016,7 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "image": "https://cdn.district.in/movies-assets/images/cinema/poster-vertical%20(21)-23da5a10-f54f-11f1-86c6-7d86ab8253b4.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/dune3_Cover-436433c0-7b4b-11f1-909e-ebd3bed71e3c.jpg",
    "formats": [
@@ -1054,7 +1056,7 @@
    },
    "rank": {
     "District": 4,
-    "BookMyShow": 32
+    "BookMyShow": 12
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster-b14f2fa0-8421-11f1-b4be-190ae158312e.jpg",
    "cert": "UA16+",
@@ -1080,7 +1082,7 @@
    "lang": [
     "Malayalam"
    ],
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "bengaluru-dada",
@@ -1088,13 +1090,16 @@
    "key": "dada",
    "title": "Dada",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/dada-movie-tickets-in-bengaluru-MV224943"
+    "District": "https://www.district.in/movies/dada-movie-tickets-in-bengaluru-MV224943",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/dada/ET00519984"
    },
    "rank": {
-    "District": 5
+    "District": 5,
+    "BookMyShow": 14
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/dada-poster-8b4d6530-aa8a-11f1-a34f-db50dbb91d4f.jpg",
    "cert": "UA16+",
@@ -1114,7 +1119,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 119,
@@ -1170,13 +1175,16 @@
    "key": "annafrommexico",
    "title": "Anna from Mexico",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/anna-from-mexico-movie-tickets-in-bengaluru-MV220211"
+    "District": "https://www.district.in/movies/anna-from-mexico-movie-tickets-in-bengaluru-MV220211",
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/anna-from-mexico/ET00524961"
    },
    "rank": {
-    "District": 7
+    "District": 7,
+    "BookMyShow": 1
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/anna-from-maxico-a21edcb0-fe01-11f1-aba7-271433ac7106.jpg",
    "cert": "UA16+",
@@ -1202,7 +1210,7 @@
    "lang": [
     "Kannada"
    ],
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "bengaluru-simhadri",
@@ -1258,7 +1266,7 @@
    },
    "rank": {
     "District": 9,
-    "BookMyShow": 0
+    "BookMyShow": 2
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/hublali-c1acd7e0-ea41-11f1-92d7-7352c2c3371d.jpg",
    "cert": "UA16+",
@@ -1277,7 +1285,7 @@
    "lang": [
     "Kannada"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 30,
@@ -1299,14 +1307,14 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/eetha/ET00502500"
    },
    "rank": {
-    "BookMyShow": 18,
+    "BookMyShow": 15,
     "District": 10
    },
    "cert": "UA16+",
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "image": "https://cdn.district.in/movies-assets/images/cinema/eetha-8a5e70b0-e7e8-11f1-b756-af9d8eac9fe6.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/Eetha_Cover-8becef30-7063-11f1-a674-fd16b95428a1-4b4ef220-d43b-11f1-bcfc-6d9ff8f3eae0.webp",
    "formats": [
@@ -1588,7 +1596,7 @@
    },
    "rank": {
     "District": 16,
-    "BookMyShow": 3
+    "BookMyShow": 5
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/Jockey-42--363a83a0-8f0c-11f1-8a80-4558f072d447.jpg",
    "cert": "UA16+",
@@ -1607,7 +1615,7 @@
    "lang": [
     "Kannada"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 3,
@@ -1630,7 +1638,7 @@
    },
    "rank": {
     "District": 17,
-    "BookMyShow": 7
+    "BookMyShow": 9
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/marrige-party-294a6e90-ddbc-11f1-b32a-cdccf225bd82.jpg",
    "cert": "UA16+",
@@ -1650,7 +1658,7 @@
    "lang": [
     "Kannada"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 1,
@@ -1673,7 +1681,7 @@
    },
    "rank": {
     "District": 18,
-    "BookMyShow": 6
+    "BookMyShow": 8
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/navu-32033350-f469-11f1-95a6-77c0a87342c1.jpg",
    "cert": "UA13+",
@@ -1698,7 +1706,7 @@
    "lang": [
     "Kannada"
    ],
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "bengaluru-thagappan",
@@ -1924,7 +1932,7 @@
    },
    "rank": {
     "District": 21,
-    "BookMyShow": 15
+    "BookMyShow": 10
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster%20(34)-b084d340-b680-11f1-b5c6-a555d1105f35.jpg",
    "cert": "UA16+",
@@ -1943,7 +1951,7 @@
    "lang": [
     "Kannada"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 1,
@@ -2006,7 +2014,7 @@
    },
    "rank": {
     "District": 22,
-    "BookMyShow": 5
+    "BookMyShow": 6
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/pabbar-d2c328b0-d1e4-11f1-9551-7f915f1b4608.jpg",
    "cert": "UA16+",
@@ -2031,7 +2039,7 @@
    "lang": [
     "Kannada"
    ],
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "bengaluru-ravenn",
@@ -2210,7 +2218,7 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/ramayana/ET00451914"
    },
    "rank": {
-    "BookMyShow": 1,
+    "BookMyShow": 3,
     "District": 25
    },
    "cert": "U",
@@ -2221,7 +2229,7 @@
     "Tamil",
     "Malayalam"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "image": "https://cdn.district.in/movies-assets/images/cinema/ramyana%20(1)%20(1)-795b1200-d45b-11f1-bcfc-6d9ff8f3eae0.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/ramayana-cover%20(1)-c456eea0-d45b-11f1-aff6-4bb7c21a2c83.jpg",
    "formats": [
@@ -2296,14 +2304,14 @@
     "District": "https://www.district.in/movies/mr-mrs-rajahuli-movie-tickets-in-bengaluru-MV233832"
    },
    "rank": {
-    "BookMyShow": 8,
+    "BookMyShow": 4,
     "District": 26
    },
    "cert": "UA16+",
    "lang": [
     "Kannada"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "image": "https://cdn.district.in/movies-assets/images/cinema/mr-mrs-rajanhulli-d1328890-b8b4-11f1-ba73-efdbe81172ba.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/mr.-mrs-rajahuli-cover-d7466e50-b8b3-11f1-9ee8-b1bad6381e7e.jpg",
    "formats": [
@@ -2586,6 +2594,26 @@
     "Tamil"
    ],
    "seen": "2026-12-24"
+  },
+  {
+   "id": "bengaluru-minusone",
+   "city": "Bengaluru",
+   "key": "minusone",
+   "title": "Minus One",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/bengaluru/minus-one/ET00300504"
+   },
+   "rank": {
+    "BookMyShow": 7
+   },
+   "cert": "UA",
+   "lang": [
+    "Kannada"
+   ],
+   "seen": "2026-12-26"
   },
   {
    "id": "bengaluru-thimmakkanamakkalu",
@@ -4758,7 +4786,7 @@
    },
    "rank": {
     "District": 7,
-    "BookMyShow": 14
+    "BookMyShow": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster-b14f2fa0-8421-11f1-b4be-190ae158312e.jpg",
    "cert": "UA16+",
@@ -4784,7 +4812,7 @@
    "lang": [
     "Malayalam"
    ],
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "chennai-ramayana",
@@ -5637,7 +5665,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 1,
@@ -5761,7 +5789,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 3,
@@ -7149,13 +7177,16 @@
    "key": "annafrommexico",
    "title": "Anna from Mexico",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/anna-from-mexico-movie-tickets-in-delhi-ncr-MV220211"
+    "District": "https://www.district.in/movies/anna-from-mexico-movie-tickets-in-delhi-ncr-MV220211",
+    "BookMyShow": "https://in.bookmyshow.com/movies/national-capital-region-ncr/anna-from-mexico/ET00524961"
    },
    "rank": {
-    "District": 8
+    "District": 8,
+    "BookMyShow": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/anna-from-maxico-a21edcb0-fe01-11f1-aba7-271433ac7106.jpg",
    "cert": "UA16+",
@@ -7175,7 +7206,7 @@
    "lang": [
     "Kannada"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 2,
@@ -9189,13 +9220,16 @@
    "key": "athimanoharam",
    "title": "Athimanoharam",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/athimanoharam-movie-tickets-in-hyderabad-MV228541"
+    "District": "https://www.district.in/movies/athimanoharam-movie-tickets-in-hyderabad-MV228541",
+    "BookMyShow": "https://in.bookmyshow.com/movies/hyderabad/athimanoharam/ET00524933"
    },
    "rank": {
-    "District": 4
+    "District": 4,
+    "BookMyShow": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster-b14f2fa0-8421-11f1-b4be-190ae158312e.jpg",
    "cert": "UA16+",
@@ -9215,7 +9249,7 @@
    "lang": [
     "Malayalam"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 19,
@@ -12512,7 +12546,7 @@
     "Telugu",
     "Malayalam"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 39,
@@ -12598,7 +12632,7 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 12,
@@ -15743,7 +15777,7 @@
     "District": "https://www.district.in/movies/king-movie-tickets-in-mumbai-MV208857"
    },
    "rank": {
-    "BookMyShow": 3,
+    "BookMyShow": 5,
     "District": 0
    },
    "cert": "UA16+",
@@ -15752,7 +15786,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "image": "https://cdn.district.in/movies-assets/images/cinema/king-3-05aeefb0-fb67-11f1-bc55-f95505ccf23e.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/king-cover-b4116520-f85a-11f1-9399-31c9fe220475.jpg",
    "formats": [
@@ -15788,7 +15822,7 @@
     "District": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-mumbai-MV176735"
    },
    "rank": {
-    "BookMyShow": 0,
+    "BookMyShow": 4,
     "District": 1
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/avenger-%20(1)-3e6ab470-d6ae-11f1-9d08-63dbb7fa7e8c.jpg",
@@ -15799,7 +15833,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/1_Cover-d2912bb0-8452-11f1-a030-59d1336c1fd2-d06f0c90-986a-11f1-8ee9-0b5ba3df6063.jpg",
    "formats": [
     "3D",
@@ -15840,7 +15874,7 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/dune-part-three/ET00491771"
    },
    "rank": {
-    "BookMyShow": 5,
+    "BookMyShow": 13,
     "District": 2
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/poster-vertical%20(21)-23da5a10-f54f-11f1-86c6-7d86ab8253b4.jpg",
@@ -15849,7 +15883,7 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/dune3_Cover-436433c0-7b4b-11f1-909e-ebd3bed71e3c.jpg",
    "formats": [
     "IMAX 2D",
@@ -15886,14 +15920,14 @@
     "District": "https://www.district.in/movies/eetha-movie-tickets-in-mumbai-MV224797"
    },
    "rank": {
-    "BookMyShow": 4,
+    "BookMyShow": 6,
     "District": 3
    },
    "cert": "UA16+",
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "image": "https://cdn.district.in/movies-assets/images/cinema/eetha-8a5e70b0-e7e8-11f1-b756-af9d8eac9fe6.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/Eetha_Cover-8becef30-7063-11f1-a674-fd16b95428a1-4b4ef220-d43b-11f1-bcfc-6d9ff8f3eae0.webp",
    "formats": [
@@ -15929,7 +15963,7 @@
    },
    "rank": {
     "District": 4,
-    "BookMyShow": 16
+    "BookMyShow": 1
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster-c08a64d0-c0a8-11f1-9c93-2174d917f614.jpg",
    "cert": "UA16+",
@@ -15948,7 +15982,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 2,
@@ -15962,12 +15996,10 @@
    "key": "btsworldtourariranginjakartaliveviewing",
    "title": "BTS World Tour Arirang in Jakarta: Live Viewing",
    "sources": [
-    "District",
-    "BookMyShow"
+    "District"
    ],
    "links": {
-    "District": "https://www.district.in/movies/bts-world-tour-arirang-in-jakarta-live-viewing-movie-tickets-in-mumbai-MV242779",
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/bts-world-tour-arirang-in-jakarta-live-viewing/ET00526610"
+    "District": "https://www.district.in/movies/bts-world-tour-arirang-in-jakarta-live-viewing-movie-tickets-in-mumbai-MV242779"
    },
    "rank": {
     "District": 5,
@@ -16012,7 +16044,7 @@
    },
    "rank": {
     "District": 6,
-    "BookMyShow": 2
+    "BookMyShow": 12
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/irundu-vaanam--86629df0-b8b4-11f1-a30f-d733c60f71dc.jpg",
    "cert": "UA13+",
@@ -16037,7 +16069,7 @@
    "lang": [
     "Tamil"
    ],
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "mumbai-ramayana",
@@ -16053,7 +16085,7 @@
     "District": "https://www.district.in/movies/ramayana-movie-tickets-in-mumbai-MV176276"
    },
    "rank": {
-    "BookMyShow": 7,
+    "BookMyShow": 8,
     "District": 7
    },
    "cert": "U",
@@ -16064,7 +16096,7 @@
     "Tamil",
     "Malayalam"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "image": "https://cdn.district.in/movies-assets/images/cinema/ramyana%20(1)%20(1)-795b1200-d45b-11f1-bcfc-6d9ff8f3eae0.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/ramayana-cover%20(1)-c456eea0-d45b-11f1-aff6-4bb7c21a2c83.jpg",
    "formats": [
@@ -16101,7 +16133,7 @@
    },
    "rank": {
     "District": 8,
-    "BookMyShow": 8
+    "BookMyShow": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/dada-poster-8b4d6530-aa8a-11f1-a34f-db50dbb91d4f.jpg",
    "cert": "UA16+",
@@ -16127,7 +16159,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "mumbai-yehpremmolliya",
@@ -16142,7 +16174,7 @@
    },
    "rank": {
     "District": 9,
-    "BookMyShow": 15
+    "BookMyShow": 10
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/yeh-prem-mol-liya-13ead270-e3dd-11f1-a7f9-e72675a58980.jpg",
    "cert": "UA13+",
@@ -16162,7 +16194,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-24",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-23",
     "shows": 3,
@@ -16176,12 +16208,10 @@
    "key": "athimanoharam",
    "title": "Athimanoharam",
    "sources": [
-    "District",
-    "BookMyShow"
+    "District"
    ],
    "links": {
-    "District": "https://www.district.in/movies/athimanoharam-movie-tickets-in-mumbai-MV228541",
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/athimanoharam/ET00524933"
+    "District": "https://www.district.in/movies/athimanoharam-movie-tickets-in-mumbai-MV228541"
    },
    "rank": {
     "District": 9,
@@ -16219,12 +16249,10 @@
    "key": "amba",
    "title": "Amba",
    "sources": [
-    "District",
-    "BookMyShow"
+    "District"
    ],
    "links": {
-    "District": "https://www.district.in/movies/amba-movie-tickets-in-mumbai-MV231709",
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/amba/ET00514117"
+    "District": "https://www.district.in/movies/amba-movie-tickets-in-mumbai-MV231709"
    },
    "rank": {
     "District": 10,
@@ -16270,7 +16298,7 @@
    },
    "rank": {
     "District": 11,
-    "BookMyShow": 11
+    "BookMyShow": 2
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/idupu-poster-adce71a0-df58-11f1-832b-f395af77baac.jpg",
    "cert": "UA16+",
@@ -16295,7 +16323,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "mumbai-gunmaasterg9",
@@ -16309,14 +16337,14 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/gunmaaster-g9/ET00452908"
    },
    "rank": {
-    "BookMyShow": 18,
+    "BookMyShow": 7,
     "District": 11
    },
    "cert": "A",
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-24",
+   "seen": "2026-12-26",
    "image": "https://cdn.district.in/movies-assets/images/cinema/gum-master-G9-1287a910-df34-11f1-a060-bd63b5e9a502.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/gunmaster--30c2eb10-df34-11f1-b715-8b6ff78de85f.jpg",
    "formats": [
@@ -16353,7 +16381,7 @@
    },
    "rank": {
     "District": 12,
-    "BookMyShow": 17
+    "BookMyShow": 3
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/agent--0f2eac30-fe03-11f1-8098-374a59ec2a47.jpg",
    "cert": "UA",
@@ -16370,7 +16398,7 @@
     "Telugu",
     "Malayalam"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "runtime": 156,
    "about": "Rejected by intelligence agencies yet determined to prove himself, a reckless operative hacks his way onto a covert mission against a shadowy syndicate, only for shifting loyalties and high-stakes pursuits to turn every ally into a suspect.",
    "showtimes": {
@@ -16388,12 +16416,10 @@
    "key": "jhimma3",
    "title": "Jhimma 3",
    "sources": [
-    "District",
-    "BookMyShow"
+    "District"
    ],
    "links": {
-    "District": "https://www.district.in/movies/jhimma-3-movie-tickets-in-mumbai-MV218947",
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/jhimma-3/ET00501318"
+    "District": "https://www.district.in/movies/jhimma-3-movie-tickets-in-mumbai-MV218947"
    },
    "rank": {
     "District": 13,
@@ -16437,14 +16463,14 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/maatrubhumi-may-war-rest-in-peace/ET00452351"
    },
    "rank": {
-    "BookMyShow": 12,
+    "BookMyShow": 9,
     "District": 13
    },
    "cert": "UA16+",
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-24",
+   "seen": "2026-12-26",
    "image": "https://cdn.district.in/movies-assets/images/cinema/maatrubhumi-4351bfe0-e317-11f1-8f5c-63061ed68a3c.png",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/maartubhumi-coverrr-55a6be20-e317-11f1-8a94-b33a3204e97c.jpg",
    "formats": [
@@ -16467,24 +16493,6 @@
    }
   },
   {
-   "id": "mumbai-redlorryfilmfestival2027",
-   "city": "Mumbai",
-   "key": "redlorryfilmfestival2027",
-   "title": "Red Lorry Film Festival 2027",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/red-lorry-film-festival-2027/ET00526586"
-   },
-   "rank": {
-    "BookMyShow": 1
-   },
-   "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600/et00526586-jrxxuwxnur-portrait.jpg",
-   "lang": [],
-   "seen": "2026-12-24"
-  },
-  {
    "id": "mumbai-dilwaledulhanialejayenge",
    "city": "Mumbai",
    "key": "dilwaledulhanialejayenge",
@@ -16496,13 +16504,34 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/dilwale-dulhania-le-jayenge/ET00000652"
    },
    "rank": {
-    "BookMyShow": 13
+    "BookMyShow": 11
    },
    "cert": "U",
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-24"
+   "seen": "2026-12-26"
+  },
+  {
+   "id": "mumbai-bokshi",
+   "city": "Mumbai",
+   "key": "bokshi",
+   "title": "Bokshi",
+   "sources": [
+    "BookMyShow"
+   ],
+   "links": {
+    "BookMyShow": "https://in.bookmyshow.com/movies/mumbai/bokshi/ET00514204"
+   },
+   "rank": {
+    "BookMyShow": 14
+   },
+   "image": "https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600/et00514204-lsgwhgegvp-portrait.jpg",
+   "cert": "A",
+   "lang": [
+    "English"
+   ],
+   "seen": "2026-12-26"
   },
   {
    "id": "nagpur-king",
@@ -16519,7 +16548,7 @@
    },
    "rank": {
     "District": 0,
-    "BookMyShow": 0
+    "BookMyShow": 1
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/king-3-05aeefb0-fb67-11f1-bc55-f95505ccf23e.jpg",
    "cert": "UA16+",
@@ -16546,7 +16575,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "nagpur-avengersdoomsday",
@@ -16563,7 +16592,7 @@
    },
    "rank": {
     "District": 1,
-    "BookMyShow": 1
+    "BookMyShow": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/avenger-%20(1)-3e6ab470-d6ae-11f1-9d08-63dbb7fa7e8c.jpg",
    "cert": "UA13+",
@@ -16588,7 +16617,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 9,
@@ -16632,7 +16661,7 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 1,
@@ -16646,13 +16675,16 @@
    "key": "athimanoharam",
    "title": "Athimanoharam",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/athimanoharam-movie-tickets-in-nagpur-MV228541"
+    "District": "https://www.district.in/movies/athimanoharam-movie-tickets-in-nagpur-MV228541",
+    "BookMyShow": "https://in.bookmyshow.com/movies/nagpur/athimanoharam/ET00524933"
    },
    "rank": {
-    "District": 3
+    "District": 3,
+    "BookMyShow": 4
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/_Poster-b14f2fa0-8421-11f1-b4be-190ae158312e.jpg",
    "cert": "UA16+",
@@ -16678,51 +16710,7 @@
    "lang": [
     "Malayalam"
    ],
-   "seen": "2026-12-25"
-  },
-  {
-   "id": "nagpur-ramayana",
-   "city": "Nagpur",
-   "key": "ramayana",
-   "title": "Ramayana",
-   "sources": [
-    "BookMyShow"
-   ],
-   "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/nagpur/ramayana/ET00451914"
-   },
-   "rank": {
-    "District": 3,
-    "BookMyShow": 5
-   },
-   "image": "https://cdn.district.in/movies-assets/images/cinema/ramyana%20(1)%20(1)-795b1200-d45b-11f1-bcfc-6d9ff8f3eae0.jpg",
-   "cert": "U",
-   "cover": "https://cdn.district.in/movies-assets/images/cinema/ramayana-cover%20(1)-c456eea0-d45b-11f1-aff6-4bb7c21a2c83.jpg",
-   "formats": [
-    "3D"
-   ],
-   "genres": [
-    "Epic",
-    "Mythological"
-   ],
-   "runtime": 195,
-   "release": "2026-11-05",
-   "about": "When Rakshasa emperor Ravana, invincible to all but man, conquers the three worlds, Lord Vishnu descends as noble prince Rama. Bound by his father's vow, Rama enters perilous exile with virtuous Sita and devoted Lakshmana. When Ravana abducts Sita, God in human form rises to fight the greatest war ever.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.",
-   "trailer": "ATXNE61Y4RU",
-   "lang": [
-    "Hindi",
-    "Kannada",
-    "Telugu",
-    "Tamil",
-    "Malayalam"
-   ],
-   "seen": "2026-12-23",
-   "showtimes": {
-    "date": "2026-12-23",
-    "shows": 2,
-    "cinemas": 1,
-    "from": 250
-   }
+   "seen": "2026-12-26"
   },
   {
    "id": "nagpur-btsworldtourariranginjakartaliveviewing",
@@ -16730,14 +16718,16 @@
    "key": "btsworldtourariranginjakartaliveviewing",
    "title": "BTS World Tour Arirang in Jakarta: Live Viewing",
    "sources": [
-    "District"
+    "District",
+    "BookMyShow"
    ],
    "links": {
-    "District": "https://www.district.in/movies/bts-world-tour-arirang-in-jakarta-live-viewing-movie-tickets-in-nagpur-MV242779"
+    "District": "https://www.district.in/movies/bts-world-tour-arirang-in-jakarta-live-viewing-movie-tickets-in-nagpur-MV242779",
+    "BookMyShow": "https://in.bookmyshow.com/movies/nagpur/bts-world-tour-arirang-in-jakarta-live-viewing/ET00526610"
    },
    "rank": {
     "District": 4,
-    "BookMyShow": 8
+    "BookMyShow": 6
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/BTS%20(2)-2de057e0-f459-11f1-b07d-01982bb8e048.jpg",
    "cert": "UA13+",
@@ -16755,7 +16745,7 @@
    "lang": [
     "Korean"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-29",
     "shows": 1,
@@ -16797,7 +16787,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 9,
@@ -16806,23 +16796,24 @@
    }
   },
   {
-   "id": "nagpur-baisakhiwalamela",
+   "id": "nagpur-jhimma3",
    "city": "Nagpur",
-   "key": "baisakhiwalamela",
-   "title": "Baisakhi Wala Mela",
+   "key": "jhimma3",
+   "title": "Jhimma 3",
    "sources": [
     "BookMyShow"
    ],
    "links": {
-    "BookMyShow": "https://in.bookmyshow.com/movies/nagpur/baisakhi-wala-mela/ET00526703"
+    "BookMyShow": "https://in.bookmyshow.com/movies/nagpur/jhimma-3/ET00501318"
    },
    "rank": {
-    "BookMyShow": 4
+    "BookMyShow": 5
    },
+   "cert": "UA16+",
    "lang": [
-    "Hindi"
+    "Marathi"
    ],
-   "seen": "2026-12-22"
+   "seen": "2026-12-26"
   },
   {
    "id": "pune-king",
@@ -16838,7 +16829,7 @@
     "District": "https://www.district.in/movies/king-movie-tickets-in-pune-MV208857"
    },
    "rank": {
-    "BookMyShow": 0,
+    "BookMyShow": 1,
     "District": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/king-3-05aeefb0-fb67-11f1-bc55-f95505ccf23e.jpg",
@@ -16848,7 +16839,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/king-cover-b4116520-f85a-11f1-9399-31c9fe220475.jpg",
    "formats": [
     "2D",
@@ -16883,7 +16874,7 @@
     "BookMyShow": "https://in.bookmyshow.com/movies/pune/avengers-doomsday/ET00439706"
    },
    "rank": {
-    "BookMyShow": 1,
+    "BookMyShow": 0,
     "District": 1
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/avenger-%20(1)-3e6ab470-d6ae-11f1-9d08-63dbb7fa7e8c.jpg",
@@ -16894,7 +16885,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/1_Cover-d2912bb0-8452-11f1-a030-59d1336c1fd2-d06f0c90-986a-11f1-8ee9-0b5ba3df6063.jpg",
    "formats": [
     "3D",
@@ -16982,7 +16973,7 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "image": "https://cdn.district.in/movies-assets/images/cinema/poster-vertical%20(21)-23da5a10-f54f-11f1-86c6-7d86ab8253b4.jpg",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/dune3_Cover-436433c0-7b4b-11f1-909e-ebd3bed71e3c.jpg",
    "formats": [
@@ -17109,7 +17100,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/Eetha_Cover-8becef30-7063-11f1-a674-fd16b95428a1-4b4ef220-d43b-11f1-bcfc-6d9ff8f3eae0.webp",
    "formats": [
     "2D"
@@ -17630,7 +17621,7 @@
     "Tamil",
     "Malayalam"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/ramayana-cover%20(1)-c456eea0-d45b-11f1-aff6-4bb7c21a2c83.jpg",
    "formats": [
     "3D"
@@ -18703,7 +18694,7 @@
     "District": "https://www.district.in/movies/king-movie-tickets-in-surat-MV208857"
    },
    "rank": {
-    "BookMyShow": 0,
+    "BookMyShow": 1,
     "District": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/king-3-05aeefb0-fb67-11f1-bc55-f95505ccf23e.jpg",
@@ -18713,7 +18704,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "cover": "https://cdn.district.in/movies-assets/images/cinema/king-cover-b4116520-f85a-11f1-9399-31c9fe220475.jpg",
    "formats": [
     "2D",
@@ -18749,7 +18740,7 @@
    },
    "rank": {
     "District": 1,
-    "BookMyShow": 1
+    "BookMyShow": 0
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/avenger-%20(1)-3e6ab470-d6ae-11f1-9d08-63dbb7fa7e8c.jpg",
    "cert": "UA13+",
@@ -18775,7 +18766,7 @@
     "Tamil",
     "Telugu"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 122,
@@ -18798,7 +18789,7 @@
    },
    "rank": {
     "District": 2,
-    "BookMyShow": 2
+    "BookMyShow": 3
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/poster-vertical%20(21)-23da5a10-f54f-11f1-86c6-7d86ab8253b4.jpg",
    "cert": "UA16+",
@@ -18821,7 +18812,7 @@
     "English",
     "Hindi"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 7,
@@ -18863,7 +18854,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 28,
@@ -18988,7 +18979,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 1,
@@ -19050,7 +19041,7 @@
    },
    "rank": {
     "District": 7,
-    "BookMyShow": 6
+    "BookMyShow": 5
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/maatrubhumi-4351bfe0-e317-11f1-8f5c-63061ed68a3c.png",
    "cert": "UA16+",
@@ -19070,7 +19061,7 @@
    "lang": [
     "Hindi"
    ],
-   "seen": "2026-12-25",
+   "seen": "2026-12-26",
    "showtimes": {
     "date": "2026-12-25",
     "shows": 1,
@@ -19261,7 +19252,7 @@
    },
    "rank": {
     "District": 10,
-    "BookMyShow": 0
+    "BookMyShow": 6
    },
    "image": "https://cdn.district.in/movies-assets/images/cinema/dada-poster-8b4d6530-aa8a-11f1-a34f-db50dbb91d4f.jpg",
    "cert": "UA16+",
@@ -19287,7 +19278,7 @@
    "lang": [
     "Telugu"
    ],
-   "seen": "2026-12-25"
+   "seen": "2026-12-26"
   },
   {
    "id": "surat-premnisantakukadi",
