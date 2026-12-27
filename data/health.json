@@ -1,7 +1,7 @@
 {
  "coverage": {
   "BookMyShow": {
-   "at": "2026-12-27T06:08:11Z",
+   "at": "2026-12-27T10:00:32Z",
    "listed": 7423,
    "unread": 0,
    "watched_unread": 0
@@ -16,14 +16,11 @@
  "sources": {
   "BookMyShow": {
    "by": "proxy",
-   "count": 845,
-   "failed_cities": [
-    "Hyderabad"
-   ],
-   "last_ok": "2026-12-27T06:08:11Z",
-   "last_run": "2026-12-27T06:08:11Z",
+   "count": 831,
+   "failed_cities": [],
+   "last_ok": "2026-12-27T10:00:32Z",
+   "last_run": "2026-12-27T10:00:32Z",
    "recent": [
-    804,
     842,
     818,
     873,
@@ -36,24 +33,25 @@
     1030,
     1029,
     826,
-    845
+    845,
+    831
    ]
   },
   "BookMyShow Plays": {
    "by": "proxy",
-   "count": 214,
+   "count": 195,
    "failed_cities": [
     "Ahmedabad",
     "Bhopal",
+    "Chandigarh",
     "Chennai",
-    "Delhi",
-    "Goa",
-    "Jaipur"
+    "Hyderabad",
+    "Jaipur",
+    "Kolkata"
    ],
-   "last_ok": "2026-12-27T06:08:11Z",
-   "last_run": "2026-12-27T06:08:11Z",
+   "last_ok": "2026-12-27T10:00:32Z",
+   "last_run": "2026-12-27T10:00:32Z",
    "recent": [
-    260,
     223,
     268,
     247,
@@ -66,24 +64,22 @@
     268,
     202,
     243,
-    214
+    214,
+    195
    ]
   },
   "BookMyShow Sports": {
    "by": "proxy",
-   "count": 77,
+   "count": 109,
    "failed_cities": [
-    "Bengaluru",
-    "Bhopal",
+    "Ahmedabad",
     "Chandigarh",
-    "Delhi",
     "Goa",
     "Jaipur"
    ],
-   "last_ok": "2026-12-27T06:08:11Z",
-   "last_run": "2026-12-27T06:08:11Z",
+   "last_ok": "2026-12-27T10:00:32Z",
+   "last_run": "2026-12-27T10:00:32Z",
    "recent": [
-    73,
     123,
     129,
     79,
@@ -96,7 +92,8 @@
     121,
     109,
     113,
-    77
+    77,
+    109
    ]
   },
   "District": {
@@ -313,10 +310,9 @@
   }
  },
  "total": {
-  "at": "2026-12-27T08:42:33Z",
-  "count": 2775,
+  "at": "2026-12-27T10:00:32Z",
+  "count": 2747,
   "recent": [
-   2922,
    2922,
    2954,
    2979,
@@ -335,8 +331,9 @@
    2546,
    2736,
    2772,
-   2775
+   2775,
+   2747
   ]
  },
- "updated_at": "2026-12-27T08:42:33Z"
+ "updated_at": "2026-12-27T10:00:32Z"
 }
