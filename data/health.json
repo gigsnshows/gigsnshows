@@ -1,7 +1,7 @@
 {
  "coverage": {
   "BookMyShow": {
-   "at": "2026-12-27T02:04:41Z",
+   "at": "2026-12-27T06:08:11Z",
    "listed": 7423,
    "unread": 0,
    "watched_unread": 0
@@ -16,12 +16,13 @@
  "sources": {
   "BookMyShow": {
    "by": "proxy",
-   "count": 826,
-   "failed_cities": [],
-   "last_ok": "2026-12-27T02:04:41Z",
-   "last_run": "2026-12-27T02:04:41Z",
+   "count": 845,
+   "failed_cities": [
+    "Hyderabad"
+   ],
+   "last_ok": "2026-12-27T06:08:11Z",
+   "last_run": "2026-12-27T06:08:11Z",
    "recent": [
-    805,
     804,
     842,
     818,
@@ -34,20 +35,24 @@
     1035,
     1030,
     1029,
-    826
+    826,
+    845
    ]
   },
   "BookMyShow Plays": {
    "by": "proxy",
-   "count": 243,
+   "count": 214,
    "failed_cities": [
+    "Ahmedabad",
     "Bhopal",
-    "Goa"
+    "Chennai",
+    "Delhi",
+    "Goa",
+    "Jaipur"
    ],
-   "last_ok": "2026-12-27T02:04:41Z",
-   "last_run": "2026-12-27T02:04:41Z",
+   "last_ok": "2026-12-27T06:08:11Z",
+   "last_run": "2026-12-27T06:08:11Z",
    "recent": [
-    274,
     260,
     223,
     268,
@@ -60,21 +65,24 @@
     212,
     268,
     202,
-    243
+    243,
+    214
    ]
   },
   "BookMyShow Sports": {
    "by": "proxy",
-   "count": 113,
+   "count": 77,
    "failed_cities": [
+    "Bengaluru",
     "Bhopal",
     "Chandigarh",
-    "Goa"
+    "Delhi",
+    "Goa",
+    "Jaipur"
    ],
-   "last_ok": "2026-12-27T02:04:41Z",
-   "last_run": "2026-12-27T02:04:41Z",
+   "last_ok": "2026-12-27T06:08:11Z",
+   "last_run": "2026-12-27T06:08:11Z",
    "recent": [
-    68,
     73,
     123,
     129,
@@ -87,7 +95,8 @@
     64,
     121,
     109,
-    113
+    113,
+    77
    ]
   },
   "District": {
@@ -305,10 +314,9 @@
   }
  },
  "total": {
-  "at": "2026-12-27T04:49:54Z",
-  "count": 2736,
+  "at": "2026-12-27T06:08:11Z",
+  "count": 2772,
   "recent": [
-   2841,
    2930,
    2922,
    2922,
@@ -327,8 +335,9 @@
    2938,
    2939,
    2546,
-   2736
+   2736,
+   2772
   ]
  },
- "updated_at": "2026-12-27T04:49:54Z"
+ "updated_at": "2026-12-27T06:08:11Z"
 }
