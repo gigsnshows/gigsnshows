@@ -1,7 +1,7 @@
 {
  "coverage": {
   "BookMyShow": {
-   "at": "2026-12-28T03:44:34Z",
+   "at": "2026-12-28T05:59:20Z",
    "listed": 5734,
    "unread": 0,
    "watched_unread": 0
@@ -16,12 +16,11 @@
  "sources": {
   "BookMyShow": {
    "by": "proxy",
-   "count": 654,
+   "count": 655,
    "failed_cities": [],
-   "last_ok": "2026-12-28T03:44:34Z",
-   "last_run": "2026-12-28T03:44:34Z",
+   "last_ok": "2026-12-28T05:59:20Z",
+   "last_run": "2026-12-28T05:59:20Z",
    "recent": [
-    818,
     873,
     873,
     892,
@@ -34,21 +33,22 @@
     826,
     845,
     831,
-    654
+    654,
+    655
    ]
   },
   "BookMyShow Plays": {
    "by": "proxy",
-   "count": 222,
+   "count": 202,
    "failed_cities": [
+    "Ahmedabad",
     "Bhopal",
-    "Delhi",
-    "Goa"
+    "Goa",
+    "Jaipur"
    ],
-   "last_ok": "2026-12-28T03:44:34Z",
-   "last_run": "2026-12-28T03:44:34Z",
+   "last_ok": "2026-12-28T05:59:20Z",
+   "last_run": "2026-12-28T05:59:20Z",
    "recent": [
-    268,
     247,
     267,
     272,
@@ -61,27 +61,21 @@
     243,
     214,
     195,
-    222
+    222,
+    202
    ]
   },
   "BookMyShow Sports": {
    "by": "proxy",
-   "count": 62,
+   "count": 110,
    "failed_cities": [
-    "Ahmedabad",
-    "Bengaluru",
-    "Bhopal",
     "Chandigarh",
-    "Chennai",
     "Goa",
-    "Hyderabad",
-    "Jaipur",
-    "Pune"
+    "Jaipur"
    ],
-   "last_ok": "2026-12-28T03:44:34Z",
-   "last_run": "2026-12-28T03:44:34Z",
+   "last_ok": "2026-12-28T05:59:20Z",
+   "last_run": "2026-12-28T05:59:20Z",
    "recent": [
-    129,
     79,
     113,
     120,
@@ -94,7 +88,8 @@
     113,
     77,
     109,
-    62
+    62,
+    110
    ]
   },
   "District": {
@@ -312,10 +307,9 @@
   }
  },
  "total": {
-  "at": "2026-12-28T04:46:43Z",
-  "count": 2463,
+  "at": "2026-12-28T05:59:20Z",
+  "count": 2445,
   "recent": [
-   2729,
    2884,
    2914,
    2919,
@@ -334,8 +328,9 @@
    2747,
    2740,
    2344,
-   2463
+   2463,
+   2445
   ]
  },
- "updated_at": "2026-12-28T04:46:43Z"
+ "updated_at": "2026-12-28T05:59:20Z"
 }
