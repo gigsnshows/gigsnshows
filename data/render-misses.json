@@ -351,6 +351,33 @@
 ],
 "t": "2026-12-27"
 },
+"https://www.nmacc.com/performing-arts/book-club-gathering-the-forty-rules-of-love/": {
+"e": [
+{
+"about": "Showtime 11:00 Duration 1 h 30 mins Venue Highlights Cover charges are non-refundable and fully redeemable against select items from our Patisserie & Take Away menu. We encourage you to place your order when you arrive Please note that this event will be recorded. Guests who prefer not to be filmed are requested to inform the venue team upon arrival, who will guide them to the designated seating area Wheelchair\u2026",
+"category": "theatre",
+"city": "Mumbai",
+"date": "2027-01-31",
+"genres": [
+"theatre-english",
+"theatre-hindi"
+],
+"id": "7312ad6b6edd",
+"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+"lang": [
+"english",
+"hindi"
+],
+"price_from": null,
+"source": "NMACC",
+"time": "11:00",
+"title": "Book Club Gathering The Forty Rules Of Love",
+"url": "https://www.nmacc.com/performing-arts/book-club-gathering-the-forty-rules-of-love/",
+"venue": "The Library, NMACC"
+}
+],
+"t": "2026-12-29"
+},
 "https://www.nmacc.com/performing-arts/book-club-gathering/": {
 "e": [
 {
@@ -1526,7 +1553,10 @@
 "https://www.nmacc.com/performing-arts/japanese-lantern-art-at-second-nature/": "2026-12-22",
 "https://www.nmacc.com/performing-arts/japanese-lantern-painting-at-second-nature/": "2026-12-22",
 "https://www.nmacc.com/performing-arts/navarasa-sadhana-by-kapila-venu-and-rajeev-kalamandalam/": "2026-12-23",
+"https://www.nmacc.com/performing-arts/nmacc-arts-cafe-after-hours/": "2026-12-29",
 "https://www.nmacc.com/performing-arts/rediscover-your-voice-with-shernaz-patel/": "2026-12-26",
+"https://www.nmacc.com/performing-arts/rubaru-with-subodh-bhave/": "2026-12-29",
 "https://www.nmacc.com/performing-arts/the-library/": "2026-12-23",
+"https://www.nmacc.com/performing-arts/the-new-year/": "2026-12-29",
 "https://www.nmacc.com/performing-arts/yaa-ithe-chawl-batatyachi/": "2026-12-15"
 }
