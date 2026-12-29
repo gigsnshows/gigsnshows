@@ -47,7 +47,28 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
+},
+"https://www.nmacc.com/performing-arts/a-toast-to-the-new-year/": {
+"e": [
+{
+"about": "Showtime 6:30 pm \u2013 9 pm & 9:30 pm \u2013 1 am A memorable dinner to welcome the New Year \u2013 celebrate the arrival of 2027 with an unforgettable evening at NMACC Arts Cafe! As the year draws to a close, step into a festive evening at NMACC Arts Cafe, where good food, great company and celebrations come together! Framed by the city skyline, the Cafe takes on a festive warmth with thoughtful decor and tables dressed for the\u2026",
+"category": "theatre",
+"city": "Mumbai",
+"date": "2026-12-31",
+"genres": [],
+"id": "d2d2083afff3",
+"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+"lang": [],
+"price_from": null,
+"source": "NMACC",
+"time": "18:30",
+"title": "A Toast To The New Year",
+"url": "https://www.nmacc.com/performing-arts/a-toast-to-the-new-year/",
+"venue": "Level 3, NMACC Arts Cafe"
+}
+],
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/adbhut-the-wonder-within/": {
 "e": [
@@ -170,7 +191,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/anubhav/": {
 "e": [
@@ -194,7 +215,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/are-emojis-and-ai-killing-words/": {
 "e": [
@@ -221,7 +242,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/asymptomatic/": {
 "e": [
@@ -355,7 +376,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/code-create-for-adults-conducted-by-art-fervour/": {
 "e": [
@@ -380,7 +401,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/cul-lit-nary-scapes/": {
 "e": [
@@ -407,7 +428,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/detangle-life/": {
 "e": [
@@ -434,7 +455,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/diya-disha-sur-and-such/": {
 "e": [
@@ -462,6 +483,61 @@
 ],
 "t": "2026-12-15"
 },
+"https://www.nmacc.com/performing-arts/doodling-and-bookmark-making/": {
+"e": [
+{
+"about": "Showtime 11:00 Duration 1 h 15 mins Venue Highlights Cover charges are non-refundable and fully redeemable against select items from our Patisserie & Take Away menu. We encourage you to place your order when you arrive Please note that this event will be recorded. Guests who prefer not to be filmed are requested to inform the venue team upon arrival, who will guide them to the designated seating area Wheelchair\u2026",
+"category": "theatre",
+"city": "Mumbai",
+"date": "2027-01-10",
+"genres": [
+"kids",
+"theatre-english",
+"theatre-hindi"
+],
+"id": "6d86368d3717",
+"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+"lang": [
+"english",
+"hindi"
+],
+"price_from": null,
+"source": "NMACC",
+"time": "11:00",
+"title": "Doodling And Bookmark Making",
+"url": "https://www.nmacc.com/performing-arts/doodling-and-bookmark-making/",
+"venue": "The Library, NMACC"
+}
+],
+"t": "2026-12-29"
+},
+"https://www.nmacc.com/performing-arts/from-page-to-screen/": {
+"e": [
+{
+"about": "Showtime 17:30 Duration 1 h 30 mins Venue Highlights Cover charges are non-refundable and fully redeemable against select items from our Patisserie & Take Away menu. We encourage you to place your order when you arrive Please note that this event will be recorded. Guests who prefer not to be filmed are requested to inform the venue team upon arrival, who will guide them to the designated seating area Wheelchair\u2026",
+"category": "comedy",
+"city": "Mumbai",
+"date": "2027-01-21",
+"genres": [
+"comedy-english",
+"comedy-hindi"
+],
+"id": "6cf711be4e81",
+"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+"lang": [
+"english",
+"hindi"
+],
+"price_from": null,
+"source": "NMACC",
+"time": "17:30",
+"title": "From Page To Screen",
+"url": "https://www.nmacc.com/performing-arts/from-page-to-screen/",
+"venue": "The Library, NMACC"
+}
+],
+"t": "2026-12-29"
+},
 "https://www.nmacc.com/performing-arts/g-venus-urubhangam-by-natanakairali/": {
 "e": [
 {
@@ -483,7 +559,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/ganesha-beyond-the-stories/": {
 "e": [
@@ -510,7 +586,35 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
+},
+"https://www.nmacc.com/performing-arts/ghar-an-open-mic-evening/": {
+"e": [
+{
+"about": "Showtime 17:30 Duration 1 h 30 mins Venue Highlights Cover charges are non-refundable and fully redeemable against select items from our Patisserie & Take Away menu. We encourage you to place your order when you arrive Please note that this event will be recorded. Guests who prefer not to be filmed are requested to inform the venue team upon arrival, who will guide them to the designated seating area Wheelchair\u2026",
+"category": "comedy",
+"city": "Mumbai",
+"date": "2027-01-28",
+"genres": [
+"comedy-open-mic",
+"comedy-english",
+"comedy-hindi"
+],
+"id": "71c1fc29a13c",
+"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+"lang": [
+"english",
+"hindi"
+],
+"price_from": null,
+"source": "NMACC",
+"time": "17:30",
+"title": "Ghar An Open Mic Evening",
+"url": "https://www.nmacc.com/performing-arts/ghar-an-open-mic-evening/",
+"venue": "The Library, NMACC"
+}
+],
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/grammy-winning-string-duo-arkai/": {
 "e": [
@@ -584,7 +688,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/jaane-do-by-arjan-singh/": {
 "e": [
@@ -659,7 +763,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/kheyechish/": {
 "e": [
@@ -686,7 +790,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/kuch-alfaaz-by-nitinn-r-miranni/": {
 "e": [
@@ -713,7 +817,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/language-and-identity-a-city-written-in-many-scripts/": {
 "e": [
@@ -740,7 +844,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/mahjong-mondays/": {
 "e": [
@@ -761,7 +865,7 @@
 "venue": "NMACC Arts Cafe"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/main-ab-bhi-wahin-hoon/": {
 "e": [
@@ -788,6 +892,29 @@
 }
 ],
 "t": "2026-12-27"
+},
+"https://www.nmacc.com/performing-arts/milap-meeting-of-traditions/": {
+"e": [
+{
+"about": "Showtime 19:30 Duration 1 h 30 mins Venue Highlights Wheelchair accessible venue Suitable for ages 5+ Four accomplished musicians explore the shared ground between Hindustani and Carnatic classical music through an instrumental dialogue of melody, rhythm and improvisation. In \u2018Milap \u2013 Meeting of Traditions\u2019, violinist V.V.S. Murari, shehnai player Ashwani Shankar, tabla player Amit Kavthekar and mridangam artist Sai\u2026",
+"category": "theatre",
+"city": "Mumbai",
+"date": "2027-01-28",
+"genres": [
+"musical"
+],
+"id": "8fb809c1069d",
+"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+"lang": [],
+"price_from": null,
+"source": "NMACC",
+"time": "19:30",
+"title": "Milap Meeting Of Traditions",
+"url": "https://www.nmacc.com/performing-arts/milap-meeting-of-traditions/",
+"venue": "The Cube"
+}
+],
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/model-town-deewane/": {
 "e": [
@@ -841,7 +968,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/nmacc-tours/": {
 "e": [
@@ -867,7 +994,7 @@
 "venue": "NMACC, Ground Floor, Box Office"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/patra-mitro/": {
 "e": [
@@ -893,7 +1020,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/pause-and-reset-at-the-gallery/": {
 "e": [
@@ -918,7 +1045,7 @@
 "venue": "Level\u202f1, Art House"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/reading-hour-with-yahya-bootwala-3-mulaqatein/": {
 "e": [
@@ -944,7 +1071,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/rediscover-your-voice-with-shernaz-patel/": {
 "e": [
@@ -994,7 +1121,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/rungli-rungliot/": {
 "e": [
@@ -1020,7 +1147,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-26"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/saugandhikaharanam/": {
 "e": [
@@ -1046,7 +1173,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/shashwat-bulusu-live/": {
 "e": [
@@ -1126,7 +1253,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/sri-krishna-leela-by-madurai-muralidharans-nrithyakshethra-dance-academy/": {
 "e": [
@@ -1200,6 +1327,35 @@
 ],
 "t": "2026-12-28"
 },
+"https://www.nmacc.com/performing-arts/the-chicago-case-files/": {
+"e": [
+{
+"about": "Showtime 17:30 Duration 1 h Venue Highlights Cover charges are non-refundable and fully redeemable against select items from our Patisserie & Take Away menu. We encourage you to place your order when you arrive Please note that this event will be recorded. Guests who prefer not to be filmed are requested to inform the venue team upon arrival, who will guide them to the designated seating area Wheelchair accessible\u2026",
+"category": "theatre",
+"city": "Mumbai",
+"date": "2027-01-15",
+"genres": [
+"drama",
+"musical",
+"theatre-english",
+"theatre-hindi"
+],
+"id": "197b40ccc055",
+"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+"lang": [
+"english",
+"hindi"
+],
+"price_from": null,
+"source": "NMACC",
+"time": "17:30",
+"title": "The Chicago Case Files",
+"url": "https://www.nmacc.com/performing-arts/the-chicago-case-files/",
+"venue": "The Library, NMACC"
+}
+],
+"t": "2026-12-29"
+},
 "https://www.nmacc.com/performing-arts/the-golden-duet-by-kedia-brothers/": {
 "e": [
 {
@@ -1221,7 +1377,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/the-history-table-art-architecture-and-idea-of-bombay/": {
 "e": [
@@ -1248,7 +1404,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/the-neuroscience-of-the-bhagavad-gita/": {
 "e": [
@@ -1331,7 +1487,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 },
 "https://www.nmacc.com/performing-arts/yoga-at-the-gallery-conducted-by-amy-kim/": {
 "e": [
@@ -1356,7 +1512,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-28"
+"t": "2026-12-29"
 }
 },
 "https://www.nmacc.com/performing-arts/a-fair-affair/": "2026-12-14",
