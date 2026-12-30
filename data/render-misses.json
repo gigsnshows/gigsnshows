@@ -847,6 +847,48 @@
 ],
 "t": "2026-12-30"
 },
+"https://www.nmacc.com/performing-arts/new-year-eve/": {
+"e": [
+{
+"about": "Showtime 6:30 pm \u2013 9 pm A memorable dinner to welcome the New Year \u2013 celebrate the arrival of 2027 with an unforgettable evening at NMACC Arts Cafe! As the year draws to a close, step into a festive evening at NMACC Arts Cafe, where good food, great company and celebrations come together! Framed by the city skyline, the Cafe takes on a festive warmth with thoughtful decor and tables dressed for the occasion. From\u2026",
+"category": "theatre",
+"city": "Mumbai",
+"date": "2026-12-31",
+"genres": [],
+"id": "1a74b3be517a",
+"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+"lang": [],
+"price_from": null,
+"source": "NMACC",
+"time": "18:30",
+"title": "New Year Eve",
+"url": "https://www.nmacc.com/performing-arts/new-year-eve/",
+"venue": "Level 3, NMACC Arts Cafe"
+}
+],
+"t": "2026-12-30"
+},
+"https://www.nmacc.com/performing-arts/new-year-sundowner/": {
+"e": [
+{
+"about": "Showtime 6 pm to 10 pm Welcome 2027 with good food, handcrafted drinks and great music at NMACC Arts Cafe. Celebrate the first day of the year with a festive sundowner! Start the year on a celebratory note with an evening of good food, great company and festive cheer at NMACC Arts Cafe! Framed by the city skyline, the Cafe takes on a festive warmth with thoughtful decor and tables dressed for the occasion. From\u2026",
+"category": "theatre",
+"city": "Mumbai",
+"date": "2027-01-01",
+"genres": [],
+"id": "3b3444eca064",
+"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
+"lang": [],
+"price_from": null,
+"source": "NMACC",
+"time": "",
+"title": "New Year Sundowner",
+"url": "https://www.nmacc.com/performing-arts/new-year-sundowner/",
+"venue": "Level 3, NMACC Arts Cafe"
+}
+],
+"t": "2026-12-30"
+},
 "https://www.nmacc.com/performing-arts/nmacc-tours/": {
 "e": [
 {
@@ -1060,11 +1102,11 @@
 "about": "Showtime 17:00 Duration 1 h 15 mins Venue Highlights Wheelchair accessible venue Suitable for ages 18+ Discover an approach to emotional well-being with Paayal Lal, whose practice brings together science, spirituality and sound healing to encourage self-awareness and resilience. In a world shaped by constant demands and expectations, emotional well-being is an increasingly important part of navigating everyday life\u2026",
 "category": "theatre",
 "city": "Mumbai",
-"date": "2026-12-17",
+"date": "2027-01-28",
 "genres": [
 "theatre-english"
 ],
-"id": "27f89a6e5f4f",
+"id": "76abd9963417",
 "image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
 "lang": [
 "english"
@@ -1205,7 +1247,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/the-neuroscience-of-the-bhagavad-gita/": {
 "e": [
@@ -1258,7 +1300,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/yoga-at-the-gallery-conducted-by-amy-kim/": {
 "e": [
@@ -1283,7 +1325,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 }
 },
 "https://www.nmacc.com/performing-arts/a-fair-affair/": "2026-12-14",
