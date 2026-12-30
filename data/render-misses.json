@@ -1,29 +1,5 @@
 {
 "__read__": {
-"https://www.nmacc.com/performing-arts/2bhk/": {
-"e": [
-{
-"about": "Showtime 19:30 Duration 1 h 15 mins Venue Highlights Wheelchair accessible venue Suitable for ages 10+ From clashing habits to shared rhythms, two flatmates navigate life under one roof through Bharatanatyam, breaking, contemporary and jazz, choreographed and directed by Pooja Radhakrishnan and Shahan Kavarana. Two flatmates, contrasting habits and a home where order and chaos are constantly at odds. \u20182BHK\u2019 explores\u2026",
-"category": "theatre",
-"city": "Mumbai",
-"date": "2027-01-07",
-"genres": [
-"dance",
-"storytelling"
-],
-"id": "19b8c34f167f",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [],
-"price_from": null,
-"source": "NMACC",
-"time": "19:30",
-"title": "2bhk",
-"url": "https://www.nmacc.com/performing-arts/2bhk/",
-"venue": "The Cube"
-}
-],
-"t": "2026-12-15"
-},
 "https://www.nmacc.com/performing-arts/3d-mdf-art-at-second-nature/": {
 "e": [
 {
@@ -47,7 +23,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/a-toast-to-the-new-year/": {
 "e": [
@@ -93,80 +69,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-27"
-},
-"https://www.nmacc.com/performing-arts/agam-live-in-mumbai/": {
-"e": [
-{
-"about": "Showtime 19:30 Duration 2 hr 25 mins (Including Interval) Venue Highlights \u203a Wheelchair-accessible seating is available in designated seats in Row L (Platinum) and Row F (Dress Circle). Please refer to the seat map while booking. Suitable for ages 7+ On Sale Information \u203a Date Time AMEX Pre-sale 14th December Friends of NMACC Pre-Sale 17th December General Sale 19th December Check if your American Express Credit\u2026",
-"category": "theatre",
-"city": "Mumbai",
-"date": "2027-03-20",
-"genres": [
-"musical",
-"theatre-regional"
-],
-"id": "3d45a6b90924",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [
-"other"
-],
-"price_from": null,
-"source": "NMACC",
-"time": "19:30",
-"title": "Agam Live In Mumbai",
-"url": "https://www.nmacc.com/performing-arts/agam-live-in-mumbai/",
-"venue": "The Grand Theatre"
-}
-],
-"t": "2026-12-15"
-},
-"https://www.nmacc.com/performing-arts/agneya-album-release-concert/": {
-"e": [
-{
-"about": "Showtime 18:30 Duration 1 h 30 mins Venue Highlights Wheelchair accessible venue Suitable for ages 7+ Percussionist and composer Agneya brings Indian rhythms, West African grooves and the spontaneity of jazz to an evening that moves from the meditative to the irresistibly rhythmic. South Asian rhythmic cycles, West African grooves, contemporary jazz and global folk influences come together in the music of\u2026",
-"category": "theatre",
-"city": "Mumbai",
-"date": "2027-01-10",
-"genres": [],
-"id": "7a1d7cfa10d9",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [],
-"price_from": null,
-"source": "NMACC",
-"time": "18:30",
-"title": "Agneya Album Release Concert",
-"url": "https://www.nmacc.com/performing-arts/agneya-album-release-concert/",
-"venue": "The Cube"
-}
-],
-"t": "2026-12-15"
-},
-"https://www.nmacc.com/performing-arts/all-that-jazz/": {
-"e": [
-{
-"about": "Showtime 20:00 Venue Highlights Fully redeemable on food and beverages. The cover charge will be adjusted against the final bill. Wheelchair accessible venue Seating is limited and available on a first-come, first-served basis Suitable for ages 18+ Swing into the weekend with All That Jazz \u2014 an evening of timeless jazz, live performances and a touch of Broadway at NMACC Arts Cafe. Bringing the charm and character of\u2026",
-"category": "theatre",
-"city": "Mumbai",
-"date": "2027-01-15",
-"genres": [
-"musical",
-"theatre-english"
-],
-"id": "177fa66a611c",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [
-"english"
-],
-"price_from": null,
-"source": "NMACC",
-"time": "20:00",
-"title": "All That Jazz",
-"url": "https://www.nmacc.com/performing-arts/all-that-jazz/",
-"venue": "Level 3, NMACC Arts Cafe"
-}
-],
-"t": "2026-12-15"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/anapekshit/": {
 "e": [
@@ -191,7 +94,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/anubhav/": {
 "e": [
@@ -215,7 +118,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/are-emojis-and-ai-killing-words/": {
 "e": [
@@ -242,7 +145,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/asymptomatic/": {
 "e": [
@@ -295,34 +198,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-27"
-},
-"https://www.nmacc.com/performing-arts/bhaarud/": {
-"e": [
-{
-"about": "Showtime 19:30 Duration 1 h 30 mins Venue Highlights Wheelchair accessible venue Suitable for ages 12+ Veteran folk artist Chandatai Tiwadi brings Maharashtra\u2019s folk theatre tradition to life through music, dance and witty depictions of everyday experiences that carry spiritual wisdom and social messages. Popularised by Saint Eknath in the 16th century, Bhaarud is a Marathi folk theatre form that combines music\u2026",
-"category": "theatre",
-"city": "Mumbai",
-"date": "2027-01-08",
-"genres": [
-"dance",
-"storytelling",
-"theatre-marathi"
-],
-"id": "fcf43fae104e",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [
-"marathi"
-],
-"price_from": null,
-"source": "NMACC",
-"time": "19:30",
-"title": "Bhaarud",
-"url": "https://www.nmacc.com/performing-arts/bhaarud/",
-"venue": "The Cube"
-}
-],
-"t": "2026-12-15"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/book-club-gathering-peck-and-peck-by-bonnie/": {
 "e": [
@@ -403,7 +279,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/code-create-for-adults-conducted-by-art-fervour/": {
 "e": [
@@ -428,7 +304,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/cul-lit-nary-scapes/": {
 "e": [
@@ -455,7 +331,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/detangle-life/": {
 "e": [
@@ -482,33 +358,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-29"
-},
-"https://www.nmacc.com/performing-arts/diya-disha-sur-and-such/": {
-"e": [
-{
-"about": "Showtime 20:00 Duration 1 h 30 mins Venue Highlights Wheelchair accessible venue Suitable for ages 5+ Join Diya Disha for an intimate baithak of thumris and ghazals, with stories to share, songs to sing along to and time to enjoy it all. Mumbai-based dynamic duo Diya Disha present a baithak -style showcase of thumris, ghazals and soulful renditions, with a repertoire that invites listeners to revisit familiar\u2026",
-"category": "theatre",
-"city": "Mumbai",
-"date": "2027-01-14",
-"genres": [
-"musical",
-"theatre-hindi"
-],
-"id": "fd2c020201d8",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [
-"hindi"
-],
-"price_from": null,
-"source": "NMACC",
-"time": "20:00",
-"title": "Diya Disha Sur And Such",
-"url": "https://www.nmacc.com/performing-arts/diya-disha-sur-and-such/",
-"venue": "The Studio Theatre"
-}
-],
-"t": "2026-12-15"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/doodling-and-bookmark-making/": {
 "e": [
@@ -586,7 +436,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/ganesha-beyond-the-stories/": {
 "e": [
@@ -613,7 +463,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/ghar-an-open-mic-evening/": {
 "e": [
@@ -662,7 +512,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-27"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/harry-potter-a-magical-hour-at-the-library/": {
 "e": [
@@ -715,7 +565,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/jaane-do-by-arjan-singh/": {
 "e": [
@@ -790,7 +640,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/kheyechish/": {
 "e": [
@@ -817,7 +667,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/kuch-alfaaz-by-nitinn-r-miranni/": {
 "e": [
@@ -844,7 +694,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/language-and-identity-a-city-written-in-many-scripts/": {
 "e": [
@@ -871,7 +721,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/mahjong-mondays/": {
 "e": [
@@ -892,7 +742,7 @@
 "venue": "NMACC Arts Cafe"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/main-ab-bhi-wahin-hoon/": {
 "e": [
@@ -918,7 +768,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-27"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/milap-meeting-of-traditions/": {
 "e": [
@@ -995,7 +845,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/nmacc-tours/": {
 "e": [
@@ -1021,7 +871,7 @@
 "venue": "NMACC, Ground Floor, Box Office"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/patra-mitro/": {
 "e": [
@@ -1047,7 +897,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/pause-and-reset-at-the-gallery/": {
 "e": [
@@ -1072,7 +922,7 @@
 "venue": "Level\u202f1, Art House"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/reading-hour-with-yahya-bootwala-3-mulaqatein/": {
 "e": [
@@ -1098,32 +948,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-29"
-},
-"https://www.nmacc.com/performing-arts/rediscover-your-voice-with-shernaz-patel/": {
-"e": [
-{
-"about": "Showtime 09:30 Duration 3 h 30 mins per day Venue Highlights Wheelchair accessible venue Suitable for ages 16+ Workshop Overview Your voice is one of your most powerful instruments. How you say something can be as important as the words themselves. Led by acclaimed actor Shernaz Patel, this workshop uses practical exercises and techniques to help participants unlock the full potential of their voice and express\u2026",
-"category": "theatre",
-"city": "Mumbai",
-"date": "2027-01-11",
-"genres": [
-"theatre-english"
-],
-"id": "605e5defa1fc",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [
-"english"
-],
-"price_from": null,
-"source": "NMACC",
-"time": "09:30",
-"title": "Rediscover Your Voice With Shernaz Patel",
-"url": "https://www.nmacc.com/performing-arts/rediscover-your-voice-with-shernaz-patel/",
-"venue": "The Studio Theatre"
-}
-],
-"t": "2026-12-15"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/resonating-sound-bath-by-akiko-at-second-nature/": {
 "e": [
@@ -1148,7 +973,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/rungli-rungliot/": {
 "e": [
@@ -1200,35 +1025,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-29"
-},
-"https://www.nmacc.com/performing-arts/shashwat-bulusu-live/": {
-"e": [
-{
-"about": "Showtime 19:30 Duration 1 h 30 mins Venue Highlights Wheelchair accessible venue Suitable for ages 10+ Singer-songwriter Shashwat Bulusu brings candid storytelling, bold experimentation and compelling melodies to a solo show that makes room for the absurd and the deeply personal. Absurdity, vulnerability and candid self-admission find their way into the songs of Shashwat Bulusu. A singer-songwriter, producer and\u2026",
-"category": "theatre",
-"city": "Mumbai",
-"date": "2027-01-15",
-"genres": [
-"storytelling",
-"theatre-english",
-"theatre-hindi"
-],
-"id": "03ad9ccc871c",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [
-"english",
-"hindi"
-],
-"price_from": null,
-"source": "NMACC",
-"time": "19:30",
-"title": "Shashwat Bulusu Live",
-"url": "https://www.nmacc.com/performing-arts/shashwat-bulusu-live/",
-"venue": "The Cube"
-}
-],
-"t": "2026-12-15"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/sonam-kalra-and-the-sufi-gospel-project/": {
 "e": [
@@ -1280,30 +1077,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-29"
-},
-"https://www.nmacc.com/performing-arts/sri-krishna-leela-by-madurai-muralidharans-nrithyakshethra-dance-academy/": {
-"e": [
-{
-"about": "Showtime 20:00 Duration 2 h Venue Highlights Wheelchair accessible venue Suitable for ages 5+ Choreographed and directed by Bharatanatyam exponent and Kalaimamani awardee Madurai R. Muralidharan, Nrithyakshethra Dance Academy brings Krishna\u2019s mischievous childhood, divine love and legendary triumphs to the stage in a dance musical of devotion. From his miraculous birth in a Mathura prison to his eventual triumph\u2026",
-"category": "theatre",
-"city": "Madurai",
-"date": "2027-01-09",
-"genres": [
-"dance"
-],
-"id": "f8bf1afa79a8",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [],
-"price_from": null,
-"source": "NMACC",
-"time": "20:00",
-"title": "Sri Krishna Leela By Madurai Muralidharans Nrithyakshethra Dance Academy",
-"url": "https://www.nmacc.com/performing-arts/sri-krishna-leela-by-madurai-muralidharans-nrithyakshethra-dance-academy/",
-"venue": "The Studio Theatre"
-}
-],
-"t": "2026-12-15"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/story-jam-room-travel-tales/": {
 "e": [
@@ -1404,7 +1178,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-29"
+"t": "2026-12-30"
 },
 "https://www.nmacc.com/performing-arts/the-history-table-art-architecture-and-idea-of-bombay/": {
 "e": [
@@ -1457,36 +1231,6 @@
 }
 ],
 "t": "2026-12-28"
-},
-"https://www.nmacc.com/performing-arts/two-eyed-wizard-presents-ancient-rhythms-for-wellness/": {
-"e": [
-{
-"about": "Showtime 19:30 Duration 1 h 30 mins Venue Highlights Wheelchair accessible venue Suitable for ages 7+ Let the deep resonance of the didgeridoo draw you into Two Eyed Wizard\u2019s world of intricate percussion, expansive melodies and hip hop verses, led by Brandon Colaco and his six-piece ensemble. The didgeridoo, a traditional Aboriginal Australian wind instrument known for its deep, resonant drone, takes the lead in\u2026",
-"category": "theatre",
-"city": "Mumbai",
-"date": "2027-01-16",
-"genres": [
-"musical",
-"theatre-english",
-"theatre-hindi",
-"theatre-marathi"
-],
-"id": "5a7a3a58d1aa",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [
-"english",
-"hindi",
-"marathi"
-],
-"price_from": null,
-"source": "NMACC",
-"time": "19:30",
-"title": "Two Eyed Wizard Presents Ancient Rhythms for Wellness",
-"url": "https://www.nmacc.com/performing-arts/two-eyed-wizard-presents-ancient-rhythms-for-wellness/",
-"venue": "The Cube"
-}
-],
-"t": "2026-12-15"
 },
 "https://www.nmacc.com/performing-arts/wisdom-tales-from-the-gita-for-children/": {
 "e": [
@@ -1544,14 +1288,14 @@
 },
 "https://www.nmacc.com/performing-arts/a-fair-affair/": "2026-12-14",
 "https://www.nmacc.com/performing-arts/baa-retire-thay-chhe/": "2026-12-24",
-"https://www.nmacc.com/performing-arts/brass-flower-making-at-second-nature/": "2026-12-22",
-"https://www.nmacc.com/performing-arts/comics-and-cartooning-workshop/": "2026-12-22",
-"https://www.nmacc.com/performing-arts/cyanotype-art-at-second-nature/": "2026-12-22",
+"https://www.nmacc.com/performing-arts/brass-flower-making-at-second-nature/": "2026-12-30",
+"https://www.nmacc.com/performing-arts/comics-and-cartooning-workshop/": "2026-12-30",
+"https://www.nmacc.com/performing-arts/cyanotype-art-at-second-nature/": "2026-12-30",
 "https://www.nmacc.com/performing-arts/ekiyam-by-aishwarya-balasubramanian-and-bharat-sundar/": "2026-12-14",
-"https://www.nmacc.com/performing-arts/japanese-board-games-at-second-nature/": "2026-12-22",
-"https://www.nmacc.com/performing-arts/japanese-kintsugi-at-second-nature/": "2026-12-22",
-"https://www.nmacc.com/performing-arts/japanese-lantern-art-at-second-nature/": "2026-12-22",
-"https://www.nmacc.com/performing-arts/japanese-lantern-painting-at-second-nature/": "2026-12-22",
+"https://www.nmacc.com/performing-arts/japanese-board-games-at-second-nature/": "2026-12-30",
+"https://www.nmacc.com/performing-arts/japanese-kintsugi-at-second-nature/": "2026-12-30",
+"https://www.nmacc.com/performing-arts/japanese-lantern-art-at-second-nature/": "2026-12-30",
+"https://www.nmacc.com/performing-arts/japanese-lantern-painting-at-second-nature/": "2026-12-30",
 "https://www.nmacc.com/performing-arts/navarasa-sadhana-by-kapila-venu-and-rajeev-kalamandalam/": "2026-12-23",
 "https://www.nmacc.com/performing-arts/nmacc-arts-cafe-after-hours/": "2026-12-29",
 "https://www.nmacc.com/performing-arts/rediscover-your-voice-with-shernaz-patel/": "2026-12-26",
