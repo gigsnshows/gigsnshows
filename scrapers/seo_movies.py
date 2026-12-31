@@ -178,5 +178,10 @@ def write_pages(movies, today, h):
 <h2>Showing in the most cities</h2><ul class="more">{pop}</ul>"""
         out["movies/index.html"] = page("Movies in cinemas now: what's showing in your city | gigsnshows",
                                         f"Movies showing across {len(by_city)} Indian cities, with languages, certificates and where to book on District and BookMyShow.",
-                                        "movies/", body)
+                                        "movies/", body, ld=[
+                                            {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Movies in cinemas across India", "url": f"{h['SITE']}/movies/",
+                                             "mainEntity": {"@type": "ItemList", "numberOfItems": len(ranked),
+                                                            "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"Movies in {c}", "url": f"{h['SITE']}/movies/{slug(c)}/"}
+                                                                                for i, (c, _) in enumerate(ranked)]}},
+                                            h["breadcrumb_ld"]([("Home", ""), ("Movies", "movies/")])])
     return out

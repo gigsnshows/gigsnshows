@@ -537,3 +537,25 @@ def test_seen_record_starts_old_and_marks_later_shows_new(tmp_path):
     assert seo.SEEN["Pune|" + seo.show_key("Old Gig")] < "2026-12-11"   # what was listed when the record began isn't "new"
     seo.update_seen(tmp_path, seo.build_shows([ev("a", "Old Gig"), ev("b", "Brand New Gig")]), today)
     assert seo.SEEN["Pune|" + seo.show_key("Brand New Gig")] == "2026-12-14"
+
+
+LONG = "The Biggest Open Air New Year Eve Party With Live DJ And Dinner Buffet 2027 At"
+
+
+def test_same_title_show_pages_are_told_apart_by_venue(tmp_path):
+    evs = [ev("a", LONG + " Yelahanka", "2026-10-16", venue="Brew Co Yelahanka", city="Bengaluru"),
+           ev("b", LONG + " Marathahalli", "2026-10-16", venue="Brew Co Marathahalli", city="Bengaluru"),
+           ev("c", "Solo Night", "2026-10-17", venue="Blue Room", city="Bengaluru")]
+    seo.write(evs, tmp_path, today=date(2026, 10, 14))
+    titles = [re.search(r"<title>(.*?)</title>", p.read_text(), re.S).group(1) for p in (tmp_path / "shows").glob("*/index.html")]
+    assert len(titles) == len(set(titles)) == 3
+    assert any("Yelahanka" in t for t in titles) and any("Marathahalli" in t for t in titles)
+    assert not any("Blue Room" in t for t in titles)
+
+
+def test_cities_index_carries_an_item_list(tmp_path):
+    seo.write([ev("a", "Jazz Night", "2026-10-16"), ev("b", "Rock", "2026-10-17", city="Delhi")], tmp_path, today=date(2026, 10, 14))
+    h = (tmp_path / "cities" / "index.html").read_text()
+    ld = [json.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)]
+    assert any(j.get("@type") == "CollectionPage" and j["mainEntity"]["numberOfItems"] == 2 for j in ld)
+    assert any(j.get("@type") == "BreadcrumbList" for j in ld)

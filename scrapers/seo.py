@@ -1645,8 +1645,34 @@ def when_range(a, b):
 def cities_page(by_city):
     items = "".join(f'<li><a href="/{slug(c)}/">{esc(c)}</a> <small>{n} shows</small></li>' for c, n in sorted(by_city.items(), key=lambda x: (-x[1], x[0])))
     body = f'<h1>Live shows by city</h1><p class="lead">Pick your city to see what\'s on: concerts, plays, stand-up and sports.</p><ul class="cities">{items}</ul>'
+    ranked = sorted(by_city.items(), key=lambda x: (-x[1], x[0]))
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Live shows by city", "url": f"{SITE}/cities/",
+           "mainEntity": {"@type": "ItemList", "numberOfItems": len(ranked),
+                          "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"Live shows in {c}", "url": f"{SITE}/{slug(c)}/"}
+                                              for i, (c, _) in enumerate(ranked)]}},
+          breadcrumb_ld([("Home", ""), ("Cities", "cities/")])]
     return page("Live shows by city: concerts, plays, stand-up & sports | gigsnshows",
-                "Browse live music, theatre, stand-up and sports across India by city.", "cities/", body)
+                f"Live music, theatre, stand-up and sports in {len(ranked)} Indian cities, from Mumbai and Delhi to smaller towns. Pick a city to see what's on, soonest first.",
+                "cities/", body, ld=ld)
+
+
+def tell_apart_titles(out, venues):
+    """Show pages with identical titles (a New Year's Eve party at four branches of one brewery) read as copies, and
+    Google keeps one and drops the rest. Where titles collide, the venue goes in front of the brand."""
+    seen = defaultdict(list)
+    for path in venues:
+        m = re.search(r"<title>(.*?)</title>", out.get(path, ""), re.S)
+        if m:
+            seen[m.group(1)].append(path)
+    for title, paths in seen.items():
+        if len(paths) < 2:
+            continue
+        for path in paths:
+            v = clip(venues[path], 28)
+            if not v or v.lower() in title.lower():
+                continue
+            new = title.replace(" | gigsnshows", f" · {esc(v)} | gigsnshows") if " | gigsnshows" in title else f"{title} · {esc(v)}"
+            out[path] = out[path].replace(title, new)  # <title>, og:title and twitter:title all carry it
 
 
 def median(xs):
@@ -2079,6 +2105,7 @@ def write(events, root, today=None):
         d0 = date.fromisoformat(s.first["date"])
         ctx["same_week"] = 1 + sum(1 for r in related if abs((date.fromisoformat(r.first["date"]) - d0).days) <= 3)
         out[s.path + "index.html"] = show_page(s, related[:6], f'<p class="upd">{" · ".join(hubs)}</p>' if hubs else "", ctx)
+    tell_apart_titles(out, {x.path + "index.html": venue_short(x.first) for x in shows})
     by_city = defaultdict(list)
     for s in shows:
         by_city[s.city].append(s)
