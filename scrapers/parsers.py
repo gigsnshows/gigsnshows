@@ -553,24 +553,29 @@ def parse_ncpa_sitemap(html, page_url, src, entry):
 
 # Plays (event type PL) are theatre; of Prithvi's other listings, these are shows. Talks
 # and film screenings are left out.
-PRITHVI_KINDS = {"Music Shows": "music", "Performances": "theatre"}
+PRITHVI_KINDS = {"Music Shows": "music", "Concerts": "music", "Performances": "theatre"}
 PRITHVI_BOOKING = "https://prithvitheatre.org/booktickets"
 
 
 def parse_prithvi(html, page_url, src, entry):
     """
-    Prithvi's site reads its whole schedule from one JSON feed: shows (aEV), each
-    performance's date, time and stage (aST), and the stages themselves (aVN).
+    Prithvi's site reads its whole schedule from one JSON feed: shows (aEV) and the days each is on (aSI). Since the site
+    was rebuilt in late 2026 the feed carries no times or prices (their own schedule page shows none either); each show
+    links to its BookMyShow page, which has them. The earlier layout (performances in aST, stages in aVN) is still read.
     """
     data = json.loads(html)["BookMyShow"]
     shows = {e["EventCode"]: e for e in data.get("aEV", [])}
     stages = {v["Venue_strID"]: v["Venue_strName"] for v in data.get("aVN", [])}
     out = []
-    for perf in data.get("aST", []):
+    for perf in data.get("aST") or data.get("aSI") or []:
         e = shows.get(perf["EventCode"])
         if not e:
             continue
-        cat = "theatre" if e.get("EventType") == "PL" else PRITHVI_KINDS.get(e.get("Genre"))
+        genres = [g.strip() for g in (e.get("Genre") or "").split(",")]
+        if "Films" in genres:
+            continue  # NTLive screenings are films, not live shows
+        cat = ("theatre" if e.get("EventType") == "PL" or {"Theatre", "Drama"} & set(genres)
+               else next((PRITHVI_KINDS[g] for g in genres if g in PRITHVI_KINDS), None))
         if not cat:
             continue
         d, t = perf.get("ShowDateCode", ""), perf.get("ShowTimeNumeric", "")
@@ -580,7 +585,7 @@ def parse_prithvi(html, page_url, src, entry):
         about = summary(e.get("Synopsis"))
         ev = event(e["EventTitle"], f"{d[:4]}-{d[4:6]}-{d[6:]}", src["name"], entry.get("city"), cat,
                    perf.get("ScreenName") or "Prithvi Theatre", f"{t[:2]}:{t[2:]}" if re.fullmatch(r"\d{4}", t) else "",
-                   price, PRITHVI_BOOKING,
+                   price, e.get("Event_strUrlMapping") or PRITHVI_BOOKING,
                    f"https://in.bmscdn.com/Events/moviecard/{e['ImageCode']}.jpg" if e.get("ImageCode") else None,
                    hint=f"{about} {e.get('Genre', '')}", place=stages.get(perf.get("VenueID"), "Juhu, Mumbai"),
                    about=about, lang=language(cat, e.get("strLanguage", "")))  # the site states it: "Hindi", "English/Hindi"

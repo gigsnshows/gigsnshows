@@ -572,3 +572,16 @@ def test_live_in_title_is_music_not_theatre():
     from scrapers.base import fix_category
     assert fix_category({"category": "theatre", "title": "Agam Live In Mumbai"})["category"] == "music"
     assert fix_category({"category": "theatre", "title": "Hamlet Live in Concert Theatre Play"})["category"] == "theatre"
+
+
+def test_prithvi_reads_the_rebuilt_feed_with_dates_but_no_times():
+    import json
+    from scrapers import parsers
+    def show(code, title, genre):
+        return {"EventCode": code, "EventTitle": title, "Genre": genre, "strLanguage": "Hindi", "ImageCode": code,
+                "Event_strUrlMapping": f"https://in.bookmyshow.com/plays/x/{code}"}
+    feed = {"BookMyShow": {"aEV": [show("a", "A Play", "Drama,Theatre"), show("b", "A Recital", "Western Classical,Concerts"), show("c", "A Screening", "Drama,Films")],
+                           "aSI": [{"EventCode": c, "ShowDateCode": "20990102"} for c in "abc"]}}
+    out = parsers.parse_prithvi(json.dumps(feed), "https://x", {"name": "Prithvi Theatre"}, {"city": "Mumbai"})
+    assert [(e["title"], e["category"], e["date"], e["time"]) for e in out] == [("A Play", "theatre", "2099-01-02", ""), ("A Recital", "music", "2099-01-02", "")]
+    assert out[0]["url"] == "https://in.bookmyshow.com/plays/x/a" and out[0]["price_from"] is None

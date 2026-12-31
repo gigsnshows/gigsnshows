@@ -181,7 +181,7 @@
 - name: Prithvi Theatre
   parser: prithvi           # the site's own schedule feed; Mumbai only
   urls:
-    - {url: "https://prithvitheatre.org/api/getPrithviData?cmd=DEGETTHEATERS&cc=PTHV", city: Mumbai}
+    - {url: "https://prithvitheatre.org/api/getPrithviData?cmd=DEGETTHEATERS&venueCode=PTHV", city: Mumbai}
 
 - name: The Piano Man
   parser: pianoman          # one list per club; each show's page adds its description and price
