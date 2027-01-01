@@ -23,7 +23,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/a-toast-to-the-new-year/": {
 "e": [
@@ -123,7 +123,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/anubhav/": {
 "e": [
@@ -147,7 +147,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/are-emojis-and-ai-killing-words/": {
 "e": [
@@ -174,7 +174,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/asymptomatic/": {
 "e": [
@@ -305,7 +305,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-29"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/book-club-gathering/": {
 "e": [
@@ -332,7 +332,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/code-create-for-adults-conducted-by-art-fervour/": {
 "e": [
@@ -357,7 +357,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/cul-lit-nary-scapes/": {
 "e": [
@@ -384,7 +384,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/detangle-life/": {
 "e": [
@@ -411,7 +411,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/doodling-and-bookmark-making/": {
 "e": [
@@ -489,7 +489,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/ganesha-beyond-the-stories/": {
 "e": [
@@ -516,7 +516,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/ghar-an-open-mic-evening/": {
 "e": [
@@ -618,56 +618,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-31"
-},
-"https://www.nmacc.com/performing-arts/jaane-do-by-arjan-singh/": {
-"e": [
-{
-"about": "Showtime 18:30 Duration 1 h 30 mins Venue Highlights Wheelchair accessible venue Suitable for ages 10+ Singer-songwriter Arjan Singh opens his songbook and his heart, sharing the memories that have shaped his music in a reflection on growing up, finding one's way and moving on. Some things we carry with us, others, we learn to let go. For singer-songwriter Arjan Singh, these include childhood memories, friendships\u2026",
-"category": "theatre",
-"city": "Mumbai",
-"date": "2027-01-24",
-"genres": [
-"storytelling",
-"theatre-hindi"
-],
-"id": "901c8c0b2c5f",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [
-"hindi"
-],
-"price_from": null,
-"source": "NMACC",
-"time": "18:30",
-"title": "Jaane Do By Arjan Singh",
-"url": "https://www.nmacc.com/performing-arts/jaane-do-by-arjan-singh/",
-"venue": "The Cube"
-}
-],
-"t": "2026-12-17"
-},
-"https://www.nmacc.com/performing-arts/jakob-bansch-quartet/": {
-"e": [
-{
-"about": "Showtime 19:30 Duration 1 h 30 mins Venue Highlights Wheelchair accessible venue Suitable for ages 7+ German trumpeter and composer Jakob B\u00e4nsch leads his quartet in a dialogue between contemporary jazz and European classical influences, marked by virtuoso playing and the chemistry of four accomplished musicians. Contemporary jazz, European classical music and the impressionist tradition shape the sound of German\u2026",
-"category": "theatre",
-"city": "Mumbai",
-"date": "2027-01-21",
-"genres": [
-"musical"
-],
-"id": "3ce7ecfa73a3",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [],
-"price_from": null,
-"source": "NMACC",
-"time": "19:30",
-"title": "Jakob Bansch Quartet",
-"url": "https://www.nmacc.com/performing-arts/jakob-bansch-quartet/",
-"venue": "The Cube"
-}
-],
-"t": "2026-12-17"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/kahaniyan-sunata-hoon/": {
 "e": [
@@ -693,7 +644,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/kheyechish/": {
 "e": [
@@ -720,7 +671,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/kuch-alfaaz-by-nitinn-r-miranni/": {
 "e": [
@@ -747,7 +698,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/language-and-identity-a-city-written-in-many-scripts/": {
 "e": [
@@ -774,7 +725,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/mahjong-mondays/": {
 "e": [
@@ -795,7 +746,7 @@
 "venue": "NMACC Arts Cafe"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/main-ab-bhi-wahin-hoon/": {
 "e": [
@@ -846,33 +797,6 @@
 ],
 "t": "2026-12-29"
 },
-"https://www.nmacc.com/performing-arts/model-town-deewane/": {
-"e": [
-{
-"about": "Showtime 20:00 Duration 1 h 20 mins Venue Highlights Wheelchair accessible venue Suitable for ages 12+ National Film Award-winning actor Pankaj Tripathi brings Harishankar Parsai\u2019s biting wit to the stage in a musical satire on love, status and social pretensions, where laughter gives way to heartbreak. In the bustle of Model Town, five eccentric admirers pin their desires, delusions and dreams on Kavya, a young\u2026",
-"category": "theatre",
-"city": "Mumbai",
-"date": "2027-01-22",
-"genres": [
-"drama",
-"musical",
-"theatre-hindi"
-],
-"id": "662616d040d3",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [
-"hindi"
-],
-"price_from": null,
-"source": "NMACC",
-"time": "20:00",
-"title": "Model Town Deewane",
-"url": "https://www.nmacc.com/performing-arts/model-town-deewane/",
-"venue": "The Studio Theatre"
-}
-],
-"t": "2026-12-17"
-},
 "https://www.nmacc.com/performing-arts/myth-history-and-the-lotus/": {
 "e": [
 {
@@ -898,7 +822,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/new-year-eve/": {
 "e": [
@@ -966,7 +890,7 @@
 "venue": "NMACC, Ground Floor, Box Office"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/patra-mitro/": {
 "e": [
@@ -992,7 +916,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/pause-and-reset-at-the-gallery/": {
 "e": [
@@ -1017,7 +941,7 @@
 "venue": "Level\u202f1, Art House"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/reading-hour-with-yahya-bootwala-3-mulaqatein/": {
 "e": [
@@ -1043,7 +967,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/resonating-sound-bath-by-akiko-at-second-nature/": {
 "e": [
@@ -1068,7 +992,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/rungli-rungliot/": {
 "e": [
@@ -1094,7 +1018,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-29"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/saugandhikaharanam/": {
 "e": [
@@ -1120,34 +1044,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-31"
-},
-"https://www.nmacc.com/performing-arts/sonam-kalra-and-the-sufi-gospel-project/": {
-"e": [
-{
-"about": "Showtime 20:00 Duration 1 h 30 mins Venue Highlights Wheelchair accessible venue Suitable for ages 5+ From Kabir\u2019s verses to Amazing Grace, singer-songwriter and composer Sonam Kalra and her ensemble find the notes that unite different voices of faith. Poetry, prayer and music find a common language in \u2018Sonam Kalra & The Sufi Gospel Project\u2019. Indian classical sounds blend with traditional Western gospel, while\u2026",
-"category": "theatre",
-"city": "Mumbai",
-"date": "2027-01-21",
-"genres": [
-"musical",
-"storytelling",
-"theatre-regional"
-],
-"id": "01b1d59672fa",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [
-"other"
-],
-"price_from": null,
-"source": "NMACC",
-"time": "20:00",
-"title": "Sonam Kalra And The Sufi Gospel Project",
-"url": "https://www.nmacc.com/performing-arts/sonam-kalra-and-the-sufi-gospel-project/",
-"venue": "The Studio Theatre"
-}
-],
-"t": "2026-12-17"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/sound-healing-by-paayal-lal/": {
 "e": [
@@ -1273,7 +1170,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/the-history-table-art-architecture-and-idea-of-bombay/": {
 "e": [
@@ -1300,7 +1197,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/the-life-you-want/": {
 "e": [
@@ -1406,7 +1303,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 },
 "https://www.nmacc.com/performing-arts/yoga-at-the-gallery-conducted-by-amy-kim/": {
 "e": [
@@ -1431,10 +1328,11 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2026-12-31"
+"t": "2027-01-01"
 }
 },
 "https://www.nmacc.com/performing-arts/a-fair-affair/": "2026-12-14",
+"https://www.nmacc.com/performing-arts/a-toast-to-the-new-year/": "2027-01-01",
 "https://www.nmacc.com/performing-arts/baa-retire-thay-chhe/": "2026-12-24",
 "https://www.nmacc.com/performing-arts/brass-flower-making-at-second-nature/": "2026-12-30",
 "https://www.nmacc.com/performing-arts/comics-and-cartooning-workshop/": "2026-12-30",
