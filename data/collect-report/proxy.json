@@ -2,6 +2,66 @@
  "machine": "proxy",
  "runs": [
   {
+   "at": "2027-01-02T06:34:16Z",
+   "sources": {
+    "BookMyShow": {
+     "total": 862,
+     "cities": {
+      "Mumbai": 652,
+      "Delhi": 20,
+      "Bengaluru": 10,
+      "Pune": 20,
+      "Hyderabad": 20,
+      "Chennai": 20,
+      "Kolkata": 20,
+      "Ahmedabad": 20,
+      "Jaipur": 20,
+      "Goa": 20,
+      "Chandigarh": 20,
+      "Bhopal": 20
+     },
+     "proxy_mb": 44.1
+    },
+    "BookMyShow Plays": {
+     "total": 256,
+     "cities": {
+      "Mumbai": 109,
+      "Delhi": 23,
+      "Bengaluru": 21,
+      "Pune": 27,
+      "Hyderabad": 21,
+      "Chennai": 13,
+      "Kolkata": 16,
+      "Ahmedabad": 20,
+      "Jaipur": 2,
+      "Goa": 1,
+      "Chandigarh": 3,
+      "Bhopal": 0
+     },
+     "proxy_mb": 35.9
+    },
+    "BookMyShow Sports": {
+     "total": 51,
+     "cities": {
+      "Mumbai": 11,
+      "Delhi": 15,
+      "Bengaluru": 20,
+      "Pune": 5,
+      "Hyderabad": 0,
+      "Chennai": 0,
+      "Kolkata": 0,
+      "Ahmedabad": 0,
+      "Jaipur": 0,
+      "Goa": 0,
+      "Chandigarh": 0,
+      "Bhopal": 0
+     },
+     "proxy_mb": 50.2
+    }
+   },
+   "proxy_mb": 130.2
+  },
+  {
    "at": "2027-01-02T02:05:48Z",
    "sources": {
     "BookMyShow": {
@@ -507,66 +567,6 @@
     }
    },
    "proxy_mb": 72.1
-  },
-  {
-   "at": "2026-12-30T06:01:33Z",
-   "sources": {
-    "BookMyShow": {
-     "total": 774,
-     "cities": {
-      "Mumbai": 554,
-      "Delhi": 20,
-      "Bengaluru": 20,
-      "Pune": 20,
-      "Hyderabad": 20,
-      "Chennai": 20,
-      "Kolkata": 20,
-      "Ahmedabad": 20,
-      "Jaipur": 20,
-      "Goa": 20,
-      "Chandigarh": 20,
-      "Bhopal": 20
-     },
-     "proxy_mb": 1.0
-    },
-    "BookMyShow Plays": {
-     "total": 242,
-     "cities": {
-      "Mumbai": 107,
-      "Delhi": 35,
-      "Bengaluru": 19,
-      "Pune": 10,
-      "Hyderabad": 19,
-      "Chennai": 14,
-      "Kolkata": 15,
-      "Ahmedabad": 18,
-      "Jaipur": 2,
-      "Goa": 0,
-      "Chandigarh": 3,
-      "Bhopal": 0
-     },
-     "proxy_mb": 26.1
-    },
-    "BookMyShow Sports": {
-     "total": 114,
-     "cities": {
-      "Mumbai": 9,
-      "Delhi": 50,
-      "Bengaluru": 23,
-      "Pune": 6,
-      "Hyderabad": 7,
-      "Chennai": 15,
-      "Kolkata": 0,
-      "Ahmedabad": 2,
-      "Jaipur": 2,
-      "Goa": 0,
-      "Chandigarh": 0,
-      "Bhopal": 0
-     },
-     "proxy_mb": 31.3
-    }
-   },
-   "proxy_mb": 58.4
   }
  ]
 }

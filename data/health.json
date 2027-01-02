@@ -1,8 +1,8 @@
 {
  "coverage": {
   "BookMyShow": {
-   "at": "2027-01-01T09:54:04Z",
-   "listed": 6179,
+   "at": "2027-01-02T06:34:16Z",
+   "listed": 5816,
    "unread": 0,
    "watched_unread": 0
   },
@@ -16,12 +16,11 @@
  "sources": {
   "BookMyShow": {
    "by": "proxy",
-   "count": 696,
+   "count": 733,
    "failed_cities": [],
-   "last_ok": "2027-01-02T02:05:48Z",
-   "last_run": "2027-01-02T02:05:48Z",
+   "last_ok": "2027-01-02T06:34:16Z",
+   "last_run": "2027-01-02T06:34:16Z",
    "recent": [
-    678,
     659,
     658,
     656,
@@ -34,30 +33,19 @@
     704,
     710,
     706,
-    696
+    696,
+    733
    ]
   },
   "BookMyShow Plays": {
    "by": "proxy",
-   "count": 34,
+   "count": 256,
    "failed_cities": [
-    "Ahmedabad",
-    "Bengaluru",
-    "Bhopal",
-    "Chandigarh",
-    "Chennai",
-    "Delhi",
-    "Goa",
-    "Jaipur",
-    "Kolkata",
-    "Mumbai",
-    "Pune",
-    "all cities (short read)"
+    "Bhopal"
    ],
-   "last_ok": "2027-01-02T02:05:48Z",
-   "last_run": "2027-01-02T02:05:48Z",
+   "last_ok": "2027-01-02T06:34:16Z",
+   "last_run": "2027-01-02T06:34:16Z",
    "recent": [
-    244,
     163,
     240,
     238,
@@ -70,28 +58,27 @@
     164,
     244,
     230,
-    34
+    34,
+    256
    ]
   },
   "BookMyShow Sports": {
    "by": "proxy",
-   "count": 19,
+   "count": 51,
    "failed_cities": [
-    "Bengaluru",
+    "Ahmedabad",
     "Bhopal",
     "Chandigarh",
     "Chennai",
-    "Delhi",
     "Goa",
+    "Hyderabad",
     "Jaipur",
     "Kolkata",
-    "Pune",
     "all cities (short read)"
    ],
-   "last_ok": "2027-01-02T02:05:48Z",
-   "last_run": "2027-01-02T02:05:48Z",
+   "last_ok": "2027-01-02T06:34:16Z",
+   "last_run": "2027-01-02T06:34:16Z",
    "recent": [
-    106,
     82,
     91,
     103,
@@ -104,7 +91,8 @@
     72,
     92,
     83,
-    19
+    19,
+    51
    ]
   },
   "District": {
@@ -325,10 +313,9 @@
   }
  },
  "total": {
-  "at": "2027-01-02T04:37:10Z",
-  "count": 2059,
+  "at": "2027-01-02T06:34:16Z",
+  "count": 2120,
   "recent": [
-   2489,
    2577,
    2577,
    2584,
@@ -347,8 +334,9 @@
    2127,
    2133,
    1981,
-   2059
+   2059,
+   2120
   ]
  },
- "updated_at": "2027-01-02T04:37:10Z"
+ "updated_at": "2027-01-02T06:34:16Z"
 }
