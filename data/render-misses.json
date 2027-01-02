@@ -23,7 +23,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/a-toast-to-the-new-year/": {
 "e": [
@@ -69,7 +69,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-30"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/alli-thilagam/": {
 "e": [
@@ -98,7 +98,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2026-12-30"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/anapekshit/": {
 "e": [
@@ -123,7 +123,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/anubhav/": {
 "e": [
@@ -147,7 +147,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/are-emojis-and-ai-killing-words/": {
 "e": [
@@ -174,7 +174,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/asymptomatic/": {
 "e": [
@@ -227,7 +227,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-30"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/bilal-irshed-trio/": {
 "e": [
@@ -332,7 +332,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/code-create-for-adults-conducted-by-art-fervour/": {
 "e": [
@@ -357,7 +357,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/cul-lit-nary-scapes/": {
 "e": [
@@ -384,7 +384,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/detangle-life/": {
 "e": [
@@ -411,7 +411,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/doodling-and-bookmark-making/": {
 "e": [
@@ -489,7 +489,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/ganesha-beyond-the-stories/": {
 "e": [
@@ -516,7 +516,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/ghar-an-open-mic-evening/": {
 "e": [
@@ -565,35 +565,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-30"
-},
-"https://www.nmacc.com/performing-arts/harry-potter-a-magical-hour-at-the-library/": {
-"e": [
-{
-"about": "Showtime 11:00 Duration 1 h 15 mins Venue Highlights The cover charge is \u20b9350 for each child (12-16 years) and \u20b9500 for each adult. Cover charges are non-refundable and fully redeemable against select items from our Patisserie & Take Away menu. We encourage you to place your order when you arrive Please note that this event will be recorded. Guests who prefer not to be filmed are requested to inform the venue team\u2026",
-"category": "theatre",
-"city": "Mumbai",
-"date": "2026-12-20",
-"genres": [
-"drama",
-"theatre-english",
-"theatre-hindi"
-],
-"id": "0fae34bb7890",
-"image": "https://www.nmacc.com/assets/nmacc/icon/nmacc.svg",
-"lang": [
-"english",
-"hindi"
-],
-"price_from": null,
-"source": "NMACC",
-"time": "11:00",
-"title": "Harry Potter A Magical Hour At The Library",
-"url": "https://www.nmacc.com/performing-arts/harry-potter-a-magical-hour-at-the-library/",
-"venue": "The Library, NMACC"
-}
-],
-"t": "2026-12-18"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/in-conversation-with-dilip-prabhavalkar/": {
 "e": [
@@ -618,7 +590,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/kahaniyan-sunata-hoon/": {
 "e": [
@@ -644,7 +616,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/kheyechish/": {
 "e": [
@@ -671,7 +643,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/kuch-alfaaz-by-nitinn-r-miranni/": {
 "e": [
@@ -698,7 +670,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/language-and-identity-a-city-written-in-many-scripts/": {
 "e": [
@@ -725,7 +697,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/mahjong-mondays/": {
 "e": [
@@ -746,7 +718,7 @@
 "venue": "NMACC Arts Cafe"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/main-ab-bhi-wahin-hoon/": {
 "e": [
@@ -772,7 +744,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-30"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/milap-meeting-of-traditions/": {
 "e": [
@@ -822,7 +794,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/new-year-eve/": {
 "e": [
@@ -890,7 +862,7 @@
 "venue": "NMACC, Ground Floor, Box Office"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/patra-mitro/": {
 "e": [
@@ -916,7 +888,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/pause-and-reset-at-the-gallery/": {
 "e": [
@@ -941,7 +913,7 @@
 "venue": "Level\u202f1, Art House"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/reading-hour-with-yahya-bootwala-3-mulaqatein/": {
 "e": [
@@ -967,7 +939,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/resonating-sound-bath-by-akiko-at-second-nature/": {
 "e": [
@@ -992,7 +964,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/rungli-rungliot/": {
 "e": [
@@ -1044,7 +1016,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/sound-healing-by-paayal-lal/": {
 "e": [
@@ -1069,7 +1041,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-30"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/story-jam-room-travel-tales/": {
 "e": [
@@ -1170,7 +1142,7 @@
 "venue": "The Cube"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/the-history-table-art-architecture-and-idea-of-bombay/": {
 "e": [
@@ -1197,7 +1169,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/the-life-you-want/": {
 "e": [
@@ -1224,7 +1196,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2026-12-30"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/the-neuroscience-of-the-bhagavad-gita/": {
 "e": [
@@ -1275,7 +1247,7 @@
 "venue": "The Studio Theatre"
 }
 ],
-"t": "2026-12-30"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/wisdom-tales-from-the-gita-for-children/": {
 "e": [
@@ -1303,7 +1275,7 @@
 "venue": "The Library, NMACC"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 },
 "https://www.nmacc.com/performing-arts/yoga-at-the-gallery-conducted-by-amy-kim/": {
 "e": [
@@ -1328,7 +1300,7 @@
 "venue": "Level 1, Art House"
 }
 ],
-"t": "2027-01-01"
+"t": "2027-01-02"
 }
 },
 "https://www.nmacc.com/performing-arts/a-fair-affair/": "2026-12-14",
