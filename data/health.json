@@ -1,7 +1,7 @@
 {
  "coverage": {
   "BookMyShow": {
-   "at": "2027-01-02T06:34:16Z",
+   "at": "2027-01-02T09:58:15Z",
    "listed": 5816,
    "unread": 0,
    "watched_unread": 0
@@ -16,12 +16,11 @@
  "sources": {
   "BookMyShow": {
    "by": "proxy",
-   "count": 733,
+   "count": 736,
    "failed_cities": [],
-   "last_ok": "2027-01-02T06:34:16Z",
-   "last_run": "2027-01-02T06:34:16Z",
+   "last_ok": "2027-01-02T09:58:15Z",
+   "last_run": "2027-01-02T09:58:15Z",
    "recent": [
-    659,
     658,
     656,
     631,
@@ -34,19 +33,19 @@
     710,
     706,
     696,
-    733
+    733,
+    736
    ]
   },
   "BookMyShow Plays": {
    "by": "proxy",
-   "count": 256,
+   "count": 263,
    "failed_cities": [
     "Bhopal"
    ],
-   "last_ok": "2027-01-02T06:34:16Z",
-   "last_run": "2027-01-02T06:34:16Z",
+   "last_ok": "2027-01-02T09:58:15Z",
+   "last_run": "2027-01-02T09:58:15Z",
    "recent": [
-    163,
     240,
     238,
     212,
@@ -59,27 +58,23 @@
     244,
     230,
     34,
-    256
+    256,
+    263
    ]
   },
   "BookMyShow Sports": {
    "by": "proxy",
-   "count": 51,
+   "count": 48,
    "failed_cities": [
-    "Ahmedabad",
-    "Bhopal",
+    "Bengaluru",
     "Chandigarh",
-    "Chennai",
+    "Delhi",
     "Goa",
-    "Hyderabad",
-    "Jaipur",
-    "Kolkata",
     "all cities (short read)"
    ],
-   "last_ok": "2027-01-02T06:34:16Z",
-   "last_run": "2027-01-02T06:34:16Z",
+   "last_ok": "2027-01-02T09:58:15Z",
+   "last_run": "2027-01-02T09:58:15Z",
    "recent": [
-    82,
     91,
     103,
     108,
@@ -92,7 +87,8 @@
     92,
     83,
     19,
-    51
+    51,
+    48
    ]
   },
   "District": {
@@ -314,10 +310,9 @@
   }
  },
  "total": {
-  "at": "2027-01-02T08:28:35Z",
-  "count": 2128,
+  "at": "2027-01-02T09:58:15Z",
+  "count": 2138,
   "recent": [
-   2577,
    2584,
    2589,
    2607,
@@ -336,8 +331,9 @@
    1981,
    2059,
    2120,
-   2128
+   2128,
+   2138
   ]
  },
- "updated_at": "2027-01-02T08:28:35Z"
+ "updated_at": "2027-01-02T09:58:15Z"
 }
